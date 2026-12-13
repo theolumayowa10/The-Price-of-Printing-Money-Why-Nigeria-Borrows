@@ -1,0 +1,121 @@
+as_at,category,level,usd_m,ngn_m,share_pct,stated_fx_ngn_per_usd,unit_as_published,source_file
+2021-09-30,Domestic,FGN,44437.88,18232862.81,47.98,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2021.pdf
+2021-09-30,Domestic,States & FCT,10233.44,4198780.08,11.05,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2021.pdf
+2021-09-30,Domestic,Total,54671.32,22431642.89,59.02,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2021.pdf
+2021-09-30,External,Total,37955.09,15572973.43,40.98,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2021.pdf
+2021-09-30,Total public debt,Total,92626.41,38004616.32,,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2021.pdf
+2021-12-31,Domestic,FGN,46593.28,19242557.11,48.65,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2021-12-31,Domestic,States & FCT,10795.04,4458244.14,11.27,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2021-12-31,Domestic,Total,57388.32,23700801.25,59.92,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2021-12-31,External,FGN,33620.09,13884760.97,35.1,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2021-12-31,External,States & FCT,4771.23,1970470.28,4.98,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2021-12-31,External,Total,38391.32,15855231.25,40.08,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2021-12-31,Total public debt,Total,95779.64,39556032.5,,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2021.pdf
+2022-03-31,Domestic,FGN,48452.26,20144027.72,48.42,415.75,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2022.pdf
+2022-03-31,Domestic,States & FCT,11648.44,4842838.99,11.64,415.75,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2022.pdf
+2022-03-31,Domestic,Total,60100.7,24986866.71,60.06,415.75,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2022.pdf
+2022-03-31,External,Total,39969.19,16617190.74,39.94,415.75,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2022.pdf
+2022-03-31,Total public debt,Total,100069.89,41604057.45,,415.75,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2022.pdf
+2022-06-30,Domestic,FGN,50513.46,20948942.0,48.89,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-06-30,Domestic,States & FCT,12734.56,5281277.03,12.33,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-06-30,Domestic,Total,63248.02,26230219.03,61.22,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-06-30,External,FGN,35502.17,14723461.1,34.36,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-06-30,External,States & FCT,4562.61,1892203.87,4.42,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-06-30,External,Total,40064.78,16615664.97,38.78,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-06-30,Total public debt,Total,103312.8,42845884.0,,414.72,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2022.pdf
+2022-09-30,Domestic,FGN,49846.02,21551924.51,48.91,432.37,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_September_30_2022.pdf
+2022-09-30,Domestic,States & FCT,12405.69,5363848.4,12.17,432.37,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_September_30_2022.pdf
+2022-09-30,Domestic,Total,62251.71,26915772.91,61.08,432.37,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_September_30_2022.pdf
+2022-09-30,External,Total,39661.72,17148537.88,38.87,432.37,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_September_30_2022.pdf
+2022-09-30,Total public debt,Total,101913.43,44064310.79,,432.37,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_September_30_2022.pdf
+2022-12-31,Domestic,FGN,49515.92,22210364.6,48.02,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2022-12-31,Domestic,States & FCT,11900.01,5337751.46,11.54,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2022-12-31,Domestic,Total,61415.93,27548116.06,59.56,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2022-12-31,External,FGN,37238.54,16703347.12,36.12,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2022-12-31,External,States & FCT,4456.37,1998904.76,4.32,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2022-12-31,External,Total,41694.91,18702251.88,40.44,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2022-12-31,Total public debt,Total,103110.84,46250367.94,,448.08,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2022.pdf
+2023-03-31,Domestic,FGN,53721.68,24730774.83,49.61,460.35,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2023.pdf
+2023-03-31,Domestic,States & FCT,11901.8,5478993.59,10.99,460.35,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2023.pdf
+2023-03-31,Domestic,Total,65623.48,30209768.42,60.6,460.35,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2023.pdf
+2023-03-31,External,Total,42671.7,19643916.84,39.4,460.35,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2023.pdf
+2023-03-31,Total public debt,Total,108295.18,49853685.26,,460.35,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2023.pdf
+2023-06-30,Domestic,FGN,62715.47,48314740.14,55.29,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-06-30,Domestic,States & FCT,7549.11,5815684.82,6.66,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-06-30,Domestic,Total,70264.58,54130424.96,61.95,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-06-30,External,FGN,38809.98,29898432.39,34.22,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-06-30,External,States & FCT,4349.21,3350544.4,3.83,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-06-30,External,Total,43159.19,33248976.79,38.05,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-06-30,Total public debt,Total,113423.77,87379401.75,100.0,770.38,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2023.pdf
+2023-09-30,Domestic,FGN,65290.0,50190000.0,57.09,768.76,usd_bn|ngn_trn,Nigeria_s_Total_Public_Debt_as_at_September_30_2023.pdf
+2023-09-30,Domestic,States & FCT,7470.0,5740000.0,6.53,768.76,usd_bn|ngn_trn,Nigeria_s_Total_Public_Debt_as_at_September_30_2023.pdf
+2023-09-30,Domestic,Total,72760.0,55930000.0,63.62,768.76,usd_bn|ngn_trn,Nigeria_s_Total_Public_Debt_as_at_September_30_2023.pdf
+2023-09-30,External,Total,41590.0,31980000.0,36.38,768.76,usd_bn|ngn_trn,Nigeria_s_Total_Public_Debt_as_at_September_30_2023.pdf
+2023-09-30,Total public debt,Total,114350.0,87910000.0,,768.76,usd_bn|ngn_trn,Nigeria_s_Total_Public_Debt_as_at_September_30_2023.pdf
+2023-12-31,Domestic,FGN,59215.51,53258011.88,54.72,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2023-12-31,Domestic,States & FCT,6518.67,5862846.93,6.02,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2023-12-31,Domestic,Total,65734.18,59120858.81,60.74,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2023-12-31,External,FGN,37885.1,34073593.74,35.0,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2023-12-31,External,States & FCT,4610.06,4146255.69,4.26,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2023-12-31,External,Total,42495.16,38219849.44,39.26,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2023-12-31,Total public debt,Total,108229.34,97340708.25,,899.393,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_December_31_2023.pdf
+2024-03-31,Domestic,FGN,46290.28,61578106.7,50.61,1330.26,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2024.pdf
+2024-03-31,Domestic,States & FCT,3058.17,4068156.55,3.34,1330.26,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2024.pdf
+2024-03-31,Domestic,Total,49348.45,65646263.25,53.95,1330.26,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2024.pdf
+2024-03-31,External,Total,42115.54,56024618.24,46.05,1330.26,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2024.pdf
+2024-03-31,Total public debt,Total,91463.99,121670881.49,,1330.26,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2024.pdf
+2024-06-30,Domestic,FGN,45543.66,66957877.86,49.86,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-06-30,Domestic,States & FCT,2902.42,4267115.51,3.18,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-06-30,Domestic,Total,48446.08,71224993.37,53.04,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-06-30,External,FGN,38006.7,55877108.28,41.61,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-06-30,External,States & FCT,4894.31,7195570.51,5.36,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-06-30,External,Total,42901.01,63072678.79,46.96,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-06-30,Total public debt,Total,91347.09,134297672.16,,1470.19,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2024.pdf
+2024-09-30,Domestic,FGN,43234.6,69219806.1,48.64,1601.028,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2024.pdf
+2024-09-30,Domestic,States & FCT,2631.28,4212746.25,2.96,1601.028,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2024.pdf
+2024-09-30,Domestic,Total,45865.88,73432552.35,51.6,1601.028,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2024.pdf
+2024-09-30,External,Total,43026.55,68886711.29,48.4,1601.028,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2024.pdf
+2024-09-30,Total public debt,Total,88892.43,142319263.64,,1601.028,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2024.pdf
+2024-12-31,Domestic,FGN,45860.13,70409863.0,48.67,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2024-12-31,Domestic,States & FCT,2584.52,3968057.32,2.74,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2024-12-31,Domestic,Total,48444.65,74377920.32,51.41,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2024-12-31,External,FGN,40980.01,62917606.96,43.49,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2024-12-31,External,States & FCT,4800.26,7369923.66,5.09,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2024-12-31,External,Total,45780.45,70287530.62,48.59,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2024-12-31,Total public debt,Total,94225.1,144665450.94,,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2024.pdf
+2025-03-31,Domestic,FGN,48745.05,74887744.97,50.13,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2025.pdf
+2025-03-31,Domestic,States & FCT,2518.45,3869138.97,2.59,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2025.pdf
+2025-03-31,Domestic,Total,51263.5,78756883.94,52.72,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2025.pdf
+2025-03-31,External,Total,45975.02,70632112.85,47.28,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2025.pdf
+2025-03-31,Total public debt,Total,97238.52,149388996.79,,,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_Stock_as_at_March_31_2025.pdf
+2025-06-30,Domestic,FGN,50082.77,76587098.87,50.25,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-06-30,Domestic,States & FCT,2592.14,3963929.16,2.6,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-06-30,Domestic,Total,52674.91,80551028.03,52.86,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-06-30,External,FGN,42171.53,64489146.48,42.32,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-06-30,External,States & FCT,4811.92,7358438.59,4.83,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-06-30,External,Total,46983.45,71847585.07,47.14,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-06-30,Total public debt,Total,99658.36,152398613.1,,1529.2105,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2025.pdf
+2025-09-30,Domestic,FGN,52760.64,77814027.86,50.76,1474.85,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2025.pdf
+2025-09-30,Domestic,States & FCT,2714.11,4002902.19,2.61,1474.85,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2025.pdf
+2025-09-30,Domestic,Total,55474.75,81816930.05,53.37,1474.85,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2025.pdf
+2025-09-30,External,Total,48462.93,71475552.31,46.63,1474.85,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2025.pdf
+2025-09-30,Total public debt,Total,103937.68,153292482.36,,1474.85,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_September_30_2025.pdf
+2025-12-31,Domestic,FGN,56079.75,80488865.11,50.53,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2025-12-31,Domestic,States & FCT,3038.11,4360468.83,2.74,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2025-12-31,Domestic,Total,59117.86,84849333.94,53.27,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2025-12-31,External,FGN,46171.11,66267413.44,41.61,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2025-12-31,External,States & FCT,5684.92,8159321.79,5.12,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2025-12-31,External,Total,51856.03,74426735.24,46.73,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2025-12-31,Total public debt,Total,110973.89,159276069.18,,1435.2571,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_December_31_2025.pdf
+2026-03-31,Domestic,FGN,59786.96,82877621.73,52.01,1386.2156,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2026.pdf
+2026-03-31,Domestic,States & FCT,3263.36,4523714.31,2.84,1386.2156,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2026.pdf
+2026-03-31,Domestic,Total,63050.32,87401336.04,54.85,1386.2156,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2026.pdf
+2026-03-31,External,Total,51904.08,71950245.4,45.15,1386.2156,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2026.pdf
+2026-03-31,Total public debt,Total,114954.4,159351581.44,,1386.2156,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_March_31_2026.pdf
+2026-06-30,Domestic,FGN,63080.16,86999153.24,52.16,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf
+2026-06-30,Domestic,States & FCT,3328.98,4591280.68,2.75,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf
+2026-06-30,Domestic,Total,66409.14,91590433.92,54.91,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf
+2026-06-30,External,FGN,47690.77,65774356.36,39.44,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf
+2026-06-30,External,States & FCT,6832.8,9423689.91,5.65,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf
+2026-06-30,External,Total,54523.57,75198046.27,45.09,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf
+2026-06-30,Total public debt,Total,120932.71,166788480.19,,1379.1842,usd_m|ngn_m,Nigeria_s_Total_Public_Debt_as_at_June_30_2026.pdf

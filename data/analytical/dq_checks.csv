@@ -1,0 +1,89 @@
+check,iso3,metric,value,threshold,result,note
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",NGA,max_abs_gap_pp,0.0078,1.0,pass,n=25; years >1pp: []
+"Real GDP growth WEO vs WDI (max abs gap, pp)",NGA,max_abs_gap_pp,3.2533,1.0,review,"n=25; years >1pp: [2003, 2004, 2010, 2013]"
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",NGA,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",NGA,median_abs_gap_pp,0.0,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",GHA,max_abs_gap_pp,15.1281,1.0,review,"n=25; years >1pp: [2000, 2001, 2002, 2003, 2004, 2009, 2010, 2011, 2012, 2018, 2023]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",GHA,max_abs_gap_pp,0.8709,1.0,pass,n=25; years >1pp: []
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",GHA,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",GHA,median_abs_gap_pp,0.9564,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",EGY,max_abs_gap_pp,9.4924,1.0,review,"n=25; years >1pp: [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2012, 2013, 2016, 2017, 2018, 2019, 2022, 2023, 2024]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",EGY,max_abs_gap_pp,1.1165,1.0,review,n=25; years >1pp: [2013]
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",EGY,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",EGY,median_abs_gap_pp,,1.0,review,n=0
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",KEN,max_abs_gap_pp,11.1259,1.0,review,"n=25; years >1pp: [2006, 2007, 2008, 2009]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",KEN,max_abs_gap_pp,0.6182,1.0,pass,n=25; years >1pp: []
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",KEN,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",KEN,median_abs_gap_pp,0.4093,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",ZAF,max_abs_gap_pp,2.0778,1.0,review,"n=25; years >1pp: [2004, 2005, 2006]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",ZAF,max_abs_gap_pp,0.0,1.0,pass,n=25; years >1pp: []
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",ZAF,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",ZAF,median_abs_gap_pp,0.029,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",SEN,max_abs_gap_pp,1.2287,1.0,review,"n=25; years >1pp: [2008, 2009, 2010]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",SEN,max_abs_gap_pp,0.0,1.0,pass,n=25; years >1pp: []
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",SEN,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",SEN,median_abs_gap_pp,0.0553,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",ZMB,max_abs_gap_pp,2.2289,1.0,review,"n=25; years >1pp: [2000, 2011]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",ZMB,max_abs_gap_pp,0.0004,1.0,pass,n=25; years >1pp: []
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",ZMB,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",ZMB,median_abs_gap_pp,0.0,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",AGO,max_abs_gap_pp,0.1965,1.0,pass,n=25; years >1pp: []
+"Real GDP growth WEO vs WDI (max abs gap, pp)",AGO,max_abs_gap_pp,1.4669,1.0,review,"n=25; years >1pp: [2016, 2020, 2021]"
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",AGO,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",AGO,median_abs_gap_pp,0.0,1.0,pass,n=21
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",ZWE,max_abs_gap_pp,88.6937,1.0,review,n=13; years >1pp: [2022]
+"Real GDP growth WEO vs WDI (max abs gap, pp)",ZWE,max_abs_gap_pp,5.876,1.0,review,"n=25; years >1pp: [2000, 2001, 2002, 2005, 2008, 2009, 2012, 2017, 2020]"
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",ZWE,median_abs_gap_pp,0.0,1.0,pass,n=19
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",ZWE,median_abs_gap_pp,0.0,1.0,pass,n=17
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",ETH,max_abs_gap_pp,27.9153,1.0,review,"n=25; years >1pp: [2000, 2001, 2002, 2003, 2004, 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2021, 2023, 2024]"
+"Real GDP growth WEO vs WDI (max abs gap, pp)",ETH,max_abs_gap_pp,3.7644,1.0,review,"n=25; years >1pp: [2000, 2004, 2009, 2010, 2016, 2022]"
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",ETH,median_abs_gap_pp,0.0,1.0,pass,n=8
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",ETH,median_abs_gap_pp,2.5091,1.0,review,n=5
+"CPI inflation WEO vs WDI (max abs gap, pp, 2000-2024)",CIV,max_abs_gap_pp,4.603,1.0,review,n=25; years >1pp: [2008]
+"Real GDP growth WEO vs WDI (max abs gap, pp)",CIV,max_abs_gap_pp,4.8304,1.0,review,"n=25; years >1pp: [2000, 2001, 2002, 2003, 2004, 2006, 2008, 2010, 2012, 2013, 2015]"
+"WDI FM.LBL.BMNY.ZG vs nominal growth from FM.LBL.BMNY.CN (median abs gap, pp)",CIV,median_abs_gap_pp,0.0,1.0,pass,n=24
+"Nominal money growth: WDI levels vs IMF AFR REO FMB_PCH (median abs gap, pp)",CIV,median_abs_gap_pp,0.3332,1.0,pass,n=21
+"NGA CPI y/y: IMF CPI dataset vs CBN bulletin [Dec 2024=100 (linked series)] (max abs gap, pp)",NGA,max_abs_gap_pp,19.3589,0.05,review,n=228; worst month 2024-12
+"NGA CPI y/y: IMF CPI dataset vs CBN bulletin [2024=100] (max abs gap, pp)",NGA,max_abs_gap_pp,0.0304,0.05,pass,n=24; worst month 2025-11
+"NGA official FX monthly avg, 2000+: IMF ER vs CBN D.4.1 (max abs gap, %)",NGA,max_abs_gap_pct,5.597,0.5,review,n=312; worst month 2015-02
+"FGN domestic debt year-end: DMO vs CBN bulletin B1 (gap, N bn)",NGA,gap_2021,-0.0,1.0,pass,
+"FGN domestic debt year-end: DMO vs CBN bulletin B1 (gap, N bn)",NGA,gap_2022,0.0,1.0,pass,
+"FGN domestic debt year-end: DMO vs CBN bulletin B1 (gap, N bn)",NGA,gap_2023,0.0,1.0,pass,
+"FGN domestic debt year-end: DMO vs CBN bulletin B1 (gap, N bn)",NGA,gap_2024,-0.0,1.0,pass,
+"FGN domestic debt year-end: DMO vs CBN bulletin B1 (gap, N bn)",NGA,gap_2025,-0.0,1.0,pass,
+CBN B1 shows securitised Ways & Means as its own line from (year),NGA,first_year,2025.0,9999.0,pass,earlier years appear to sit inside 'FGN Bonds'
+Share of WEO 2025 observations marked actual (core countries),CORE,share_actual,0.8824,1.0,pass,IMF LATEST_ACTUAL_ANNUAL_DATA attribute
+"NGA real GDP growth: WEO (market prices) minus NBS rebased (basic prices), pp",NGA,gap_2022,-0.0017,0.25,pass,valuation basis differs: market vs basic prices
+"NGA real GDP growth: WEO (market prices) minus NBS rebased (basic prices), pp",NGA,gap_2023,0.2727,0.25,review,valuation basis differs: market vs basic prices
+"NGA real GDP growth: WEO (market prices) minus NBS rebased (basic prices), pp",NGA,gap_2024,0.6894,0.25,review,valuation basis differs: market vs basic prices
+"NGA real GDP growth: WEO (market prices) minus NBS rebased (basic prices), pp",NGA,gap_2025,0.141,0.25,pass,valuation basis differs: market vs basic prices
+"NGA nominal GDP level: WEO NGDP vs NBS rebased current market prices (gap, %)",NGA,gap_2019,-0.3315,0.1,review,
+"NGA nominal GDP level: WEO NGDP vs NBS rebased current market prices (gap, %)",NGA,gap_2024,0.0027,0.1,pass,
+"NGA nominal GDP level: WEO NGDP vs NBS rebased current market prices (gap, %)",NGA,gap_2025,0.0,0.1,pass,
+Observation dated after retrieval month,ZWE,ZWE.XDC_USD.EOP_RT.M 2027-03,1.0,0.0,review,value duplicates 2026-03 exactly -> mis-dated in source; excluded from analysis
+Observation dated after retrieval month,ZWE,ZWE.XDC_USD.PA_RT.M 2027-03,1.0,0.0,review,value duplicates 2026-03 exactly -> mis-dated in source; excluded from analysis
+CBN linked CPI (Dec 2024=100): y/y for 2024-12 disagrees with NBS headline,NGA,2024-12_gap_pp,19.3589,0.05,review,linked series y/y 15.44 vs 34.80 headline; use 2024=100 table / IMF for 2024-12 onward
+NGA claims on central government: IMF monthly CBS vs CBN A.2.5 (dates differing by > N1bn),NGA,n_dates_differing,3.0,0.0,review,"n=25; differing: ['2023-12', '2024-03', '2024-06'] (CBN 2025 bulletin revisions; CBN used there)"
+DMO FGN domestic debt jump Q1->Q2 2023 minus end-2022 W&M stock (N bn),NGA,jump_minus_wm,54.727,1500.0,pass,"jump 23,584bn; W&M end-2022 23,529bn; CBN B1 securitised line 22,719bn -> securitisation booked in Q2 2023"
+Total public debt: CBN QSB B.5 vs DMO PDFs (quarters differing by > N1m),NGA,n_differing,1.0,1.0,pass,n=20; differing: ['2023Q3'] (Q3 2023 PDF published in N trn)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2015,-21.7347,54.10588663495309,pass,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2016,66.6333,65.91338442302673,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2017,30.129,80.90614848037687,pass,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2018,-87.0949,112.42339567212525,pass,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2019,326.0742,104.7658924331683,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2020,852.3944,120.65393049077971,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2021,1323.0936,144.92796826153912,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2022,2071.1207,179.27301298143382,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2023,1915.2832,332.08253976334487,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+OAGF 'debt service' minus DMO total debt service (N bn),NGA,gap_2024,-1730.9345,637.854572698834,review,different definitions: OAGF budget line vs DMO payments (domestic FGN + external FGN and states)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2015,500.0,1.0,review,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2016,0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2017,0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2018,0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2019,-24.9986,1.0,review,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2020,-1.571,1.0,review,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2021,-0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2022,-0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2023,800.8942,1.0,review,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2024,0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)
+FGN domestic debt service: CBN QSB B.4 minus DMO annual PDF (N bn),NGA,gap_2025,-0.0,1.0,pass,DMO PDF is primary; CBN quarterly sums differ in some years (principal redemptions or TB principal treatment)

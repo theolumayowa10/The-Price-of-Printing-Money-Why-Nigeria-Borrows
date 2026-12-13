@@ -1,0 +1,7 @@
+measure,label,source,window,nga,peer_median,peer_min,peer_max,n_countries,nga_rank_heaviest_first,nga_to_peer_median,well_below_peers,note
+net_interest_pct_gdp,"General-government net interest, % of GDP",IMF WEO (S02),2020-2024 median of actuals,1.8064799999999996,4.593446,2.4424779999999995,8.025937,8.0,8.0,0.39327337253991873,True,
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",IMF WEO (S02),2020-2024 median of actuals,35.27026124687659,25.572388001408825,12.20230845275633,44.613809955589986,8.0,3.0,1.3792322111229305,False,
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",World Bank WDI (S01),,,,,,,,,,insufficient coverage
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",World Bank IDS (S01),2020-2024 median of actuals,5.0149462022752,15.742598178837,3.50838969555198,28.1310354158757,8.0,7.0,0.3185589916800941,True,
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",IMF WEO (S02),2020-2024 median of actuals,29.838268,79.092146,67.958732,125.506126,8.0,8.0,0.3772595574786907,True,
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",IMF WEO (S02),2020-2024 median of actuals,6.610664,20.016524,15.182431,27.113666,8.0,1.0,0.3302603389079942,False,

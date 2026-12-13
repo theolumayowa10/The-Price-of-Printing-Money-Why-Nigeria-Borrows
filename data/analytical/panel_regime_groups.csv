@@ -1,0 +1,5 @@
+regime_group,countries,n_countries,infl_sd_mean_of_countries,infl_median_mean_of_countries,net_int_median_mean_of_countries,ext_debt_median_mean_of_countries,fx_sd_mean_of_countries
+Currency union,SEN,1,2.525645007120859,1.418229,6.823387582881253,56.8690807159763,7.402415135010371
+Float with inflation targeting,"GHA, KEN, ZAF",3,4.61153702016733,8.346026333333333,17.042589519818772,37.090707859586956,10.316624868448807
+Floating commodity exporter,"AGO, ZMB",2,37.18263393746595,15.3109325,10.962911109173117,66.5828427948648,20.6069788481881
+"Managed, then floated","EGY, NGA",2,6.786811200030678,11.488174,19.192088077989613,21.83104624654495,18.122678637580727

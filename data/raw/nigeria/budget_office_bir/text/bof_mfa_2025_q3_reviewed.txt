@@ -1,0 +1,1736 @@
+      2025 THIRD QUARTER
+BUDGET IMPLEMENTATION
+       REPORT
+
+
+
+
+      BUDGET OFFICE OF THE FEDERATION
+ MINISTRY OF BUDGET AND ECONOMIC PLANNING
+FOREWORD
+I am delighted to present to you, the 2025 third quarter Budget
+Implementation Report (BIR) of the Federal Government. This report is
+produced by the Budget Office of the Federation (BOF) in compliance with
+the Fiscal Responsibility Act, 2007 and reflects the Federal Government’s
+continued commitment to transparent, accountable, and sound public
+financial management. The report offers a comprehensive review of
+Nigeria’s macroeconomic performance, with focus on fiscal outturns, in Q3
+2025.
+
+The economy recorded a real Gross Domestic Product (GDP) growth of
+3.98% in the quarter under review, driven primarily by the services sectors.
+Inflation trending downward to 18.02%, while external reserves increased
+to $42.72 billion.
+
+Revenue shortfalls persisted in both oil and non-oil receipts. Total FG
+revenue stood at ₦7.70 trillion, and expenditure reached ₦8.03 trillion,
+resulting in a fiscal deficit of ₦2.18 trillion, financed through privatization
+proceeds and domestic borrowing.
+
+Despite fiscal pressures, government prioritized capital investment,
+highlighting the ongoing imperative to strengthen domestic revenue
+mobilization and ensure fiscal sustainability.
+
+This report is the result of collaboration among financial and statistical
+agencies, with particular recognition of the Budget Monitoring and
+Evaluation Department of the BOF. It provides policymakers, stakeholders,
+and the public with reliable data and analysis to inform decision-making
+and advance Nigeria’s development goals.
+
+
+Sen. Abubakar Atiku Bagudu, CON
+Honourable Minister, Budget and Economic Planning.
+
+
+
+
+DD
+
+                                       i
+PREFACE
+The 2025 Third Quarter Budget Implementation Report provides a
+transparent, data-driven account of Federal Government’s fiscal operations
+in line with Sections 30 and 50 of the Fiscal Responsibility Act, 2007. It is
+designed to serve both as a statutory compliance instrument and a
+technical performance evaluation framework to inform policy recalibration.
+Macroeconomic Context
+• Real GDP Growth: 3.98% year-on-year in Q3 2025 driven by services
+  (+4.15%), with growth from oil (+5.84%) and non-oil (+3.91%) sectors
+  remaining robust.
+• Inflation: Headline inflation remained elevated though trending
+  downward at 18.02% in September 2025, reflecting structural food
+  supply constraints, pass-through from exchange rate pressures, and
+  elevated logistics costs.
+• Oil Production: Averaged 1.64 mbpd, below the budget benchmark of
+  2.12 mbpd, with lower revenue implications.
+Fiscal Performance
+• Aggregate FGN Revenue (July - September 2025): ₦7.70 trillion —
+  75.16% of prorated target.
+• Oil Revenue: ₦2.45 trillion (31.87% of total), under target by ₦2.79
+  trillion (53.26%).
+• Non-Oil Revenue: ₦5.25 trillion (68.18% of total), exceeding projections
+  due to improved VAT, EMTL, Independent Revenue, and Education Tax
+  (TETFUND) Revenue performance.
+• Aggregate Expenditure (including GOEs and Project-tied Loans): ₦8.03
+  trillion vs prorated ₦13.75 trillion.
+• Capital Releases to MDAs in the quarter under review: ₦16.08 billion.
+• Non-Debt Recurrent Expenditure: ₦2.66 trillion in the review period.
+• Debt Service: ₦3.41 trillion, below projection by 4.80%.
+
+
+
+                                      ii
+• Fiscal Deficit: ₦2.18 trillion (below projection), financed mainly through
+  privatization proceeds and domestic borrowing.
+Key Technical Observations
+1. Oil revenue volatility continues to expose fiscal outcomes to production
+   and pricing shocks; structural underperformance persists amid lower
+   market prices.
+2. Non-oil revenue growth validates recent administrative reforms —
+   particularly in compliance enforcement, customs automation, and
+   independent revenue remittance.
+3. Debt service-to-revenue ratio remains elevated; fiscal space is
+   constrained, requiring urgent revenue mobilisation and expenditure
+   rationalization.
+4. Cash management bottlenecks — including bottom-up cash planning
+   delays — continue to slow project execution and raise project cost risks.
+Reform and Policy Priorities
+• Benchmark Realism: Align oil production assumptions with verifiable
+  capacity; adopt conservative price benchmarks to build fiscal resilience
+  against external shocks.
+• Revenue Expansion: Deepen compliance enforcement, rationalise tax
+  expenditures, accelerate e-Customs rollout, and optimise independent
+  revenue remittance.
+• Expenditure Efficiency: Institutionalise value-for-money audits; and
+  prioritise high-impact projects with measurable economic returns.
+• Debt Management: Target reduction in debt service-to-revenue ratio to
+  sustainable thresholds in 2025 through revenue growth and
+  concessional financing strategies.
+• Process Optimisation: Streamline cash release mechanisms to improve
+  predictability and project delivery timelines.
+Outlook
+Global conditions — commodity price volatility, climate shocks, and
+monetary tightening in advanced economies — will continue to test fiscal
+
+                                     iii
+resilience. The Budget Office will sustain its role in rigorous monitoring,
+inter-agency data integration, and transparent public reporting, ensuring
+fiscal policy remains aligned with the macroeconomic stability objectives of
+the National Development Plan (2021–2025) and the strategic
+commitments of the “Budget of Restoration: Securing Peace, Rebuilding
+Prosperity.”
+
+Tanimu Yakubu
+Director General, Budget Office of the Federation
+
+
+
+
+                                     iv
+TABLE OF CONTENTS
+
+FOREWORD                                                i
+PREFACE                                             ii
+TABLE OF CONTENTS                                   v
+TABLE OF ACRONYMS                                 vii
+LIST OF TABLES                                     ix
+LIST OF FIGURES                                     x
+EXECUTIVE SUMMARY                                  xi
+1.0     INTRODUCTION                              xvi
+2.0     MACROECONOMIC DEVELOPMENTS AND ANALYSIS     1
+2.1     PERFORMANCE OF THE GLOBAL ECONOMY           1
+2.1.1   Global Economic Development                 1
+2.2     DOMESTIC MACROECONOMIC PERFORMANCE          2
+2.2.1   Developments in Real Sector                 2
+2.2.1.1 GDP Growth                                  2
+2.2.1.2 Oil Sector                                  3
+2.2.1.3 Non-Oil Sector                              3
+2.2.2   Developments in Prices                      4
+2.2.3   Developments in Money Market                5
+2.2.4   Developments in the External Sector         6
+2.2.4.1 External Trade                              6
+2.2.4.2 Balance of Trade                            6
+2.2.4.3 Exchange Rate                               6
+2.2.4.4 External Reserve                            6
+2.2.5   Debt Stock                                  8
+2.2.5.1 Total Public Debt Stock                     8
+2.2.5.2 Domestic Debt Stock                         8
+
+
+                                       v
+2.2.5.3 External Debt Stock                                     9
+3.0     FINANCIAL ANALYSIS OF THE 2025 BUDGET IMPLEMENTATION    10
+3.1     KEY ASSUMPTIONS AND PROJECTIONS                         10
+3.1.1 Budget Benchmark Oil Price and Production                 10
+3.1.2 Analysis of Revenue Performance                           13
+3.1.3 Performance of Key Revenue Parameters                     13
+3.2     AGGREGATE REVENUE OF THE FEDERATION                     13
+3.3     OIL REVENUE PERFORMANCE                                 13
+3.3.1 Net Oil Revenue                                           14
+3.3.2 Year to Date Oil Revenue Performance                      14
+3.4     NON-OIL REVENUE PERFORMANCE                             16
+3.4.1 Year to Date Non-Oil Revenue Performance                  17
+3.5     COMPARATIVE REVENUE PERFORMANCE ANALYSIS                19
+3.6     DISTRIBUTABLE REVENUE                                   20
+3.7     EXCESS CRUDE ACCOUNT                                    21
+3.8     FGN BUDGET REVENUE                                      22
+3.8.1   Total Inflow of the Federal Government                  25
+3.9     EXPENDITURE DEVELOPMENTS                                25
+3.9.1   Non-Debt Recurrent Expenditure                          26
+3.9.2   Personnel and Overhead Cost                             27
+3.9.3   Recurrent Debt Expenditure                              27
+3.9.4   Statutory Transfers                                     29
+3.9.5   Capital Expenditure Performance                         29
+3.9.6   Capital Release                                         29
+3.9.7   MDAs Capital Vote Utilization                           29
+3.9.8   Budget Deficit and Performance of the Financing Items   29
+4.0     CONCLUSION                                              31
+5.0     CAPITAL PROJECT IMPLEMENTATION
+
+
+                                          vi
+TABLE OF ACRONYMS
+
+A/C:         Account
+AIE:         Authority to Incur Expenditure
+AF:          Alternative Funding
+AEs:         Advanced Economies
+B:           Billion
+BDC:         Bureau De-Change
+BOF:         Budget Office of the Federation
+BREXIT:      British Exit
+CBN:         Central Bank of Nigeria
+CIT:         Company Income Tax
+COVID-19:    Corona Virus Disease - 2019
+DMO:         Debt Management Office
+ECA:         Excess Crude Account
+EMDEs:       Emerging Markets and Developing Economies
+EMEs:        Emerging Markets Economies
+FAAC:        Federation Account Allocation Committee
+FGN:         Federal Government of Nigeria
+GDP:         Gross Domestic Product
+IMF:         International Monetary Fund
+INEC:        Independent National Electoral Commission
+JVC:         Joint Venture
+LNG:         Liquefied Natural Gas
+M2:          Money Supply
+MBPD:        Million Barrels Per Day
+MDAs:        Ministries, Departments and Agencies
+MPR:         Monetary Policy Rate
+MSMS:        Micro, Small and Medium Scale
+                                   vii
+MTFF:            Medium Term Fiscal Framework
+N:               Naira
+NBS:             National Bureau of Statistics
+NDDC:            Niger Delta Development Commission
+NHRC:            National Human Rights Commission
+NJC:             National Judiciary Commission
+NNPCL:           Nigerian National Petroleum Company Limited
+NTB:             Nigerian Treasury Bills
+OAGF:            Office of the Account General of the Federation
+ONSA:            Office of National Security Adviser
+OPEC:            Organization of Petroleum Exporting Countries
+OTC-FMDQ-OTC: Over the Counter Financial Market Dealer Quotation
+PCC:             Public Complaint Commission
+PPT:             Petroleum Profit Tax
+PSC:             Production Sharing Contracts
+SC:              Service Contracts
+SITC:            Standard International Trade Classification
+SWF:             Sovereign Wealth Fund
+TSA:             Treasury Single Account
+UBEC:            Universal Basic Education Commission
+US:              United States
+VAT:             Value Added Tax
+WEO:             World Economic Outlook
+ZBB:             Zero Base Budgeting
+
+
+
+
+D
+
+
+                                        viii
+LIST OF TABLES
+
+Table 3.1:   Key Assumptions and Targets for 2021 - 2025 Budget                10
+Table 3.2:   Detailed Assumptions for Oil Production and Taxes (2021 – 2025)   12
+Table 3.3:   Performance of Revenue in the Third Quarter of 2025 Vs 2024       15
+Table 3.4:   Net Distributable Revenue as at September 2025
+             (Oil Revenue at Benchmark Assumptions)                            18
+
+Table 3.5:   Actual Performance of Non-Oil Revenue Categories
+             (Third Quarter) 2016 – 2025                                       19
+
+Table 3.6:   Percentage Growth in Non-Oil Revenue Performances
+             (Third Quarter) 2017 – 2025                                       19
+
+Table 3.7:   Net Excess Crude Account                                          21
+Table 3.8:   Inflows to the 2025 Federal Budget as at September, 2025          23
+Table 3.9:   FGN Budget Expenditure and Fiscal Account
+             (in N’ Billion) as at September, 2025                             28
+
+
+
+
+                                         ix
+LIST OF FIGURES
+
+Figure 2.1: GDP Percentage Growth (Q1 2021 – Q3 2025)                             02
+Figure 2.2: Quarterly Oil and Non-Oil Real GDP Growth Rate percent
+            (Q1 2022 – Q3 2025)                                                   03
+
+Figure 2.3: Inflation Rate (September 2024 – September 2025)                      04
+Figure 2.4: M2 Growth Rate and Interest Rates Trend
+            (December 2024 – September 2025)                                      05
+
+Figure 2.5: Naira/US$ Exchange Rates Trend
+            (September 2024 – September 2025)                                     07
+
+Figure 2.6: Level of External Reserves in Billion Dollars
+            (September 2024 – September 2025)                                     07
+
+Figure 2.7: Total Public Debt Stock (Third Quarter 2025)                          08
+Figure 3.1: Budget Oil Production by Business Arrangements 2021 – 2025            12
+Figure 3.2: 2024 Vs 2025 Revenue Performance (Third Quarter)                      16
+Figure 3.3: Projected Vs Actual FAAC Revenue Receipts (as at September 2025) 20
+Figure 3.4: Contributions to Distributable Revenue (in the 3rd Quarter of 2025)   21
+Figure 3.5: Contributions to FGN Budget in the Third Quarter of 2025              24
+Figure 3.6: FGN Revenue (Budget Vs Actual as at September 2025)                   25
+Figure 3.7: 2015 – 2025 Budget Expenditure Profile                                26
+Figure 3.8: Personnel, Overhead and Capital Expenditure
+            Trends (2015 – 2025)                                                  27
+
+
+
+
+                                           x
+EXECUTIVE SUMMARY
+The Federal Budget is a vital tool for achieving Government’s strategic
+objectives and plans for the socio-economic development of the nation. It
+shows the allocation of resources to different sectors/agencies by the
+Government in its effort to deliver public goods and services to the people.
+The Federal Government of Nigeria (FGN) budget is not all about
+expenditure allocations; revenue remains its critical and vital component
+while great consideration is given to the policies that drive its execution.
+The 2025 Budget was prepared taking into consideration the policies and
+strategies contained in the 2025-2027 Medium Term Expenditure
+Framework and Fiscal Strategy Paper (MTEF/FSP). The MTEF/FSP
+provided the economic framework for the 2025 Budget, along with fiscal
+policy objectives and spending priorities of the Government over the three-
+year period. The 2025 Budget was titled “Budget of Restoration: Securing
+Peace, Rebuilding Prosperity.” It focuses on stabilizing the economy,
+improving lives, and laying a foundation for long-term growth under the
+Renewed Hope Agenda.
+The allocations to MDAs were guided by the strategic objectives of the
+National Development Plan 2021 to 2025, which are: Diversifying the
+economy, with robust MSME growth; Investing in critical infrastructure;
+Strengthening security and ensuring good governance; Enabling a vibrant,
+educated and healthy populace; Reducing poverty; and minimizing
+regional, economic and social disparities.
+Gross Domestic Product grew by 3.98 percent (year-on-year) in real terms
+in the third quarter of 2025. This growth rate is higher than the 3.86%
+recorded in the third quarter of 2024 by 0.12 percentage points. Aggregate
+GDP at basic price stood at ₦113.59 trillion in nominal terms in the quarter
+under review. This performance is higher when compared to the third
+quarter of 2024, which recorded an aggregate GDP of ₦96.16 trillion,
+indicating a year-on-year nominal growth of 18.12 percent.
+
+Headline inflation rate eased to18.02% relative to the August 2025 headline
+inflation rate of 20.12%. Looking at the movement, the September 2025
+Headline inflation rate showed a decrease of 2.1% points compared to the
+
+                                     xi
+August 2025 Headline inflation rate. In addition, on a year-on-year basis,
+the Headline inflation rate was 14.68% points lower than the rate recorded
+in September 2024 (32.70%). This shows that the Headline inflation rate
+(year-on-year basis) decreased in September 2025 compared to the same
+month in the preceding year (i.e., September 2024), though with a different
+base year, November 2009 = 100.
+
+Monetary aggregates increased in the review period relative to the first
+quarter of 2025. Broad Money Supply (M2) increased by ₦0.53 trillion (0.45
+percent) from ₦117.24 trillion in June to ₦117.77 trillion in September, 2025.
+Net Domestic Credit (NDC) decreased by 3.20 percent (₦3.2 trillion) from
+₦99.86 trillion in June to ₦96.66 trillion in September, 2025. The decreased in
+Net Domestic Credit (NDC) was affected by Net Credit to Government and
+Credit to Private Sector during the period under review. Net Credit to
+Government increased by 1.81 percent (₦0.43 trillion) from ₦23.73 trillion in
+June to ₦24.16 trillion in September, 2025. However, Credit to Private Sector
+decreased by 4.78 percent (₦3.64 trillion) from ₦76.14 trillion in June to
+₦72.50 trillion in September, 2025.
+
+The Central Bank of Nigeria maintained the Monetary Policy Rate (MPR) at
+27.50% in June, 2025 to manage inflation and stabilize the economy. The
+asymmetric corridor around the MPR was retained at +500/-100 basis
+points. The Cash Reserve Ratio (CRR) remained at 50.00 percent during
+the period. While the Liquidity Ratio was retained at 30.0 percent. Nigeria's
+total merchandise trade stood at ₦38,936.55 billion in Q3, 2025. This
+represents an increase of 8.71% over the value; ₦35,818.35 billion
+recorded in the corresponding period of 2024 and an increase by 2.36%
+compared to the value recorded in the preceding quarter (₦38,037.52
+billion).
+
+In the quarter under review, exports accounted for 58.59% of total trade
+with a value of ₦22,813.57 billion, showing an increase of 11.08% over the
+value recorded in the corresponding quarter of 2024 (₦20,537.17 billion)
+and by 0.28% compared to the value recorded in Q2, 2025 (₦22,750.74
+billion). Analysis shows that crude oil remained Nigeria's major exported
+commodity in the third quarter of 2025 with a value of ₦12,806.78 billion
+
+                                     xii
+representing 56.14% of total exports. A further breakdown reveals that the
+value of non-crude oil exports stood at ₦10,006.79 billion accounting for
+43.86% of total exports; of which non-oil products contributed ₦2,996.62
+billion or 13.14% of total exports.
+
+On the other hand, imports accounted for 41.41% of total trade in the third
+quarter of 2025, with a value of ₦16,122.98 billion representing a 5.51%
+increase compared to ₦15,281.18 billion recorded in Q3 2024, and 5.47%
+increase from ₦15,286.78 billion recorded in Q2 2025. The total public debt
+stock as at 30th September, 2025 (third quarter) stood at ₦153.29 trillion
+(US$103.94 billion) This indicates an increase 0f ₦0.89 trillion (0.58
+percent) when compared to the ₦152.40 trillion (US$99.66 billion) recorded
+at the end of June 2025. The breakdown comprised of ₦81.82 trillion
+(US$55.47 billion) or 53.37 percent for domestic debt stock while the
+balance of ₦71.48 trillion (US$48.46 billion) or 46.63 percent was for
+external debt stock. This translates to a net present value of total public
+debt/GDP ratio of 38.57 percent as at the end of September, 2025. This is
+below the country’s threshold of 40 Percent and the international threshold
+of 56 percent for comparator countries.
+
+The price of crude oil in the international market averaged US$68.50 per
+barrel in the third quarter of 2025 which is US$5.50 per barrel (7.43
+percent) and US$6.50 per barrel (8.67 percent) lower than US$74,00 per
+barrel in the second quarter and the US$75.00 per barrel bench mark price
+for 2025 budget. However, the nation in the third quarter of 2025 recorded
+an average daily oil production of 1.64 million barrels per day (mbpd),
+higher than the daily average production of 1.47 mbpd recorded in the
+same quarter of 2024 by 0.17 mbpd but lower than the second quarter of
+2025 production volume of 1.68 mbpd by 0.04mbpd and the production
+benchmark of 2.12mbpd by 0.48mbpd.
+
+Gross Oil Revenue stood at ₦4.87 trillion in the third quarter representing a
+shortfall of ₦7.88 trillion (61.80 percent) from the ₦12.76 trillion prorate
+projected quarterly gross oil revenue in the 2025 Budget. It was however,
+₦0.25 trillion (5.13 percent) above the actual gross oil revenue of ₦4.62
+trillion generated in the corresponding period of 2024. The gross non-oil
+revenue of ₦6.52 trillion received in the quarter under review signified an
+
+                                     xiii
+increase of ₦468.58 billion (7.74 percent) above the quarterly estimate of
+₦6.05 trillion. The net distributable revenue for the three tiers of
+government after cost deductions stood at ₦10.29 trillion in the third quarter
+of 2025, representing a shortfall of ₦6.57 trillion (38.98 percent).
+
+The sum of ₦10.22 trillion was prorated for funding the quarterly FGN
+budget in the 2025 fiscal year. This comprises ₦5.25 trillion (51.37 percent)
+oil revenue and ₦4.97 trillion (48.63 percent) other revenues. The amount
+received in the review period was ₦7.70 trillion. This was ₦2.52 trillion
+(24.64 percent) below the quarterly budget projection but ₦1.62 trillion
+(21.04 percent) higher than the ₦6.08 trillion reported in the third quarter of
+2024.
+The FGN continued to pursue its goal of reducing recurrent expenditure
+growth as stated in the 2025-2027 MTEF/FSP. Key initiatives aimed at
+reducing recurrent costs were therefore implemented vigorously during the
+period. This includes the embargo on unapproved recruitment by MDAs. All
+requests for recruitment and enrolment of staff into the FGN payroll are
+required to among others first seek clearance from Budget Office of the
+Federation.
+Total expenditure of Government in the third quarter of 2025 stood at ₦8.03
+trillion representing a decrease of ₦5.71 trillion (41.57 percent) from the
+₦13.75 trillion prorate quarterly budget for the period. It was however ₦0.39
+trillion (4.86 percent) above the ₦7.64 trillion reported in the third quarter of
+2024. A total of ₦2.66 trillion was spent on non-debt recurrent expenditure
+in the third quarter of 2025. This represents a decrease of ₦739.01 billion
+(21.75 percent) from the quarterly estimate of ₦3.40 trillion but a ₦0.83
+trillion (31.20 percent) increase from the ₦1.83 trillion recorded in the third
+quarter of 2024. Statutory Transfer amounts to ₦360.32 billion during the
+review period.
+Total Debt Service in the third quarter of 2025 stood at ₦3.41 trillion,
+indicating a decrease of ₦171.90 billion (4.80 percent) below the ₦3.58
+trillion projected for the quarter. The sum of ₦1.80 trillion was projected for
+domestic debt servicing during the period under review. The amount used
+
+                                       xiv
+for domestic debt servicing was however ₦111.07 billion or 6.18 percent
+above the projection for the quarter. External debt service was ₦1.69 trillion
+in the quarter, ₦211.72 billion or 12.55 percent below the prorate projected
+figure for the period.
+The revenue and expenditure outturn of the Federal Government resulted
+in a fiscal deficit of ₦0.33 trillion in the third quarter of 2025. This was
+₦3.20 billion (90.68 percent) below the projected quarterly fiscal deficit of
+₦3.53 trillion. This translates to a deficit to GDP ratio of 2.29 percent in the
+quarter under review which is within the 3 percent threshold for the country
+and the ECOWAS convergence criteria. The Q3 2025 fiscal deficit was also
+by far lower than the ₦3.17 trillion deficit recorded in the third quarter of
+2024. The deficit was financed through privatization proceeds and domestic
+borrowing. Available deficit financing items include domestic borrowing of
+₦970.00 billion, privatization proceeds of ₦120.61 billion and Multi-
+lateral/Bi-lateral Project-tied loans of ₦3.13 trillion in the period under
+review.
+Overall, the nation’s economy grew by 3.98 percent in the third quarter of
+2025, an indication of improvement in economic performance and
+economic stability. This results from the various economic policy measures
+being implemented by the Federal Government. It is expected that the
+economy will continue to improve in subsequent quarters of 2025.
+Sustaining efforts to address legacy issues in crude oil production, as well
+as the deepening of reforms in various sectors of the economy remained
+critical to recovery. Specifically, improved fiscal management including
+those to drive revenue mobilization and accounting for government
+remained key. Others include enhanced power supply, security of lives and
+properties and government interventions, especially to protect the
+vulnerable people and businesses, among others.
+
+
+
+
+                                       xv
+1.0   INTRODUCTION
+
+The Federal Budget is an important tool used in achieving Government’s
+strategic objectives and plans for the socio-economic development of the
+nation. It shows the allocation of resources to different sectors/agencies by
+the Government in its effort to deliver public goods/services to the people.
+The Federal Government Budget is not all about expenditure allocations as
+it is often assumed by many. Revenue remains a critical and vital
+component of the FGN budget.
+The 2025 Budget was titled “Budget of Restoration: Securing Peace,
+Rebuilding Prosperity.” Allocations to MDAs were guided by the strategic
+objectives of the National Development Plan 2021-2025, which are:
+diversifying the economy, with robust MSME growth; investing in key
+infrastructure; strengthening security and ensuring good governance;
+enabling a vibrant, educated and healthy populace; reducing poverty; and
+minimizing regional, economic and social disparities.
+The 2025 Appropriation, was designed to further deliver on the reflationary
+policies of the 2023 and 2024 Budgets, which helped sustain the recovery
+and growth of the economy. It was prepared taking into consideration the
+policies/strategies contained in the 2025-2027 Medium Term Expenditure
+Framework (MTEF) and Fiscal Strategy Paper (FSP). The Budget was
+prepared using the performance budget approach and was in line with the
+government’s development priorities, as articulated in the National
+Development Plan (NDP) 2021 to 2025.
+The 2025-2027 MTEF and FSP provided the economic framework for the
+2025 Budget, along with fiscal policy objectives and spending priorities of
+the Government over the period. It also shows the plans for achieving
+Government’s defined objectives and highlights the key assumptions
+behind revenue estimates and fiscal targets as well as possible fiscal risks
+over the medium term. Furthermore, it articulates the nature of the Federal
+Government’s debt liabilities, their fiscal consequences, and measures
+aimed at reducing them. It also provides the foundation for the preparation
+of revenue and expenditure estimates of the annual FGN budget. Hence,
+the MTEF represents efforts towards multi-year perspective in budgeting.
+
+                                     xvi
+Revenue generation remains the main fiscal challenge of the Federal
+Government. The systemic resource mobilization problem has been
+compounded by recent slowdown in economic growth. Several measures
+are however being implemented under the Strategic Revenue Growth
+Initiatives to improve government revenue while efforts to create fiscal
+prudence is being prioritized with emphasis on achieving value for money.
+These measures include: Improving the tax administration framework
+including tax filing and payment compliance; Evaluation of the process and
+policy effectiveness of Fiscal Incentives, including; Review of Sectors
+eligible for Pioneer Tax Holiday Incentives under the Industrial
+Development Income Tax Relief Act (‘IDITRA’); Dimensioning the cost of
+tax waivers/concessions, and evaluating their policy effectiveness; Setting
+annual ceilings on Tax Expenditures to better manage their impact on
+already constrained government revenues; and Ensuring that MDAs
+appropriately account for and remit their internally generated revenue.
+Others measures include: Identifying and plugging existing revenue
+leakages to enhance tax compliance and reduce tax evasion; Leveraging
+technology and automation; plugging fiscal drainers like subsidies. To
+further improve the Independent Revenue collection, Government aims to
+optimize the operational efficiencies of revenue generation and remittance
+of GOEs.
+The strategies to improve revenue mobilization is being sustained in 2025
+with the goal of achieving the following objectives: Enhancing tax and
+excise revenues through policy reforms and tax administration measures;
+Reviewing the policy effectiveness of tax waivers and concessions;
+Boosting customs revenue through the e-Customs and Single Window
+initiatives; and Safe guarding and growing revenues from the oil and gas
+sector. The target over the medium term is to grow the Revenue-to-GDP
+ratio from about 8 percent currently to 15 percent by 2025. At that level of
+revenues, the Debt-Service-to-Revenue ratio will cease to be worrying. In a
+simple term, Nigeria does not have a debt sustainability problem, but a
+revenue challenge which the present government is determined to tackle
+so as to ensure that public debts remain sustainable.
+
+                                    xvii
+Very importantly, the government is augmenting available resources with
+loans to finance critical development projects and programmes aimed at
+improving the economic environment and ensuring effective delivery of
+public services to the people. Focus has been on: the completion of major
+road and rail projects; the effective implementation of power sector
+projects; the provision of potable water; construction of irrigation
+infrastructure and dams across the country; and critical health projects
+such as the strengthening of national emergency medical services and
+ambulance system, procurement of vaccines, polio eradication and
+upgrading of Primary Health Care Centre’s across the six geopolitical
+zones.
+Defence and internal security continue to be top priority of the FGN due to
+its promise to ensure the security of life, property and investment
+nationwide by assuring that our gallant men and women in the armed
+forces, police and paramilitary units are properly equipped, remunerated
+and well-motivated. The 2024 budget is also the first in our history, where
+MDAs were clearly advised on gender responsive budgeting. These are
+part of critical steps in FGN efforts to distribute resources equitably and
+also to reach out to the vulnerable groups of our society.
+In 2025, Government continues to strengthen the frameworks for
+concessions and Public Private Partnerships (PPPs). Capital projects that
+are good candidates for PPP by their nature are being developed for
+private sector participation. Also, government is exploring available
+opportunities in the existing ecosystem of green finance including the
+implementation of the Sovereign Green Bond Programme and leveraging
+debt-for-climate swap mechanisms.
+This Report provides detailed information on the 2025 Second Quarter
+Budget Implementation. The other parts of the Report are arranged as
+follows: Following this introductory section, Section 2 reviews
+macroeconomic performance, highlighting the performance of the real,
+monetary and external sectors. Section 3 presents an analysis of
+Government’s revenue receipts and expenditure in the period under review,
+while Section 4 is a brief conclusion of the Report.
+
+                                    xviii
+2.0   MACROEONOMIC DEVELOPMENT AND ANALYSIS
+2.1   Performance of the Global Economy
+2.1.1 Global Economic Development
+The global economic environment remains broadly resilient but uneven,
+reflecting a balance between supportive macroeconomic conditions and
+persistent structural and geopolitical risks. Global output is projected to
+stabilize at 3.3 percent in 2026 and 3.2 percent in 2027, broadly in line with
+2025 performance, underpinned by strong technology-driven investment as
+well as relatively accommodative financial conditions and fiscal support in
+major economies.
+Inflationary pressures continue to moderate, with global headline inflation
+expected to decline from 4.1 percent in 2025 to 3.8 percent in 2026 and 3.4
+percent in 2027, although disinflation is proceeding at a slower pace in the
+United States compared to other advanced economies. At the same time,
+global financial conditions remain broadly supportive despite episodic
+volatility, elevated sovereign yields, and rising concentration risks in
+technology equity markets.
+Global trade is expected to decelerate in the near term, with volume growth
+declining from 4.1 percent in 2025 to 2.6 percent in 2026, before recovering
+moderately in 2027. This reflects lingering trade policy adjustments, front-
+loading effects, and continued uncertainty despite some easing in trade
+tensions.
+Despite the baseline resilience, risks to the global outlook remain tilted to
+the downside. Key risks include: potential correction in AI-driven asset
+valuations and investment, re-escalation of trade tensions and protectionist
+policies, geopolitical conflicts disrupting supply chains and commodity
+markets, and elevated global public debt and tightening financial
+conditions. On the upside, accelerated AI adoption and improved trade
+cooperation could strengthen investment flows and global efficiency.
+From a policy perspective, the global outlook underscores the need for:
+fiscal consolidation and debt sustainability, data-driven and credible
+monetary policy, structural reforms to boost productivity and resilience, and
+enhanced international cooperation to reduce policy uncertainty and trade
+frictions.
+2.2   DOMESTIC MACROECONOMIC PERFORMANCE
+2.2.1 Development in Real Sector
+2.2.1.1 GDP Growth
+Gross Domestic Product grew by 3.98% (year-on-year) in real terms in the
+third quarter of 2025. This growth rate is higher than the 3.86% recorded in
+the third quarter of 2024. During the quarter under review, agriculture grew
+by 3.79%, an improvement from the 2.55% recorded in the corresponding
+quarter of 2024. The growth of the industry sector stood at 3.77% from
+2.78% recorded in the third quarter of 2024, while the Services sector
+recorded a growth of 4.15% from 4.97% in the same quarter of 2024. In
+terms of share of the GDP, the services sector contributed more to the
+aggregate GDP in the third quarter of 2025 at 53.02% compared to the
+corresponding quarter of 2024 at 52.93%. In the quarter under review,
+aggregate GDP at basic price stood at N113.59 trillion in nominal terms.
+This performance is higher when compared to the third quarter of 2024,
+which recorded an aggregate GDP of N96.16 trillion, indicating a year-on-
+year nominal growth of 18.12%.
+
+Figure 2.1 GDP Percentage Growth (Q1 2021 – Q3 2025)
+ 6
+
+ 5
+
+ 4
+
+ 3
+
+ 2
+
+ 1
+
+ 0
+        2021          2022               2023                   2024   2025
+
+                       Quarter1   Quaretr2       Quarter3   Quarter4
+
+
+
+
+Source: National Bureau of Statistics
+                                             2
+2.2.1.2 Oil Sector
+The nation recorded an average daily oil production of 1.64 million barrels
+per day (mbpd) in the third quarter of 2025, higher than the daily average
+production of 1.47 mbpd recorded in the same quarter of 2024 by 0.17
+mbpd but lower than the second quarter of 2025 production volume of 1.68
+mbpd by 0.04mbpd. The real growth of the oil sector was 5.84 (year-on-
+year) in Q3 2025, indicating an increase of 0.18 percentage points relative
+to the rate recorded in the corresponding quarter of 2024 (5.66%).
+
+Growth decreased by 14.62 percentage points when compared to the
+20.46% in Q2 2025. On a quarter-on-quarter basis, oil sector growth
+declined by 5.53% in Q3 2025. The Oil sector contributed 3.44% to the total
+real GDP in Q3 2025, up from the 3.38% recorded in the corresponding
+period of 2024, but down from the 4.05% contributed in the preceding
+quarter.
+
+Figure 2.2 Oil and Non-Oil Real GDP Growth Rate Percentage (Q1 2022 – Q3 2025
+ 30
+
+ 20
+
+ 10
+
+  0
+        Q1     Q2     Q3     Q4     Q1     Q2     Q3     Q4       Q1     Q2     Q3     Q4     Q1     Q2     Q3
+ -10   2022   2022   2022   2022   2023   2023   2023   2023     2024   2024   2024   2024   2025   2025   2025
+
+ -20
+
+ -30
+
+                                                  OIL       NON OIL
+
+Source: National Bureau of Statistics, 2025
+
+
+2.2.1.3 Non-Oil Sector
+The non-oil sector grew by 3.91% in real terms during the reference quarter
+(Q3 2025). This rate was higher by 0.11 percentage points compared to the
+rate recorded in the same quarter of 2024, which was 3.79% and higher
+than the 3.64% recorded in the second quarter of 2025. This sector was
+
+                                                        3
+driven in the third quarter of 2025 mainly by Agriculture (Crop production);
+Information and Communication (Telecommunications); Real Estate;
+Financial and Insurance (Financial Institutions); Trade; Construction; and
+Manufacturing, accounting for positive GDP growth.
+In real terms, the non-oil sector contributed 96.56% to the nation’s GDP in
+the third quarter of 2025, lower than the share recorded in the third quarter
+of 2024, which was 96.62% and higher than the rate recorded in the
+second quarter of 2025 at 95.95%.
+
+2.2.2 Price Developments
+In September 2025, the Headline inflation rate eased to 18.02% relative to
+the August 2025 headline inflation rate of 20.12%. The September 2025
+Headline inflation rate showed a decrease of 2.1 percentage points
+compared to the August 2025 Headline inflation rate. On a year-on-year
+basis, the Headline inflation rate was 14.68 percentage points lower than
+the rate recorded in September 2024 (32.70%). This shows that the
+Headline inflation rate (year-on-year basis) decreased in September 2025
+compared to the same month in the preceding year (i.e., September 2024),
+though with a different base year, November 2009 = 100.
+The Food inflation rate in September 2025 was 16.87% on a year-on-year
+basis. This was 20.9 percentage points lower compared to the rate
+recorded in September 2024 (37.77%). The significant decline in the
+annual food inflation figure is technically due to the change in the base
+year. The “All items less farm produces and energy” or Core inflation, stood
+at 19.53% in September 2025 on a year- on- year basis, a decline of 7.9
+percentage points when compared to the 27.43% recorded in September
+2024.
+
+Figure 2.3: Inflation Rate (September, 2024 – September, 2025)
+
+ 60
+
+ 40
+
+ 20
+
+ 0
+         Sep-24 Oct.24 Nov.24 Dec.24 Jan. 25 Feb. 25 Mar. 25 Apr.25 May. 25 Jun. 25 Jul. 25 Aug. 25 Sep. 25
+
+                     HEADLINE INFLATION          CORE INFLATION           FOOD INFLATION
+
+Source: National Bureau of Statistics, 2025
+                                                   4
+2.2.3      Money Market Developments
+Monetary aggregates increased in the review period relative to the first
+quarter of 2025. Broad Money Supply (M2) increased by ₦0.53 trillion (0.45
+percent) from ₦117.24 trillion in June to ₦117.77 trillion in September,
+2025. Net Domestic Credit (NDC) decreased by 3.20 percent (₦3.2 trillion)
+from ₦99.86 trillion in June to ₦96.66 trillion in September, 2025.
+
+The decrease in Net Domestic Credit (NDC) was affected by Net Credit to
+Government and Credit to Private Sector during the period under review.
+Net Credit to Government increased by 1.81 percent (₦0.43 trillion) from
+₦23.73 trillion in June to ₦24.16 trillion in September, 2025. However,
+Credit to Private Sector decreased by 4.78 percent (₦3.64 trillion) from
+₦76.14 trillion in June to ₦72.50 trillion in September, 2025. The Central
+Bank of Nigeria retained the Monetary Policy Rate (MPR) at 27.50 in the
+review period. The asymmetric corridor around the MPR was also retained
+at +500/-100 basis points. The Cash Reserve Ratio (CRR) remained at
+50.00 percent during the period, while the Liquidity Ratio was equally
+retained at 30.0 percent in the review period.
+
+Figure 2.4: M2 Growth Rate and Interest Rates Trend (January – September, 2025)
+ 60
+ 40
+ 20
+  0
+ -20    24.DEC   JAN.25    FEB.      MAR.   APR. 25     MAY. 25    JUN.25   JUL.25     AUG.25   SEP.25
+
+                    M2 Growth Rate          MPR                        Prime Lending Rate
+                    Maximun Lending Rate    Inter-Bank Call Rate
+
+Source: Central Bank of Nigeria, 2025
+The above developments led to increase in the deposit and lending rates in
+the economy. The average interbank call rate increased by 3.66 percentage
+points in June to 26.06 percent in September, 2025. The average prime
+lending rate also increased from 18.19 percent in June to 18.90 percent in
+September, 2025 while average maximum lending rate moved from 29.51
+percent in June to 29.84 percent in September, 2025.
+
+                                                    5
+2.2.4     Developments in the External Sector
+2.2.4.1 External Trade
+Nigeria's total merchandise trade stood at ₦38.94 trillion in Q3, 2025. This
+represents an increase of 8.71% over the value (₦35.82 trillion) recorded in
+the corresponding period of 2024 and an increase by 2.36% compared to
+the value recorded in the preceding quarter (₦38.04 trillion). In the quarter
+under review, exports accounted for 58.59% of total trade with a value of
+₦22.81 trillion, showing an increase of 11.08% over the value recorded in
+the corresponding quarter of 2024 (₦20.54 trillion) and by 0.28% compared
+to the value recorded in Q2, 2025 (₦22.75 trillion). Analysis shows that
+crude oil remained Nigeria's major exported commodity in the third quarter
+of 2025 but the dominance has waned over the recent period. The value of
+Crude Oil exports stood at ₦12.81 trillion representing 56.14% of total
+exports in the review period.
+A further breakdown reveals that the value of non-crude oil exports stood at
+₦10.01 trillion accounting for 43.86% of total exports; of which non-oil
+products contributed ₦3.00 trillion or 13.14% of total exports. On the other
+hand, imports accounted for 41.41% of total trade in the third quarter of
+2025, with a value of ₦16.12 trillion representing a 5.51% increase
+compared to ₦15.28 trillion recorded in Q3 2024, and 5.47% increase from
+₦15.29 trillion recorded in Q2 2025.
+
+2.2.4.2    Balance of Trade
+
+The merchandise trade balance for Q3 2025 remained positive at ₦6.69
+trillion, indicating a decrease of 10.36% compared to the value recorded in
+the preceding quarter
+
+2.2.4.3 Exchange Rates
+The exchange rate in the Investors and Exporters segment of the foreign
+exchange increased to ₦1,497.79/US$ in September by ₦52.00/US$ (3.36
+percent) from ₦1,549.79/US$ in June, 2025. The naira however
+appreciated when compared to ₦1,618.22/US$ recorded in September,
+2024 by ₦120.43/US$ (7.44 percent). There was no data for the
+Official/Inter-Bank segment and Bureau-de-Change (BDC) segments of the
+foreign exchange market.
+
+
+
+                                      6
+Figure 2.5: Naira/US$ Exchange Rates Trend (Sept. 2024 – Sept. 2025)
+
+ 1,700.00
+
+ 1,650.00
+
+ 1,600.00
+
+ 1,550.00
+
+ 1,500.00
+
+ 1,450.00
+
+ 1,400.00
+                    SEP. 24 OCT.24 NOV.24 DEC.24 JAN. 25 FEB. 25 MAR. APR. 25 MAY. 25 JUN. 25 JUL;.25 AUG.25 SEP.25
+                                                                  25
+
+                                                               I&E
+
+
+Source: Central Bank of Nigeria, 2025
+
+2.2.4.4               External Reserves
+
+Data from the CBN shows that Nigeria’s gross external reserve increased
+at the end of the third quarter of 2025. The reserve position moved by
+US$4.91 billion (12.98 percent) from US$37.81 billion in June to US$42.72
+billion in September, 2025. Similarly, it increased from the amount in the
+corresponding period in 2024 which was US$39.29 billion by US$3.43
+billion (8.74 percent). The level of external reserves is anticipated to go
+higher in subsequent quarters due to expected improvement in crude oil
+production and prices in the near term.
+
+Figure 2.6: Level of External Reserves in Billion Dollars (Sept. 2024 – September 2025)
+                     44
+                     43
+                     42
+                     41
+   Axis Title
+
+
+
+
+                     40
+                     39
+                     38
+                     37
+                     36
+                     35
+                           SEP.   OCT.   NOV.   DEC.   JAN.   FEB.   MAR. APR.2 MAY.     JUN.        AUG.2
+                                                                                              JUL.25       SEP.25
+                            24     24     24     24     25     25     25    5    25       25           5
+                Ext Reserve 39.29 39.71 40.33 40.19 38.71 38.44 37.82 38.92 38.10 37.81 40.51 41.69 42.77
+
+Source: Central Bank of Nigeria, 2025
+
+                                                               7
+2.2.5     Debt Stock
+2.2.5.1 Total Public Debt Stock
+The total public debt stock as at 30th September, 2025 (third quarter) stood
+at ₦153.29 trillion (US$103.94 billion) This indicates an increase of ₦0.89
+trillion (0.58 percent) when compared to the ₦152.40 trillion (US$99.66
+billion) recorded at the end of June 2025. The breakdown comprised of
+₦81.82 trillion (US$55.47 billion) or 53.37 percent for domestic debt stock
+while the balance of ₦71.48 trillion (US$48.46 billion) or 46.63 percent was
+for external debt stock. This translates to a net present value of total public
+debt/GDP ratio of 38.57 percent as at the end of September, 2025. This is
+below the country’s threshold of 40 Percent and the international threshold
+of 56 percent for comparator countries.
+Figure 2.7: Total Public Debt Stock (Third Quarter 2025)
+
+
+
+                                                                  Eternal Debt
+                                                                      47%
+               Domestic Debt
+                  53%
+
+
+
+
+                               Eternal Debt       Domestic Debt
+
+
+Source: Debt Management Office, 2025
+
+2.2.5.2   Domestic Debt Stock
+The federal Government’s domestic debt stock stood at ₦77.81 trillion as at
+the end of June, 2025, representing an increase of ₦1.22 trillion (1.59
+percent) above the ₦76.59 trillion recorded in the second quarter of 2025. It
+was also ₦8.59 trillion (12.41 percent) above the ₦69.22 trillion reported in
+the corresponding period of 2024. The increase in domestic debt relative to
+the second quarter of 2024 was due the new issuance of FGN bonds
+during the period.
+
+
+                                              8
+A breakdown of the domestic debt stock as at 30th June, 2025 reveal that
+₦61.99 trillion (79.67 percent) is for FGN Bonds, ₦12.68 trillion (16.30
+percent) is for Nigerian Treasury Bills (NTBs), ₦97.46 billion (0.13 percent)
+is for FGN Savings Bonds, ₦1.29 trillion (1.66 percent) is for FGN Sukuk,
+₦62.36 billion (0.08 percent) is for Green Bond and ₦1.68 trillion (2.17
+percent) is for Promissory Notes.
+2.5.3   External Debt Stock
+Nigeria’s external debt stock as at 30th September, 2025 stood at US$48.46
+billion. This represents an increase of US$1.48 billion (3.15 percent) and
+US$5.43 billion (12.62 percent) when compared to the US$46.98 billion
+reported in the second quarter of 2025 and the US$43.03 billion in the
+correspondent quarter of 2024 respectively.
+A breakdown of the external debt stock as at 30th September, 2025
+revealed that Multilateral Debts amounted to US$23.41 billion (48.31
+percent), Bilateral Debts amounted to US$6.29 billion (12.97 percent),
+commercial (Euro-Bond) amounted to US$17.32 billion (35.74 percent)
+while syndicate loan and Deutsche bank A. G amounted to US$1.45 billion
+(2.98 percent)
+
+
+
+
+                                      9
+3.0 FINANCIAL ANALYSIS OF THE 20224 BUDGET IMPLEMENTATION
+3.1 Key Assumptions and Projections
+The FGN 2025 Budget was based on the 2025-2028 Medium Term Fiscal
+Framework and Fiscal Strategy Paper (MTFF/FSP) which was in line with
+the Government’s National Development Plan 2021-2025. Table 3.1
+presents the key assumptions and targets over the period 2021-2025.
+Table 3.1: Key Budget Assumptions and Targets, 2021 - 2025
+
+
+
+
+Source: BOF, NNPC, FIRS, and NCS, 2025
+
+
+                                     10
+3.1.1 Budget Benchmark Oil Price and Production
+The benchmark price of oil for the 2025 Budget was projected at
+US$75.00/barrel while benchmark oil production was estimated at
+2.12mbpd. Government continues to use benchmark oil production and
+price for the yearly budget so as to insulate budget expenditures from the
+instabilities in domestic production and the price of oil in the global market.
+
+Budgeted crude oil output was projected upward from 1.78mbpd in 2024 to
+2.12mbpd in 2025 with a decrease in the cost outlay projected against
+2024. The Technical Cost comprising average of operating and capital
+expenses were reviewed downward in the 2025 fiscal year when compared
+to the rates in 2024 for both the Joint Ventures (JVs) and the Independent
+Contracts. The average expenses [Capital (T1) and Operating (T2)] for the
+JVs production arrangement decreased from US$33.34 per barrel in 2024
+to US$21.76 per barrel in 2025 indicating a decrease of US$11.58 per
+barrel in the period.
+
+The average expenses for the Independent Contracts were increased to
+US$28.64 per barrel in 2025. Similarly, the average expenses [Capital (T1)
+and Operating (T2)] for the Production Sharing Contracts remained
+constant at U$25.15 per barrel in 2024 and 2025.
+
+The share of oil production by business arrangement remained relatively
+stable with the JVs and PSCs both dominating at approximately 33.96
+percent each. The share of Independent Contract decreased from 15.8
+percent in 2024 to 15.17 percent in 2025. Information on expected
+contributions of oil production by business arrangement are presented in
+Figure 3.1 while the analysis of contributions and duties for key oil taxes
+that are projected to accrue to the Federation are also represented in Table
+3.2. These rates have some change from the rates in the 2024 budget
+framework.
+
+
+
+
+                                      11
+Figure 3.1: Budget Oil Production by Business Arrangements 2021-2025
+          4
+        3.5
+          3
+        2.5
+          2
+        1.5
+          1
+        0.5
+          0
+                                                                                   Modified
+                  Prod.
+                            Joint  Independ Marginal External   Equity Repayme       Carry Alternativ Service
+                 Sharing
+                          Ventures    ents   fields Financing Financing nt Arrears Arrangem e Fundung Contracts
+                Contracts
+                                                                                      ent
+        2025       0.72         0.72          0.33          0.02          0             0          0.06         0.01            0            0
+        2024      0.779        0.635         0.284        0.081           0             0            0            0             0            0
+        2023      0.554        0.683         0.228        0.086         0.06            0         0.069         0.082           0            0
+        2022       0.47         0.66          0.3           0.04                                   0.07         0.07            0            0
+        2021       0.81         0.72          0.19          0.04        0.04                       0.09         0.07            0            0
+
+                                                     2021       2022      2023       2024       2025
+
+Source: NAPIMS/NNPC, 2025
+
+Table 3.2: Detailed Assumptions for Oil Production and Taxes (2021 - 2025)
+                                                                            2023
+                            2021                    2022                    +F1:N11Prod                2024                      2025
+                            production 2021         production 2022         uction       2023          production 2024           Production 2025
+Share+A1:J21+A1:K17 of Production
+                            volume      percentage
+                                               2018 volume      Percentage Volume        Percentage volume          percentage Volume        Percentage
+Joint Ventures                    0.716      36.64%      0.664       39.80%        0.683        38.76        0.635          35.8        0.72     33.96%
+Altetrnative Funding                                          0       0.00%            0          0.00            0            0           0           0
+External Financing                0.041       2.10%      0.056        3.36%         0.06          3.41            0            0           0           0
+Modified Carry Arrangement        0.067       3.43%      0.067        4.02%        0.082          4.65            0            0        0.12        5.66
+Production Sharimg Contract       0.812      41.56%      0.469       28.13%        0.554        31.44        0.779          43.9        0.72       33.96
+Idependents                        0.19       9.72%      0.302       18.12%        0.228        12.94        0.281          15.8        0.33       15.17
+Service Contract                  0.003       0.15%      0.002        0.12%            0          0.00       0.081             0           0           0
+Marginal                          0.035       1.79%       0.04        2.40%        0.086          4.88            0          4.6        0.17        8.02
+Base Production                                             1.6      95.98%        1.693        96.08          1.78          100
+Repayment Arrears                  0.09       4.61%      0.067        4.02%        0.069          3.92            0            0        0.06        2.83
+Equity Financing                                                                                  0.00            0            0           0o
+Total oil Production              1.954     100.00%      1.667         100%        1.762       100.00          1.78          100        2.12         100
+PPT Rates
+weighed Average
+JV/AF/Independent/Marginal                   85.00%                     85%                   85.00%                     85.00%         30%         30%
+Weighed Average PSC                          50.12%                  50.10%                   50.10%                     50.10%         30%         30%
+Weighed Average SC                           85.00%                     85%                   85.00%                     85.00%
+Royalties Fares
+Weighed Average JV                           18.67%                  19.70%                   19.80%                     19.80%      16.60%      16.60%
+Weighed Average-
+Independents                                 19.31%                  17.70%                   17.50%                     17.50%      16.90%      16.90%
+Weighed Average-Marginal                      9.29%                   4.10%                     3.00%                     3.00%       7.90%       7.90%
+Weighed Average PSC                          10.00%                  10.40%                   11.50%                     11.50%      12.50%      12.50%
+Weighed Averag-SC Oil                        18.50%                     20%                   20.00%                     20.00%
+
+Source: NNPC and BOF, 2025
+                                                                          12
+3.1.2 Analysis of Revenue Performance
+3.1.3 Performance of Key Oil Revenue Parameters
+The crude oil price in the international market averaged US$68.50 per
+barrel in the third quarter of 2025 which is US$5.50 per barrel (7.43
+percent) and US$6.50 per barrel (8.67 percent) lower than US$74,00 per
+barrel in the second quarter and the 2025 budget US$75.00 per barrel
+benchmark price.
+
+Average daily oil production was 1.64 million barrels per day (mbpd) in the
+third quarter of 2025, higher than the daily average production of 1.47
+mbpd recorded in the same quarter of 2024 by 0.17 mbpd. It is however
+lower than the second quarter of 2025 production volume of 1.68 mbpd by
+0.04mbpd and the production benchmark of 2.12mbpd by 0.48mbpd.
+
+Nigeria's oil sector faces significant challenges including persistent crude
+oil theft, pipeline vandalism security challenges leading to production
+declines and supply disruptions. Other key issues are under-investment in
+modern technology and infrastructure, corruption, regulatory uncertainties,
+and (though now subsiding) the country's overreliance on oil exports which
+makes it vulnerable to market volatility.
+
+3.2 Aggregate Revenue of the Federation
+In the 2025 Fiscal Framework, Gross Federally Collectible Revenue is
+projected at ₦78.08 trillion, comprising of ₦51.05 trillion (65.38 percent) Oil
+Revenue and ₦27.03 trillion (34.62 percent) Other Revenues. This
+translates to a prorate quarterly Gross Federally Collectible Revenue
+projection of ₦19.52 trillion for 2025.
+3.3 Oil Revenue Performance
+Gross Oil Revenue stood at ₦4.87 trillion in the third quarter of 2025, ₦7.88
+trillion (61.80 percent) lower than the 2025 quarterly budget estimate. The
+performance was however ₦0.10 trillion (2.10 percent) above the ₦4.77
+trillion generated in the second quarter of 2025 and ₦0.25 trillion (5.41
+percent) above the ₦4.62 trillion in the corresponding period of 2024.
+
+
+                                      13
+A breakdown of the oil revenue performance in the third quarter of 2025
+showed that Concessional Rentals of ₦7.89 billion and Miscellaneous
+(Pipeline Fees etc.) of ₦9.65 billion exceeded their quarterly budget
+estimate of ₦1.03 billion and ₦5.86 billion by ₦6.86 billion (667.50 percent)
+and ₦3.79 billion (64.69 percent).
+However, other oil revenue items performed below their respective
+quarterly budget projections. Crude Oil & Gas Sales of ₦622.99 billion,
+Petroleum Profit & Gas Taxes of ₦1.97 trillion, Royalties (Oil & Gas) of
+₦2.01 trillion and Incidental Oil Revenue (Royalty Recovery & Marginal
+Field Licenses) of ₦37.00 billion fell below their quarterly estimate of ₦1.18
+trillion, ₦7.85 trillion, ₦3.43 trillion and ₦295.88 billion by ₦555.20 billion
+(47.12 percent), ₦5.87 trillion (74.82 percent), ₦1.42 trillion (41.41 percent)
+and ₦258.88 billion (87.49 percent) respectively. On the other hand, Gas
+Flared Penalty and Exchange Gain which had zero projection, yielded
+₦181.61 billion and ₦28.65 billion in the quarter under review. Please see
+Table 3.4.
+3.3.1.   Net Oil Revenue
+The Net Oil Revenue that accrued into the Federation Account in the third
+quarter of 2025 was ₦4.18 trillion, depicting a decrease of ₦6.69 trillion
+(61.53 percent) from the estimated quarterly budget of ₦10.88 trillion (see
+Table 3.4). The inflow was however higher than the ₦4.10 trillion net oil
+revenue performance recorded in the second quarter of 2025 by ₦84.00
+billion (2.05 percent). It was also higher than the ₦4.00 trillion reported in
+the corresponding period of 2024 by ₦0.18 trillion (4.50 percent).
+The low Oil Revenue performance in the third quarter of 2025 when
+compared with the quarterly budget projection could be attributed to the
+decrease in oil production and lifting which was also due to low sector
+investment, fluctuating global oil prices and high fiscal deduction including
+the generous allowance for NNPC share of the revenue as provided in the
+Petroleum Industry Act (PIA).
+
+
+
+
+                                      14
+3.3.2   Year to Date Oil Revenue Performance
+A breakdown of the revenue by sub-head and on a year-on-year basis
+showed that Concessional Rentals of ₦32.72 billion and Miscellaneous
+(Pipeline Fees etc.) of ₦39.38 billion surpassed their three-quarter
+projections of ₦15.07 billion and ₦15.02 billion by ₦29.63 billion (960.49
+percent) and ₦21.80 billion (123.99 percent) respectively.
+Other oil revenue items performed below their respective three-quarter
+projections. Crude Oil and Gas Sales of ₦1.33 trillion, Petroleum Profit and
+Gas Taxes of ₦6.14 trillion, Royalties (Oil & Gas) of ₦5.54 trillion and
+Incidental Oil Revenue (Royalty Recovery & Marginal Field Licenses) of
+₦475.90 billion were below their prorated three-quarter projections of ₦3.53
+trillion, ₦23.54 trillion, ₦10.30 trillion and ₦887.65 billion by ₦2.20 trillion
+(62.61 percent), ₦17.40 trillion (73.92 percent), ₦4.75 trillion (46.16
+percent) and ₦411.74 billion (46.39 percent) respectively. (Table 3.4).
+However, Gas Flared Penalty and Exchange Gain which had zero three-
+quarter projections, yielded ₦448.86 billion and ₦176.96 billion in the
+quarter under review. (Table 3.4). These low performances were mainly as
+a result of the lower-than-projected oil production and international oil
+prices during the review period.
+Table 3.3: Third Quarter 2024 - 2025 Revenue Performance
+                                         2024            2025             Variance
+           Revenue Items             Third Quarter   Third Quarter   3rd Quarter 2025 Vs
+                                         Actual          Actual        3rd Quarter 2024
+Oil Revenue                                N'bns                        N'bns        %
+Crude Oil Sales                           216.58          622.99       406.40    187.64
+Petroleun Profit Tax (PPT)              1,945.84        1,975.95        30.11      1.55
+Royalties                               2,184.00        2,011.20      -172.80     -7.91
+Gross Oil Receipts                      4,623.12        4,874.95       251.83      5.45
+Net Oil Receipts                        3,988.29        4,185.94       197.66      4.96
+Non-Oil Revenue
+Value Added Tax (VAT)                   1,782.35        2,283.19   500.84         28.10
+Company Income Tax (CIT)                1,836.11        3,059.97 1,223.86         66.65
+Customs & Excise Duties                   789.43          964.23   174.80         22.14
+Special Levies                             82.94           60.12   -22.82        -27.51
+Solid Minerals Revenue                      7.30           19.40    12.10        165.74
+Electronic Money Transfer Levy             54.46          126.69    72.23        132.64
+Gross Non-Oil Revenue                   4,545.29        6,524.11 1,978.83         43.54
+Net Non-Oil Receipts                    2,503.43        6,114.52 3,611.09        144.25
+Source: OAGF and Budget Office of the Federation, (PRMRC) 2025
+
+
+
+
+                                          15
+Oil revenue performance improved when compared to the levels in 2024 for
+most of the revenue sources and broad categories in the third quarter of
+2025 (Figure 2.9). The non-oil revenue items also performed better when
+compared to their respective levels in 2024. The increase in oil revenue
+over 2024 figures could be attributed to the increase in crude oil production
+and the price of crude oil in the international market. The improvement in
+non-oil revenue collections reflects the success of recent revenue reforms.
+
+Figure 3.2: 2024 Vs 2025 Revenue Performance (Third Quarter)
+
+
+
+
+Source: OAGF and Budget Office of the Federation, 2025
+
+3.4   Non-Oil Revenue Performance
+Gross non-oil revenue amounting to ₦6.52 trillion was received in the third
+quarter of 2025 representing an increase of ₦468.58 billion (7.74 percent)
+above the quarterly estimate of ₦6.05 trillion. A breakdown of the non-oil
+revenue items showed that Company Income Tax of ₦3.06 trillion, Value
+Added Tax of ₦2.28 trillion and Electronic Money Transfer Levy (EMTL) of
+₦126.69 billion were above their quarterly estimate of ₦2.33 trillion, ₦1.87
+trillion and ₦57.50 billion by ₦727.53 billion (31.19 percent), ₦407.79 billion
+(21.74 percent) and ₦69.19 billion (120.33 percent) respectively.
+Solid Minerals & Other Mining Revenue also recorded a revenue of ₦19.40
+billion depicting an increase of ₦10.18 billion (110.35 percent) above its
+quarterly projection of ₦9.22 billion. Nigerian Police Trust Fund (NPTF)
+Levy of ₦0.47 billion, Customs & Excise Duties of ₦964.23 billion and
+
+                                       16
+Special Levies collection of ₦60.12 billion were below their quarterly
+estimates of ₦1.25 billion, ₦1.55 trillion and ₦239.61 billion by ₦0.78 billion
+(62.10 percent), ₦585.11 billion (37.77 percent) and ₦179.49 billion (74.91
+percent) respectively. Also, Exchange Gain which had zero projection,
+yielded ₦29.44 billion in the quarter under review.
+When compared with their corresponding second quarter performances,
+Value Added Tax, Electronic Money Transfer Levy (EMTL), Nigerian Police
+Trust Fund (NPTF) Levy and Customs & Excise Duties grew by ₦219.94
+billion (10.66 percent), ₦27.01 billion (27.10 percent), ₦0.04 billion (9.31
+percent) and ₦3.09 billion (0.32 percent) respectively. However, Solid
+Minerals & Other Mining Revenue, Company Income Tax, and Special
+Levies collection fell below by ₦2.89 billion (12.97 percent), ₦145.39 billion
+(4.54 percent) and ₦11.54 billion (16.10 percent). The improved
+performances of most of the non-oil revenue items in the third quarter of
+2025 could be ascribed to increases in economic activities as well as
+increased collection efficiency.
+
+3.4.1   Year to Date Non-Oil Revenue Performance
+Total gross non-oil revenue as at the three quarter of the year amounted to
+₦17.38 billion indicating a slight decrease of ₦789.55 billion (4.35 percent)
+below the first three quarters of the year budget estimate of ₦18.17 trillion.
+This results from the improved performance of Company Income Tax of
+₦7.53 trillion, Value Added Tax of ₦6.41 trillion and Electronic Money
+Transfer Levy of ₦310.42 billion. They were ₦532.75 billion (7.61 percent),
+₦784.20 billion (13.94 percent) and ₦137.92 billion (79.95 percent) greater
+when compared to their three quarters budget projections of ₦7.00 trillion,
+₦5.63 trillion and ₦172.50 billion respectively.
+
+Solid Minerals & Other Mining sector also recorded a revenue of ₦54.79
+billion indicating an increase of ₦24.12 billion (87.21 percent) above the
+three quarters budget estimate of ₦27.66 billion. Nigerian Police Trust Fund
+(NPTF) Levy of ₦0.47 billion, Customs & Excise Duties of ₦2.83 trillion and
+Special Levies (Federation Account) revenue collection of ₦209.43 billion
+was however below their corresponding three quarters 2025 budget
+estimates of ₦3.75 billion, ₦4.65 trillion and ₦718.82 billion by ₦2.78 billion
+                                      17
+(74.21 percent), ₦1.82 trillion (39.09 percent) and ₦509.38 billion (70.86
+percent) respectively. Also, Exchange Gain which had zero projection,
+yielded ₦84.70 billion in the three quarters under review.
+
+Table 3.4: Net Distribution Revenue as at September, 2025
+                                                                           2025 AMENDED BUDGET                         ACTUAL                                                VARIANCE
+S/NO                            DESCRIPTION                                                              First Second Third                   3rd Quarter Actual 3rd Quarter Actual Vs Actual Vs Budget
+                                                                          Budget Quarterly 3QTRS                                    3QTRS
+                                                                                                        Quarter Quarter Quarter              Vs Quarterly Budget 2nd Quarterly (Actual)      (3QTRS)
+ A OIL REVENUE                                                              ₦b        ₦b         ₦b       ₦b       ₦b       ₦b        ₦b        ₦b         %         ₦b          %         ₦b        %
+  1 Gross Profit Oil from Crude Oil & Gas Sales                            4,712.76 1,178.19 3,534.57 438.54 274.03 622.99 1,335.56 -555.20                (47.12)   348.95 127.34 -2,199.01 (62.21)
+  2 PPT & Gas Income @ CITA                                               31,389.24 7,847.31 23,541.93 1,813.53 2,350.79 1,975.95 6,140.27 -5,871.36       (74.82) -374.84 (15.95) -17,401.66 (73.92)
+  3 Oil & Gas Royalties                                                   13,730.18 3,432.55 10,297.64 1,799.98 1,733.08 2,011.20 5,544.27 -1,421.34       (41.41)   278.12      16.05 -4,753.37 (46.16)
+  4 Concessional Rentals                                                       4.11      1.03      3.08    15.07     9.76     7.89     32.72      6.86 667.50          -1.86 (19.11)        29.63 960.49
+  5 Gas Flared Penalty                                                         0.00      0.00      0.00 124.87 142.38 181.61 448.86 181.61                             39.23     27.55     448.86
+  6 Miscellaneous (Pipeline Fees etc)                                         23.44      5.86     17.58    15.02    14.71     9.65     39.38      3.79      64.69      -5.06 (34.40)        21.80 123.99
+  7 Incidental Oil Revenue (Royalty Recovery & Marginal Field Licences)    1,183.53    295.88 887.65 332.92 105.98           37.00 475.90 -258.88          (87.49)    -68.97 (65.08) -411.74 (46.39)
+  8 Exchange Gain / Loss Oil & Gas                                             0.00      0.00      0.00     9.57 138.74      28.65 176.96 28.65                     -110.10 (79.35) 176.96
+  9 Sub-Total Oil & Gas Revenue                                           51,043.26 12,760.82 38,282.45 4,549.50 4,769.47 4,874.95 14,193.92 -7,885.87     (61.80)   105.48       2.21 -24,088.53 (62.92)
+ 10 13% Derivation                                                         6,635.62 1,658.91 4,976.72 591.44 620.03 633.74 1,845.21 -1,025.16              (61.80)     13.72      2.21 -3,131.51 (62.92)
+ 11 Total Oil & Gas Revenue after Derivation                              44,407.64 11,101.91 33,305.73 3,958.07 4,149.44 4,241.20 12,348.72 -6,860.71     (61.80)     91.76      2.21 -20,957.01 (62.92)
+ 12 Deductions
+ 13 Fiscal Deductions (Base JV Cash Call + EF + MCA + RA)                     0.00        0.00      0.00        0.00       0.00      0.00       0.00      0.00                0.00                 0.00
+ 14 Other Federally Funded Upstream Projects                                255.47       63.87    191.61        0.00       0.00      0.00       0.00    -63.87   (100.00)     0.00              -191.61 (100.00)
+    NUPRC 4.0% Cost of Collection (Royalty,Concessional,Gas Flared &
+ 15 Miscellanous)                                                            578.30    144.58 433.73       45.84    47.50    55.26 148.59 -89.32                  (61.78)     7.76    16.34    -285.14 (65.74)
+ 16 NUPRC 4% CoC with Incidental Rev & Signature Bonus                        47.34     11.84     35.51     0.00     0.00     0.00      0.00 -11.84              (100.00)     0.00              -35.51 (100.00)
+ 17 Total Deductions                                                         881.12    220.28 660.84       45.84    47.50    55.26 148.59 -165.02                 (74.91)     7.76    16.34 -512.25 (77.51)
+ 18 Net Oil Revenue                                                       43,526.52 10,881.63 32,644.89 3,912.23 4,101.95 4,185.94 12,200.12 -6,695.69            (61.53)    84.00     2.05 -20,444.77 (62.63)
+ 19 TO FEDERATION ACCOUNT (OIL)                                           43,526.52 10,881.63 32,644.89 3,912.23 4,101.95 4,185.94 12,200.12 -6,695.69            (61.53)    84.00     2.05 -20,444.77 (62.63)
+ B SOLID MINERAL & OTHER MINING REVENUES
+ 20 Total Solid Minerals Revenue                                             36.88         9.22    27.66      10.10      22.29      19.40      51.79    10.18    110.35       -2.89   (12.97)     24.12   87.21
+ 21 Less 13% Derivation                                                       4.79         1.20     3.60       1.31       2.90       2.52       6.73     1.32    110.35       -0.38   (12.97)      3.14   87.21
+ 22 Net Solid Minerals after Derivation                                      32.09         8.02    24.07       8.79      19.39      16.87      45.06     8.85    110.35       -2.52   (12.97)     20.99   87.21
+ C DIVIDEND PAYMENT (NLNG)                                                    0.00         0.00     0.00       0.00       0.00       0.00       0.00     0.00                  0.00                0.00
+ D NON-OIL TAX REVENUE
+ 23 Corporate Tax                                                          9,329.76    2,332.44 6,997.32    1,264.74   3,205.36   3,059.97 7,530.07 727.53        31.19     -145.39    (4.54) 532.75      7.61
+ 24 Value-Added Tax                                                        7,501.60    1,875.40 5,626.20    2,063.96   2,063.25   2,283.19 6,410.40 407.79        21.74      219.94    10.66     784.20 13.94
+ 25 Electronic Money Transfer Levy (EMTL)                                    230.00       57.50 172.50         84.05      99.68     126.69 310.42 69.19          120.33       27.01    27.10     137.92 79.95
+ 26 Nigerian Police Trust Fund (NPTF) Levy                                     5.00        1.25      3.75       0.06       0.43       0.47      0.97     -0.78   (62.10)       0.04     9.31      -2.78 (74.21)
+ 27 Customs: Imports, Excise & Fees                                        6,197.34    1,549.34 4,648.01      905.69     961.14     964.23 2,831.06 -585.11      (37.77)       3.09     0.32 -1,816.95 (39.09)
+ 28 Special Levies (Federation Account)                                      958.42      239.61 718.82         77.66      71.66      60.12 209.43 -179.49        (74.91)     -11.54   (16.10) -509.38 (70.86)
+ 29 Exchange Gain / Loss (Non Oil)                                                         0.00      0.00      -3.02      58.28      29.44     84.70 29.44                   -28.84   (49.49)     84.70
+ 30 Sub-Total                                                             24,222.13    6,055.53 18,166.60   4,393.14   6,459.79   6,524.11 17,377.05 468.58         7.74      64.32     1.00 -789.55 (4.35)
+ 31 FIRS Tax Refunds                                                         123.75       30.94     92.81       0.00     325.00      50.00 375.00 19.06            61.62    -275.00   (84.62) 282.19 304.04
+ 32 4% Collection Cost (CIT, Stamp Duties & Capital Gains)                   373.19       93.30 279.89         49.30     140.94     137.19 327.43 43.89            47.04      -3.75    (2.66)     47.54 16.98
+ 33 4% Collection Cost (VAT & Surcharge on Luxury Items)                     300.06       75.02 225.05         72.42      72.36      81.73 226.51         6.72      8.95       9.37    12.95       1.46   0.65
+ 34 3% Transfer to North East Development Commission (NEDC) from VAT         216.05       54.01 162.03         61.92      61.90      68.50 192.31 14.48            26.82       6.60    10.66      30.28 18.69
+ 35 0.5% Transfer to Nigerian Police Trust Fund from VAT                      36.01        9.00     27.01       0.06       0.43       0.47      0.97     -8.53    (94.74)      0.04     9.31     -26.04 (96.42)
+ 36 7% Cost of Collection (Duty, Excise & Fees)                              433.81      108.45 325.36         63.40      67.28      67.50 198.17 -40.96          (37.77)      0.22     0.32 -127.19 (39.09)
+ 37 7% Cost of Collection (Spec. Levies -Fed. Acct.)                          67.09       16.77     50.32       5.44       5.02       4.21     14.66 -12.56       (74.91)     -0.81   (16.10) -35.66 (70.86)
+ 38 TO FEDERATION ACCOUNT (NON-OIL)                                       15,524.77    3,881.19 11,643.58   2,138.74   3,719.31   3,842.30 9,700.35 -38.89         (1.00)    122.99     3.31 -1,943.23 (16.69)
+ 39 Total VAT Pool                                                         6,949.48    1,737.37 5,212.11    1,929.56   1,928.56   2,132.49 5,990.61 395.12         22.74     203.93    10.57     778.50 14.94
+ 40 Net Non-Oil                                                           22,672.17    5,668.04 17,004.12   4,140.61   5,786.87   6,114.52 16,042.00 446.48         7.88     327.65     5.66 -962.12 (5.66)
+ 41 TO FEDERATION ACCOUNT (Main Pool)                                     60,255.88   15,063.97 45,191.91   6,050.97   7,821.25   8,028.25 21,900.47 -7,035.72    (46.71)    206.99     2.65 -23,291.44 (51.54)
+ E TOTAL DISTRIBUTABLE
+ 1 Federation Account (Main Pool)                                         60,255.88 15,063.97 45,191.91 6,050.97 7,821.25 8,028.25 21,900.47 -7,035.72           (46.71)    206.99     2.65 -23,291.44    (51.54)
+ 2 VAT Pool Account                                                        6,949.48 1,737.37 5,212.11 1,929.56 1,928.56 2,132.49 5,990.61 395.12                  22.74     203.93    10.57     778.50     14.94
+ 3 Electronic Money Transfer Levy (EMTL)                                     230.00     57.50 172.50       84.05    99.68 126.69 310.42 69.19                    120.33      27.01    27.10     137.92     79.95
+ 4 GRAND TOTAL                                                            67,435.36 16,858.84 50,576.52 8,064.58 9,849.50 10,287.42 28,201.51 -6,571.42           (38.98)   437.92      4.45 -22,375.01   (44.24)
+
+Source: OAGF and Budget Office of the Federation, 2025 (PRMRC)
+                                                                                                       18
+Table 3.5: Actual Third Quarter Non-Oil Revenue Performance (2016 –
+2025)
+
+                                                      THIRD QUARTER (ACTUAL)
+      Description                                                                                     10 - Year
+                         2016   2017    2018   2019    2020 2021 2022       2023    2024     2025
+                                                                                                      Average
+                         N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn                              N'bn
+Custom & Excise Duties   62.15 68.41 76.61 92.53 228.78 345.57 407.00 524.64 789.43 964.23              355.94
+Company Income Tax      209.37 250.21 237.83 245.02 399.72 473.01 787.03 1,610.20 1,836.11 3,059.97     910.85
+Value Added Tax          28.27 32.98 37.59 36.98 424.71 500.49 625.39 948.07 1,782.35 2,283.19          670.00
+FGN Independent Revenue 108.03 35.76 85.54 253.45 212.46 249.30 477.62 313.41 1,103.51 1,518.42         435.75
+Source: OAGF and BOF, 2025
+
+Further analysis of third quarter non-oil revenue performance reveal that
+key non-oil revenue sub-heads improved, especially between 2017 and
+2025, notwithstanding the fluctuations in some years. Table 3.5 and 3.6.
+
+Table 3.6: Growth in Third Quarter Non-Oil Revenue 2017 – 2025 (Percent)
+
+                                                                                            9 -Year
+      Description           2017 2018 2019            2020   2021 2022 2023 2024 2025
+                                                                                            Average
+                          %      %      %     %                % %         %      % %          %
+Custom & Excise Duties   10.07 11.99 20.78 147.25             51.05 17.78 28.90 18.13 22.14 36.45
+Company Income Tax       19.51 -4.95 3.02 63.14               18.34 66.39 104.59 40.00 66.65 41.85
+Value Added Tax          16.66 13.98 -1.62 1,048.49           17.84 24.96 51.60 21.94 28.10 135.77
+FGN Independent Revenue -66.90 139.21 196.29 -16.17           17.34 91.58 -90.28 27.33 37.60 37.33
+Source: OAGF and BOF, 2025
+
+3.5 Comparative Revenue Performance Analysis
+Overall, a comparison of the actual revenue performance with budget
+estimates as at 30th September, 2025 indicated an under performance of
+crude oil & gas sales as well as oil taxes & others while non-oil taxes
+improved (Figure 3.2).
+                                                      19
+Figure 3.3: Projected Vs Actual FAAC Revenue Receipts (as at September 2025)
+
+
+
+
+Source: Budget Office of the Federation, 2025
+
+3.6   Distributable Revenue
+The net revenue available for sharing among the three tiers of government
+(after all deductions) stood at ₦10.29 trillion in the third quarter of 2025.
+This represents a shortfall of ₦6.57 trillion (38.98 percent) when compared
+with the quarterly projection of ₦16.86 trillion. This was driven by significant
+shortfall in the inflow into the Federation Account mostly from the oil sector.
+The oil revenue accruing to the Federation Account significantly fell short of
+target by ₦6.69 trillion (61.53 percent) while the non-oil revenue only
+narrowly missed the target by ₦38.89 billion (1.00 percent) shortfall during
+the period.
+
+The percentage contribution of the different revenue classifications to
+distributable revenue in the third quarter of 2025 is presented in Figure 3.1.
+Oil Revenue contributed 34 percent, CIT 25 percent, VAT 19 percent,
+Customs & Excise Duties 8 percent, Independent Revenue 12 percent,
+Electronic Money Transfer Levy (EMTL) 1 percent, and Special Levies 1
+percent.
+
+                                        20
+Figure 3.4: Contributions to Distributable Revenue (3rd Quarter of 2025)
+
+
+
+
+Source: Budget Office of the Federation, 2025
+
+
+3.7         Excess Crude Account
+Analysis of the reports of the Excess Crude Account (ECA) revealed that
+the Account had an opening balance of US$0.473 million as at 1st July,
+2025. There was no accrued interest on fund investment and no
+outflow/withdrawal from the account during the period under review. This
+resulted to a closing balance of US$0.473 million as at 30th September,
+2025 (Table 3.7).
+
+Table 3.7: Net Excess Crude Account
+                                                               2024 Actual                                                         2025 Actual
+           Description
+                                     First Quarter Second Quarter Third Quarter           Jan - Sept     First Quarter Second Quarter Third Quarter          Jan - Sept
+Opening Balance                     US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million
+Inflows
+Accrued Interest on Fund Investment US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million
+Total Inflow                     US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million US$0.000 million
+Total Outflows                                  -                -                                 -                -                -                -                -
+Net Excess Crude Account Closing
+Balance                          US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million US$0.473 million
+
+Source: Office of the Accountant General of the Federation, 2025
+
+                                                                                   21
+3.8   FGN Budget Revenue
+Based on the amended Budget Framework, the sum of ₦40.89 trillion was
+projected to fund the Federal Budget in 2025, indicating a quarterly share
+of ₦10.22 trillion. A total of ₦7.70 trillion was received in the third quarter of
+2025. This amount was ₦2.52 trillion (24.64 percent) lower than the
+quarterly projection of ₦10.22 trillion. The figure was however ₦1.62 trillion
+(26.64 percent) higher the ₦6.08 trillion generated in the third quarter of
+2024.
+The sum of ₦2.45 trillion that was generated from oil sources in the third
+quarter of 2025 was lower than the quarterly estimate of ₦5.25 trillion by
+₦2.80 trillion (53.26 percent). The share of Solid Minerals & Mining revenue
+stood at ₦8.14 billion, indicating an increase of ₦4.27 billion (110.33
+percent) in the quarter under review.
+
+A breakdown of the non-oil revenue indicates that FGN’s share of
+Company Income Tax of ₦1.31 trillion, VAT of ₦298.55 billion, Electronics
+Money Transfer (Stamp Duties) of ₦18.91 billion, Independent Revenue of
+₦1.52 trillion, Grants & Donor Funding of ₦470.93 billion and Education
+Tax (TETFUND) of ₦804.42 billion were above their corresponding
+quarterly budget estimates of ₦1.06 trillion, ₦243.23 billion, ₦8.01 billion,
+₦190.48 billion and ₦247.50 billion by ₦248.70 billion (23.34 percent),
+₦55.31 billion (22.74 percent), ₦10.90 billion (136.09 percent), ₦280.46
+billion (147.24 percent) and ₦556.92 billion (225.02 percent) respectively.
+
+However, Customs revenue of ₦432.74 billion, Federation Account Levies
+of ₦26.98 billion, Nigerian Police Trust Fund (NPTF) Levy of ₦0.48 billion,
+Signature Bonus of ₦34.05 billion and GOEs Retained Revenue of
+₦717.56 billion were below their corresponding quarterly budget estimates
+of ₦695.33 billion, ₦107.53 billion, ₦0.61 billion, ₦127.93 billion and
+₦717.57 billion by ₦262.59 billion (36.37 percent), ₦80.55 billion (74.91
+percent), ₦0.13 billion (21.30 percent), ₦93.88 billion (73.38 percent) and
+₦0.01 billion (0 percent) respectively. FGN’s share of Minerals & Mining,
+stood at ₦8.14 billion indicating an increase above the corresponding
+quarterly budget estimates of ₦3.87 billion by ₦4.27 billion (110.33
+
+                                        22
+percent). On the other hand, FGN’s share of Dividend (NLNG, BOI and
+BOA etc), Share of Oil Price Royalty, Draw Down from Special Levies
+Accounts and Domestic Recoveries of ₦183.73 billion, ₦96.64 billion,
+₦75.00 billion and ₦20.68 billion quarterly projection had no contributions
+towards funding the budget during the quarter (Table 3.8).
+
+Table 3.8: Inflows to the 2025 Federal Budget as at September, 2025
+                                              2025 AMENDED BUDGET                    ACTUAL                                     VARIANCE
+S/No                   ITEMS                                           First Second Third            3rd Quarter Actual 3rd Quarter Vs 2nd Actual Vs Budget
+                                             Budget Quarterly 3QTRS                           3QTRS
+                                                                      Quarter Quarter Quarter       Vs Quarterly Budget Quarter (Actual)       (3QTRS)
+    Inflow for the Federal Budget (CRF)        ₦b ₦b ₦b ₦b ₦b ₦b ₦b ₦b % ₦b                                                           %        ₦b       %
+ 1 FGN Share of Oil Revenue                 21,004.81 5,251.20 15,753.61 1,936.58 1,496.48 2,454.39 5,887.45 -2,796.81 (53.26) 957.91 64.01 (9,866.16) (62.63)
+     FGN Share of Dividend (NLNG, BOI, DBN,
+ 2 BOA, GB)                                    734.93 183.73 551.20 0.00 104.64 0.00 104.64 -183.74 (100.00) (104.64) (100.00) (446.56) (81.02)
+ 3 FGN Share of Minerals & Mining Revenue       15.49 3.87 11.61 4.24 9.36 8.14 21.74 4.27 110.33 (1.22) (12.99) 10.13 87.21
+ 4 FGN Share of Non-Oil                      8,867.95 2,216.99 6,650.96 1,324.69 2,056.71 2,163.99 5,545.39 -53.00 (2.39) 107.28 5.22 (1,105.57) (16.62)
+ 5 FGN Share of Company Income Tax           4,262.50 1,065.62 3,196.87 586.54 1,393.98 1,314.33 3,294.85 248.70 23.34 (79.65) (5.71) 97.98 3.06
+ 6 FGN Share of VAT                            972.93 243.23 729.70 270.14 270.00 298.55 838.69 55.31 22.74 28.55 10.57 108.99 14.94
+ 7 FGN Share of Customs Revenues             2,781.34 695.33 2,086.00 430.06 407.76 432.74 1,270.56 -262.59 (37.76) 24.99 6.13 (815.44) (39.09)
+ 8 FGN Share of Federation Account Levies 430.14 107.53 322.60 25.34 41.67 26.98 93.99 -80.55 (74.91) (14.69) (35.25) (228.61) (70.86)
+ 9 Nigerian Police Trust Funds (NPTF) Levy       2.43 0.61 1.82 0.06 0.43 0.48 0.97 -0.13 (21.30) 0.05 10.95 (0.85) (46.83)
+ 10 Electronics Money Transfer (Stamp Duty)     32.04 8.01 24.03 12.54 14.88 18.91 46.33 10.90 136.09 4.04 27.13 22.30 92.81
+ 11 Share of Oil Price Royalty                 386.57 96.64 289.93 0.00 0.00 0.00 0.00 -96.64 (100.00) 0.00                                   (289.93) (100.00)
+ 12 FGN Independent Revenue                  5,261.70 1,315.42 3,946.27 319.28 775.54 1,518.42 2,613.24 203.00 15.43 742.88 95.79 (1,333.03) (33.78)
+ 13 Draw-Down from Special Levies Accounts    300.00   75.00 225.00      0.00        0.00     0.00    0.00 -75.00 (100.00)      0.00            (225.00) (100.00)
+ 14 FGN Share of Signature Bonus              511.73 127.93 383.80 330.59 103.77              34.05 468.41 -93.88 (73.38) (69.72) (67.19)         84.61     22.05
+ 15 Domestic Recoveries+Assets+Fines       82.70 20.68 62.03 0.00 0.00 0.00 0.00 -20.68 (100.00) 0.00                                             (62.03) (100.00)
+ 16 Grants and Donor Funding              761.91 190.48 571.43 286.00 323.13 470.93 1,080.06 280.46 147.24 147.80                       45.74 508.63 89.01
+ 17 Education Tax (TETFUND)               990.00 247.50 742.50 35.38 387.79 804.42 1,227.59 556.92 225.02 416.63                       107.44 485.09 65.33
+ 18 GOEs Retained Revenue               2,870.27 717.57 2,152.70 717.57 717.57 717.56 2,152.70 -0.01 (0.00) (0.01)                      (0.00) (0.00) (0.00)
+ 21 FGN RETAINED REVENUES (Excl. GOEs) 38,019.49 9,504.87 28,514.61 4,236.76 5,257.42 6,985.93 16,480.11 -2,518.94 (26.50) 1,728.51     32.88 (12,034.50) (42.20)
+    AGGREGATE FEDERAL GOVERNMENT
+ 22 REVENUE                            40,889.76 10,222.44 30,667.32 4,954.33 5,974.99 7,703.50 18,632.81 -2,518.94 (24.64) 1,728.51    28.93 (12,034.51) (39.24)
+Source: OAGF and Budget Office of the Federation, 2025 (PRMRC)
+
+                                                                                23
+Oil and Gas revenue accounted for 31% percent of total FGN revenue in
+the review period. Figure 3.2 shows the share of revenue from other
+sources.
+
+Figure 3.5: Contribution to the FGN Budget Revenue in the Third Quarter of 2025
+
+
+
+
+Source: The OAGF and BOF, 2025
+Note: This excludes FGN’s Unspent Balances and FGN’s Balances in Special Accounts and
+      Other Funding Sources.
+
+
+
+Oil and Customs revenue are the major draggers of FGN revenue
+generation in the quarter under review posting a shortfall of ₦2.80 trillion
+(53.26 percent) and ₦262.59 billion (37.76 percent) respectively. Major
+contributors to the achievement of the revenue target include Education
+Tax (TETFUND), Grants & Donor Funding, Share of CIT and FGN
+Independent Revenue which contributed ₦556.92 billion (225.02 percent),
+₦280.46 billion (147.24 percent), ₦248.70 billion (23.34 percent) and
+₦203.00 billion (15.43 percent) respectively.
+                                         24
+Figure 3.6: FGN Revenue (Budget Vs Actual as at September 2025)
+
+
+
+
+Source: OAGF and Budget Office of the Federation, 2025
+
+
+3.8.1 Total Inflow of the Federal Government
+Total Retained Revenue of the Federal Government stood at ₦16.48 trillion
+in the three quarter of 2025. This represents a shortfall of ₦12.03 trillion
+(42.20 percent) from the 2025 three quarter prorate budget estimate. FGN
+aggregate revenue stood at ₦18.63 trillion, equally falling short of the
+prorate three quarter budget projection of ₦30.67 trillion by ₦12.03 trillion
+(39.24 percent).
+
+3.9   Expenditure Developments
+A total of ₦48.32 trillion was appropriated for expenditure in the 2025
+Amended Budget. This comprises of ₦13.59 trillion (28.13 percent) for
+Recurrent (Non-Debt), ₦14.32 trillion (29.63 percent) for Debt Service,
+₦3.64 trillion (7.53 percent) for Statutory Transfers and ₦16.77 trillion
+(34.71 percent) for Capital Expenditure. This translates to prorate quarterly
+expenditure outlay of ₦12.08 trillion in 2025. Actual expenditure outflow of
+₦9.87 trillion was recorded in the third quarter of 2025, translating to ₦2.21
+trillion (18.29 percent) expenditure below the quarterly budget projection for
+the year. The detailed breakdown is presented in Table 3.9
+
+
+                                      25
+Figure 3.7: 2015 – 2025 Budget Expenditure Profile
+
+
+
+
+Source: Budget Office of the Federation, 2025
+
+3.9.1 Non-Debt Recurrent Expenditure
+The FGN continued to pursue on its goal of reducing the growth in its
+recurrent expenditure as stated in the 2025-2027 MTEF/FSP. Key initiatives
+aimed at reducing recurrent costs were therefore pursued vigorously during
+the period. This includes the embargo on unapproved recruitment by
+MDAs. All requests for recruitment and enrolment of staff into the FGN
+payroll are required to, among others, first seek financial clearance from
+Budget Office of the Federation. Another is the continuous roll out of the
+Integrated Payroll and Personnel Information System (IPPIS) to MDAs that
+are yet to be covered by the scheme.
+A total of ₦2.66 trillion was spent on non-debt recurrent expenditure in the
+third quarter of 2025. This amount reflects a decrease of ₦739.01 billion
+(21.75 percent) from the quarterly estimate of ₦3.40 trillion (details in Table
+3.9). The performance was also ₦0.06 trillion (2.20 percent) below the
+₦2.72 trillion reported in the second quarter of 2025 but ₦0.86 trillion
+(45.35 percent) above the ₦1.83 trillion levels of expenditure reported in
+the third quarter of 2024.
+
+
+                                      26
+3.9.2   Personnel and Overhead Cost
+The sum of ₦7.59 trillion was appropriated for MDAs Personnel Cost in the
+2025 Budget. This translates to prorate quarterly expenditure outlay of
+₦1.90 trillion personnel expenditure in 2025. Actual personnel cost
+expenditure of ₦1.76 trillion was recorded in the third quarter of 2025,
+translating to ₦136.54 billion (7.19 percent) shortfall from the quarterly
+projection for the year. A total of ₦95.30 billion was released as overhead
+cost in the third quarter of 2025 which was ₦208.79 billion (68.66 percent)
+lower than the quarterly projection of ₦304.08 billion. A total ₦1.22 trillion
+was allocated to overhead spending in the 2025 Budget.
+
+Figure 3.8: Personnel, Overhead and Capital Expenditure Trends (2015 – 2025)
+
+
+
+
+Source: BOF and OAGF, 2025
+
+3.9.3 Recurrent Debt Expenditure
+Total Recurrent Debt Expenditure in the third quarter of 2025 stood at
+₦3.41 trillion indicating a decrease of ₦171.90 billion (4.80 percent) from
+the ₦3.58 trillion projected for the quarter. A total of ₦1.91 trillion was used
+to service FGN domestic debt during the quarter. This indicates a difference
+of ₦111.07 billion (6.18 percent) above the prorate quarterly estimate.
+External debt service payment was projected at ₦1.69 trillion for the quarter
+
+                                       27
+under review. Actual external debt service payment however amounted to
+₦1.47 trillion indicating a difference of ₦211.72 billion (12.55 percent) below
+the prorated sum. Sinking Fund amounted to ₦23.08 billion in the quarter
+under review.
+Table 3.9: FGN Budget Expenditure and Fiscal Account as at September, 2025 (Naira Billion)
+                                                                2025 AMENDED BUDGET                          2025 ACTUAL                                             VARIANCE
+S/No                                  ITEMS
+                                                                                                 First     Second       Third                 3rd Quarter Actual 3rd Quarter Vs 2nd Actual Vs Budget
+                                                              Budget Quarterly       3QTRS                                        3QTRS
+                                                                                                Quarter    Quarter     Quarter               Vs Quarterly Budget Quarter (Actual)       (3QTRS)
+                                                                ₦b        ₦b                 ₦b       ₦b       ₦b        ₦b         ₦b                     %        ₦b        %         ₦b        %
+ A AGGREGATE FEDERAL GOVERNMENT REVENUE                       40,889.76 10,222.44 30,667.32 4,954.33 5,974.99 7,703.50 18,632.82 -2,518.94                (24.64) 1,728.51    28.93 -12,034.50   (39.24)
+ B EXPENDITURE:
+ 1 RECURRENT NON-DEBT:
+ 2 Personnel Cost (MDAs)                                       7,595.67 1,898.92 5,696.75 1,568.83          1,761.01   1,762.37   5,092.21     -136.54     (7.19)     1.37     0.08    -604.54    (7.96)
+ 3 Personnel Cost (GOEs)                                       1,017.41 254.35 763.06 254.35                  254.36     254.35     763.06        0.00     (0.00)    -0.01    (0.00)      0.00     0.00
+ 4 Pensions & Gratuities including Service Wide Pension        1,444.02 361.00 1,083.01 161.60                212.96     197.38     571.94     -163.63    (45.33)   -15.58    (7.89)   -511.08   (35.39)
+ 5 Overhead Cost (MDAs)                                        1,216.34 304.08 912.25         13.49           181.23      95.30     290.02     -208.79    (68.66)   -85.93   (90.17)   -622.24   (51.16)
+ 6 Overhead Cost (GOEs)                                          892.20 223.05 669.15 223.05                  223.05     223.05     669.15        0.00       0.00     0.00     0.00       0.00     0.00
+ 7 Other Service Wide Votes                                    1,057.87 264.47 793.40          0.00            45.40      70.17     115.57     -194.30    (73.47)    24.77    35.30    -677.83   (64.08)
+ 8 Presidential Amnesty Programme                                115.00    28.75     86.25    20.98            31.25      31.25      83.48        2.50       8.70     0.00     0.00      -2.77    (2.41)
+ 9 TETFUND - Recurrent                                            49.50    12.38     37.13     1.06            11.64      24.13      36.83       11.75      94.97    12.49    51.76      -0.30    (0.60)
+ 10 Special Intervention Programme                               200.00    50.00 150.00        0.00             0.00       0.00       0.00      -50.00   (100.00)     0.00             -150.00   (75.00)
+ 11 Sub-Total (Non-Debt)                                      13,588.01 3,397.00 10,191.01 2,243.37         2,720.88   2,658.00   7,622.25     -739.01    (21.75)   -62.88    (2.37) -2,568.76   (18.90)
+ 12 Domestic Debts                                             7,191.20 1,797.80 5,393.40 2,609.86          1,707.09   1,908.87   6,225.82      111.07       6.18   201.79    10.57 832.42        11.58
+ 13 Foreign Debts                                              6,748.65 1,687.16 5,061.49 2,123.24          2,700.24   1,475.44   6,298.92 -211.72        (12.55) -1,224.81 (83.01) 1,237.43     18.34
+ 14 Sub-Total Debt Service                                    13,939.84 3,484.96 10,454.88 4,733.10 4,407.33 3,384.31 12,524.74 -100.65 (2.89) -1,023.02 (30.23) 2,069.86                        14.85
+ 15 Interest on FGN Bond for securitized Ways & Means              0.00     0.00      0.00     0.00     0.00     0.00      0.00    0.00              0.00            0.00
+ 16 Sinking Fund                                                 377.30    94.32 282.97       50.57    34.52    23.08 108.17 -71.24 (75.53) -11.44 (49.57) -174.80                               (46.33)
+ 17 Total Debts                                               14,317.14 3,579.29 10,737.86 4,783.67 4,441.85 3,407.39 12,632.91 -171.90 (4.80) -1,034.46 (30.36) 1,895.05                         13.24
+ 18 Total Recurrent Expenditure                               27,905.15 6,976.29 20,928.86 7,027.04 7,162.73 6,065.39 20,255.16 -910.90 (13.06) -1,097.34 (18.09) -673.71                         (2.41)
+ 19 CAPITAL EXPENDITURE
+ 20 Capital Expenditure (MDAs)                                 5,717.40 1,429.35 4,288.05      1.63     0.00    16.08    17.71 -1,413.27 (98.88) 16.08                       100.00 -4,270.34    (74.69)
+ 21 Capital Expenditure (GOEs)                                   820.91 205.23 615.68 205.23 205.22 205.23 615.68                   0.00    0.00   0.01                        0.00       0.00     0.00
+ 22 Capital Supplementation & Others                           6,140.84 1,535.21 4,605.63              50.29    49.81 100.10 -1,485.40 (96.76) -0.48                          (0.96) -4,505.53   (73.37)
+ 23 TETFUND - Capital                                                 -        -         -     0.00     0.00     0.00     0.00      0.00           0.00                                   0.00
+ 24 Multi-lateral/Bilateral Project-Tied Loans                 3,364.28 841.07 2,523.21 758.98 1,309.24 2,718.24 4,786.46 1,877.17 223.19 1,409.00                            51.84 2,263.25      67.27
+ 25 Grants and Donor Funded Projects                             721.91 180.48 541.43 286.00 323.13 470.93 1,080.06 290.46 160.94 147.80                                      31.38 538.63        74.61
+ 26 Total Capital Expenditure                                 16,765.33 4,191.33 12,574.00 1,251.83 1,887.89 3,460.29 6,600.01 -731.04 (17.44) 1,572.41                       45.44 -5,973.98    (35.63)
+ 27 TRANSFERS
+ 28 Statutory Transfers                                        3,645.76    911.44    2,734.32     445.04     499.71      360.32 1,305.07 -551.12          (60.47) -139.39 (38.69) -1,429.25      (39.20)
+ 29 TOTAL FGN EXPENDITURE (Excl. GEOs & Project-tied Loans)   42,221.43 10,555.36 31,666.08 7,282.30 7,558.46 6,485.13 21,325.89 -4,070.23                (38.56) -1,073.33 (16.55) -10,340.19   (24.49)
+ 30 AGGREGATE FGN EXPENDITURE                                 48,316.24 12,079.06 36,237.18 8,723.91 9,550.33 9,886.00 28,160.24 -2,193.06                (18.16) 335.67 3.40 -8,076.94          (16.72)
+ 31 Aggregate Fiscal Deficit                                  -7,426.48 -1,856.62 -5,569.86 -3,769.59 -3,575.33 -2,182.50 -9,527.42 -325.88                 17.55 1,392.84 (63.82) -3,957.55      53.29
+ C FINANCING ITEMS
+ 1 Privitization Proceeds                                        312.33     78.08      234.25    57.16     7.76 120.61 185.53 42.53 54.47 112.86 93.57                  -48.72                   (15.60)
+ 2 Multi-lateral / Bi-lateral Project-tied Loans               3,364.00    841.00    2,523.00   758.98 1,309.24 2,718.24 4,786.46 1,877.24 223.22 1,409.00 51.84 2,263.46                         67.28
+ 3 Foreign Borrowing                                           1,843.67    460.92    1,382.75     0.00     0.00     0.00     0.00 -460.92 (100.00)     0.00          -1,382.75                   (75.00)
+ 4 Domestic Borrowing                                          8,580.14   2,145.04   6,435.11 3,300.00 2,805.00 970.00 7,075.00 -1,175.04 (54.78) -1,835.00 (189.18) 639.89                       7.46
+ 5 Total                                                      14,100.14   3,525.04 10,575.11 4,116.14 4,418.43 3,808.85 12,343.42              283.82       8.05 -609.57 (16.00) 1,768.32        12.54
+
+Source: OAGF and Budget Office of the Federation, 2025
+
+                                                                                             28
+3.9.4   Statutory Transfers
+A total of ₦360.32 billion was released as Statutory Transfers in the third
+quarter of 2025 which was lower than the quarterly projection for the fiscal
+year. It is important to note that quarterly releases under this subhead are
+made to beneficiaries subject to budgetary provisions, needs and
+availability of funds.
+
+3.9.5   Capital Expenditure Performance
+Government’s available financial resources were also directed at structural
+reform of the economy through provision of critical infrastructure in the
+roads, power, housing, rail and aviation sectors as well as the provision of
+physical and food security. In view of this, a total of ₦16.76 trillion (including
+capital expenditure of Statutory Transfers, GOEs and project tied loans)
+was dedicated to capital spending in the 2025 Amended Budget.
+The detailed breakdown of expenditure in the third quarter of 2025 is
+presented in Table 3.9
+
+3.9.6   Capital Release
+The release of funds to MDAs for capital expenditure in the third quarter of
+2025 was done in tranches based on availability of resources and
+government priorities as requested by MDAs through the bottom-up cash
+release approach.
+
+3.9.7   MDAs’ Capital Vote Utilization
+The release of funds to MDAs for capital expenditure in the third quarter of
+2025 was done based on the “Bottom-up Cash Plan” arrangement,
+introduced with effect from 2023; the availability of resources; and
+government priorities. The sum of ₦16.08 billion was released to MDAs &
+Others and cash-backed for their 2025 capital projects and programmes.
+
+3.9.8 Budget Deficit and Performance of the Financing Items
+In the 2025 Fiscal Framework, quarterly fiscal deficit is estimated at ₦1.86
+trillion (excl. GOEs and Project-tied Loan). The quarterly deficit is expected
+
+                                        29
+to be financed through earnings from Privatization Proceeds of ₦78.08
+billion, Multi-lateral/Bi-lateral Project-tied Loan of ₦841.00 billion, Foreign
+Borrowing of ₦460.92 billion and Domestic Borrowing (FGN Bond) of ₦2.14
+trillion.
+The revenue and expenditure outturn of the Federal Government resulted
+in a fiscal deficit of ₦2.18 trillion in the third quarter of 2025. This was
+₦0.32 billion (17.20 percent) above the projected quarterly fiscal deficit of
+₦1.86 trillion. This translates to a deficit to GDP ratio of 2.29 percent in the
+quarter under review which is within the 3 percent threshold for the country
+and the ECOWAS convergence criteria. The Q3 2025 fiscal deficit was also
+by far lower than the ₦3.17 trillion deficit recorded in the third quarter of
+2024. The deficit was financed through privatization proceeds and domestic
+borrowing. Available deficit financing items include domestic borrowing of
+₦970.00 billion, privatization proceeds of ₦120.61 billion and Multi-
+lateral/Bi-lateral Project-tied loans of ₦3.13 trillion in the period under
+review.
+
+Total deficit in the three quarter of the year amounted to ₦9.53 trillion which
+was higher than the 2025 three quarter estimated budget deficit. The deficit
+was financed through Privatization Proceeds of ₦185.53 billion, Multi-
+lateral / Bi-lateral Project-tied Loans of ₦4.81 trillion and Domestic
+Borrowing (FGN Bond) of ₦7.07 trillion respectively.
+
+
+
+
+                                       30
+4.0   CONCLUSION
+The macroeconomic environment in the review period was redefined by the
+increasing level of uncertainties confronting the recovery of the global
+economy. The economy grew by 3.98 percent in the third quarter of 2025
+with the oil sector growing by 5.84 percent (year-on-year) in real terms
+indicating an increase of 0.18 percentage points when compared with the
+growth in the correspondence quarter of 2024 (5.66 percent) while the non-
+oil sector recorded a real growth of 3.91 percent. The non-oil sector
+contributed significantly to the growth, mainly driven by Information and
+Communication (Telecommunication); Financial and Insurance (Financial
+Institutions); Trade; Agriculture (Crop production); Manufacturing (Food,
+Beverage and Tobacco) and Construction (Real Estate).
+
+The Federal Government continued to prioritize and meet its non-
+discretionary expenditure requirements even as the budget execution
+continued to be affected by poor, though improving revenue outcomes. The
+performance of the economy during the quarter was commendable
+considering developments in the global economy and the performance of
+many other economies.
+Nonetheless, Government would continue to fast-track efforts towards
+improving the economic growth and revenue generation performance.
+Improving revenue collections in the subsequent quarters of the year is
+critical to the successful execution of the 2025 Budget. Efforts to curb the
+growth in recurrent expenditure and particularly personnel expenditure in
+2025 and beyond is important even as effective implementation of
+measures to address the security challenges continue to be a priority.
+The Federal Government remains committed to the goals of improved
+openness, transparency and accountability in budget preparation,
+implementation, monitoring and evaluation and feedback. In view of this,
+Government will continue to ensure firm adherence to budget
+implementation guidelines and the governance framework on monitoring of
+capital budget implementation. Efforts would also be geared towards
+promoting efficiency in budget implementation, while guaranteeing effective
+project management in the succeeding quarter of 2025 and beyond.
+
+                                     31
+

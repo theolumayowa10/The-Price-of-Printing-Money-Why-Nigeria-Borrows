@@ -1,0 +1,9 @@
+definition,numerator,denominator,y2023,y2024,h1_2025,h1_2026
+Interest / revenue (narrow),DMO interest,Accountant-General FGN retained revenue,85.04961567546425,86.59242892569026,,
+Interest / revenue (wide),DMO interest,Budget Office FGN retained revenue excl. GOEs,49.57169098900612,41.12743798275756,58.94196816021975,68.95043058237448
+Interest / revenue (widest),DMO interest,Budget Office aggregate incl. GOEs,40.861108013996855,38.970489446036375,51.202239047570686,54.54243023272487
+"Debt service / revenue (narrow, own)",Accountant-General debt service,Accountant-General FGN retained revenue,142.6569371784484,116.77807196777256,,
+"Debt service / revenue (narrow, DMO)",DMO debt service,Accountant-General FGN retained revenue,110.7262905453731,135.1104055485465,,
+"Debt service / revenue (wide, own)",Budget Office debt service,Budget Office FGN retained revenue excl. GOEs,66.661937684321,62.18369839474924,96.2740331445159,83.35914629995234
+"Debt service / revenue (wide, DMO)",DMO debt service,Budget Office FGN retained revenue excl. GOEs,64.53749867864036,64.17125485406604,83.43777085598755,82.88539643405593
+"Debt service / revenue (widest, DMO)",DMO debt service,Budget Office aggregate incl. GOEs,53.19717064011286,60.80576210649763,72.48147325775986,65.56552169627588

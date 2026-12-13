@@ -1,0 +1,16 @@
+check_id,check,status,evidence
+P3-01,"CPI y/y 2024: CBN old-base table C2.1 vs 2024=100 table C2.5, Jan-Nov 2024",pass,"max gap 4.26e-14 pp over 11 months, 4 series"
+P3-02,"Official CPI link: IMF index / CBN old base is one constant, 2005-2024",pass,"ratio 0.9754964609, range 8.3e-15, 239 months"
+P3-03,"IMF CPI index vs CBN C2.5 (2024=100), Jan 2024 - Dec 2025",pass,"max relative gap 0.026% (2025-11), 24 months"
+P3-04,2025 CPI y/y vintage: data hold NBS's revised series (Dec 2025 review),review,Jan 2025 headline y/y = 27.61% here (CBN C2.5 and IMF agree); NBS first release was 24.48%; the revision raised Jan-Nov 2025 by 2.9-3.1 pp. Both vintages are recorded in the report; the revised one is used.
+P3-05,WPCPER premium = crypto-implied rate / WPCPER official rate - 1,pass,max gap 4.92e-06 pp over 82 months
+P3-06,WPCPER official rate vs CBN official monthly average,review,"max relative gap 2.47% (2021-05), 82 months"
+P3-07,"Crypto-implied premium: months with local bitcoin volume under USD 100,000",review,"30 of 82 months flagged (crypto_low_volume); the premium measures a crypto market, not street rates"
+P3-08,Claims on government: monthly table vs Phase 2 proxy file,pass,max gap NGN 0.00e+00 bn over 293 months
+P3-09,Event windows: headline CPI path complete from t-24 to t+24,pass,9 of 9 events complete
+P3-10,Financing surge Dec 2006 (H3 rule): government a net creditor of the CBN at t0,review,"rule-based; CBN net claims on government at t0 = NGN -2,796 bn"
+P3-11,Minimum wage: legal values applied from each Act's month; real series has no gaps to Aug 2026,pass,4 Acts matched: True; missing real months: 0
+P3-12,Stationarity: series whose ADF and KPSS agree on a unit root in the main window,review,12 of 22 series; 8 disagree; differenced per the fixed rule; robustness in nga_stationarity_robustness.csv
+P3-13,"Nigeria imports: formal-only <= total including informal, every year",pass,"26 years, 0 violations"
+P3-14,"Panel unit label: WEO GDP (current US$) values are in US$, not US$ bn (label corrected)",pass,"Nigeria 2024 = 252,109,392,000"
+P3-15,CBN claims on government: one-month spikes (+25% then -20% the next month),review,"2008-12: NGN 718 bn vs 146 before and 486 after; 2009-12: NGN 407 bn vs 265 before and 211 after; 2013-02: NGN 677 bn vs 541 before and 411 after; 2024-08: NGN 57,594 bn vs 39,800 before and 37,986 after - kept as published; the 12-month proxy carries the spike for that one month"

@@ -1,0 +1,41 @@
+code,domain,short_name,unit,value_basis,currency_basis,role,phase1_status,notes
+FM.LBL.BMNY.CN,money,Broad money level,LCU,nominal,local,core: compute nominal money growth,Phase 2,
+FM.LBL.BMNY.ZG,money,Broad money growth (WDI),pct,nominal,local,cross-check only,Checked,WDI metadata text says constant-2015-USD growth; values equal nominal LCU growth computed from FM.LBL.BMNY.CN (gap 0.0pp all panel country-years) -> metadata defect; growth computed from levels
+FM.LBL.BMNY.GD.ZS,money,Broad money % GDP,pct_gdp,ratio,ratio,financial depth / money-demand proxy,Checked,
+FS.AST.PRVT.GD.ZS,money,Domestic credit to private sector % GDP,pct_gdp,ratio,ratio,crowding-out context,Phase 2,
+FR.INR.RINR,money,Real interest rate,pct,real,ratio,policy stance context,Phase 2,GDP-deflator based
+FR.INR.LEND,money,Lending interest rate,pct,nominal,ratio,borrowing cost context,added,
+FP.CPI.TOTL.ZG,prices,CPI inflation (annual average),pct,nominal,ratio,core panel inflation,Phase 2,
+FP.CPI.TOTL,prices,CPI index 2010=100,index,nominal,index,inflation levels / purchasing power,added,
+NY.GDP.DEFL.KD.ZG,prices,GDP deflator inflation,pct,nominal,ratio,robustness,Phase 2,
+PA.NUS.FCRF,fx,Official exchange rate (period average),lcu_per_usd,nominal,local,depreciation,Phase 2,
+FI.RES.TOTL.CD,fx,Total reserves incl. gold,usd_current,nominal,usd,external buffers,Phase 2,
+FI.RES.TOTL.MO,fx,Reserves in months of imports,months,ratio,ratio,external buffers,Phase 2,
+GC.XPN.INTP.RV.ZS,fiscal,Interest payments % revenue,pct,ratio,ratio,panel interest burden,Seen,IMF GFS; central government coverage varies
+GC.XPN.INTP.ZS,fiscal,Interest payments % expense,pct,ratio,ratio,panel interest burden,Seen,
+GC.XPN.INTP.CN,fiscal,Interest payments LCU,LCU,nominal,local,numerator check,Seen,
+GC.REV.XGRT.GD.ZS,fiscal,Revenue excl. grants % GDP,pct_gdp,ratio,ratio,revenue capacity,Seen,
+GC.REV.XGRT.CN,fiscal,Revenue excl. grants LCU,LCU,nominal,local,denominator check,added,
+GC.DOD.TOTL.GD.ZS,fiscal,Central government debt % GDP,pct_gdp,ratio,ratio,cross-check vs WEO,Seen,
+GC.BAL.CASH.GD.ZS,fiscal,Cash surplus/deficit % GDP,pct_gdp,ratio,ratio,dropped,Seen,Moved to WDI Archives (source 57); no WDI data returned
+GC.NLD.TOTL.GD.ZS,fiscal,Net lending/borrowing % GDP,pct_gdp,ratio,ratio,replacement for cash balance,added,
+DT.DOD.DECT.CD,debt,External debt stocks total,usd_current,nominal,usd,panel external debt,Phase 2,IDS
+DT.DOD.DPPG.CD,debt,External debt stocks PPG,usd_current,nominal,usd,panel external public debt,Phase 2,IDS
+DT.DOD.DECT.GN.ZS,debt,External debt % GNI,pct,ratio,ratio,panel,Phase 2,IDS
+DT.TDS.DECT.EX.ZS,debt,Total debt service % exports,pct,ratio,ratio,external burden,Checked,IDS
+DT.TDS.DPPG.XP.ZS,debt,PPG debt service % exports,pct,ratio,ratio,external burden,Checked,IDS
+DT.TDS.DPPG.GN.ZS,debt,PPG debt service % GNI,pct,ratio,ratio,external burden,Checked,IDS
+DT.TDS.DPPF.XP.ZS,debt,Debt service PPG+IMF % exports,pct,ratio,ratio,external burden,Seen,IDS
+DT.TDS.DECT.CD,debt,Total external debt service,usd_current,nominal,usd,external burden level,added,IDS
+DT.INT.DECT.CD,debt,Interest payments on external debt,usd_current,nominal,usd,external interest,added,IDS
+NY.GDP.MKTP.KD.ZG,growth,Real GDP growth,pct,real,ratio,growth,Phase 2,
+NY.GDP.MKTP.CN,growth,GDP current LCU,LCU,nominal,local,denominator,Phase 2,
+NY.GDP.MKTP.CD,growth,GDP current USD,usd_current,nominal,usd,denominator,Phase 2,
+NY.GNP.MKTP.CD,growth,GNI current USD,usd_current,nominal,usd,denominator for IDS ratios,added,
+NY.GDP.PCAP.KD,growth,GDP per capita constant 2015 USD,usd_constant_2015,real,usd,living standards,Phase 2,
+SL.UEM.TOTL.ZS,welfare,Unemployment (ILO modelled),pct,ratio,ratio,context,Phase 2,
+SI.POV.DDAY,welfare,Poverty headcount at international line,pct,ratio,ratio,context,Phase 2,line to confirm from metadata
+BN.CAB.XOKA.GD.ZS,external,Current account % GDP,pct_gdp,ratio,ratio,external balance,Phase 2,
+TX.VAL.FUEL.ZS.UN,external,Fuel exports % merchandise exports,pct,ratio,ratio,commodity dependence,Phase 2,
+NY.GDP.PETR.RT.ZS,external,Oil rents % GDP,pct_gdp,ratio,ratio,commodity dependence,added,
+NE.IMP.GNFS.ZS,external,Imports % GDP,pct_gdp,ratio,ratio,import dependence (FX channel),added,

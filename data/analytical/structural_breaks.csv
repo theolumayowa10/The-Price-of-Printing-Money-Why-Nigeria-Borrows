@@ -1,0 +1,15 @@
+iso3,period,domain,event,official_fx_mom_pct_in_month
+NGA,2015-02,FX,CBN closed the RDAS window; official rate moved to interbank,0.0
+NGA,2016-06,FX,Move to flexible interbank market (June 2016),17.65
+NGA,2021-05,FX,CBN adopted the I&E window rate as the official rate,7.61
+NGA,2023-06,FX,FX market unification / float (June 2023),32.18
+NGA,2024-02,FX,Further depreciation after FX reforms,59.45
+NGA,2025-01,CPI,NBS CPI rebased to 2024=100 (new weights) from January 2025 data,
+NGA,2025-07,GDP,NBS GDP rebased to 2019 base (published July 2025),
+EGY,2016-11,FX,Pound floated (November 2016),78.51
+EGY,2022-03,FX,Devaluation (March 2022),6.53
+EGY,2023-01,FX,Devaluation (January 2023),16.61
+EGY,2024-03,FX,Devaluation / float (March 2024),47.06
+ETH,2024-08,FX,Birr floated 29 July 2024 (first full month August),77.24
+ZWE,2024-04,FX/currency,ZiG introduced April 2024 (currency unit change),-99.93
+GHA,2022-10,FX,Cedi sell-off ahead of debt restructuring,27.66

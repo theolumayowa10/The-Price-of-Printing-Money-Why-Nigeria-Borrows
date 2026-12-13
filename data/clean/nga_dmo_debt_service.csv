@@ -1,0 +1,27 @@
+period,debt,interest,principal,other_charges,total,currency,unit,note,source_file
+2015,domestic (FGN),993130760774.27,25000000000.0,0.0,1018130760774.27,NGN,naira,,dom_2015_ACTUAL_DOMESTIC_DEBT_SERVICE_January-December_2015.pdf
+2016,domestic (FGN),1203761211867.72,25000000000.0,0.0,1228761211867.72,NGN,naira,,dom_2016_Actual_Domestic_Debt_Service_from_January_to_December_2016.pdf
+2017,domestic (FGN),1451221833927.11,25000000000.0,0.0,1476221833927.11,NGN,naira,,dom_2017_Annual_Domestic_Debt_Service_2017.pdf
+2018,domestic (FGN),1797900618735.65,,0.0,1797900618735.65,NGN,naira,File reports interest only (excludes N1.66bn sinking fund); no principal row,dom_2018_Actual_Domestic_Debt_Service_from_January_to_December_2018.pdf
+2019,domestic (FGN),1661027731585.75,25000000000.0,0.0,1686027731585.75,NGN,naira,Row labelled TOTAL INTEREST includes the N25bn Treasury Bond principal; interest = total - principal,dom_2019_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_December_2019.pdf
+2020,domestic (FGN),1829693074152.66,25000000000.0,0.0,1854693074152.66,NGN,naira,,dom_2020_Federal_Government_Actual_Domestic_Debt_Service_for_January-December_2020.pdf
+2021,domestic (FGN),1810034045586.78,244407484615.0,0.0,2054441530201.78,NGN,naira,,dom_2021_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_December_2021.pdf
+2022,domestic (FGN),2243064672042.79,317711793135.0,0.0,2560776465177.79,NGN,naira,,dom_2022_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_December_2022.pdf
+2023,domestic (FGN),4104052347572.3,277155010218.0,0.0,4381207357790.3,NGN,naira,,dom_2023_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_December_2023.pdf
+2024,domestic (FGN),5604041538582.17,265863942749.0,0.0,5869905481331.17,NGN,naira,,dom_2024_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_December_2024.pdf
+2025,domestic (FGN),8236218023869.05,370933895258.01,0.0,8607151919127.06,NGN,naira,,dom_2025_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_December_2025.pdf
+2025H1,domestic (FGN),4054897072493.97,262054810616.01,0.0,4316951883109.98,NGN,naira,,dom_2025_Federal_Government_Actual_Domestic_Debt_Service_for_January_-_June_2025.pdf
+2026H1,domestic (FGN),4948897296960.13,333961269273.07,0.0,5282858566233.2,NGN,naira,,dom_2026_Federal_Government_Actual_Domestic_Debt_Service_for_January_to_June_2026.pdf
+2015,external (FGN + states),184.20661,104.26656,42.586679999999994,331.05985,USD,US$ million (converted from file unit: US$ thousand),,ext_2015_Actual_External_Debt_Service_Payments_January-December_2015.pdf
+2016,external (FGN + states),182.6042,116.52757,53.961769999999966,353.09354,USD,US$ million (converted from file unit: US$ thousand),,ext_2016_Actual_External_Debt_Service_Payments_January-December_2016.pdf
+2017,external (FGN + states),279.55154,124.29196,60.204,464.0475,USD,US$ million (converted from file unit: US$ thousand),,ext_2017_Actual_External_Debt_Service_Payments_from_January_to_December_2017.pdf
+2018,external (FGN + states),687.37348,712.74531,71.92076000000002,1472.03955,USD,US$ million (converted from file unit: US$ thousand),,ext_2018_Actual_External_Debt_Service_Payments_from_January_to_December_2018.pdf
+2019,external (FGN + states),989.88469,268.492,75.16096999999996,1333.53766,USD,US$ million (converted from file unit: US$ thousand),,ext_2019_Actual_External_Debt_Service_Payments_from_January_to_December_2019.pdf
+2020,external (FGN + states),1054.5143300000002,418.01813,83.67916999999993,1556.21163,USD,US$ million (converted from file unit: US$ thousand),,ext_2020_Nigeria_Actual_External_Debt_Service_Payments_January_-_December_2020.pdf
+2021,external (FGN + states),1021.44096,989.97177,97.62112000000012,2109.03385,USD,US$ million (converted from file unit: US$ thousand),,ext_2021_Nigeria_s_Actual_External_Debt_Service_Payments_from_January_to_December_2021.pdf
+2022,external (FGN + states),1384.75537326,906.2354690599999,114.47666071000027,2405.46750303,USD,US$ million (converted from file unit: US$),,ext_2022_Nigeria_s_Actual_External_Debt_Service_Payments_from_January_to_December_2022.pdf
+2023,external (FGN + states),1545.96078807,1839.0424335,118.50610996000027,3503.50933153,USD,US$ million (converted from file unit: US$),,ext_2023_Nigeria_s_Actual_External_Debt_Service_Payments_from_January_to_December_2023.pdf
+2024,external (FGN + states),1739.05,2797.57,120.13,4656.76,USD,US$ million (converted from file unit: US$ million),,ext_2024_Actual_External_Debt_Service_Jan_-_Dec_2024.pdf
+2025,external (FGN + states),2034.2844212,3057.01805701,59.207757869999995,5150.51023608,USD,US$ million (converted from file unit: US$),,ext_2025_Nigeria_s_Actual_External_Debt_Service_Payments_from_January_to_December_2025.pdf
+2025H1,external (FGN + states),993.9451510499999,1314.69932129,16.19855396,2324.8430263,USD,US$ million (converted from file unit: US$),,ext_2025_Nigeria_s_Actual_External_Debt_Service_Payments_from_January_to_June_2025.pdf
+2026H1,external (FGN + states),1114.95406838,648.0872317999999,61.75404536,1824.79534554,USD,US$ million (converted from file unit: US$),,ext_2026_Nigeria_s_Actual_External_Debt_Service_Payments_from_January_to_June_2026.pdf

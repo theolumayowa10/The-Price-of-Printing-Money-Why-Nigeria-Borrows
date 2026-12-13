@@ -1,0 +1,1957 @@
+            2026
+       SECOND QUARTER
+
+
+
+        BUDGET
+    IMPLEMENTATION
+        REPORT
+
+
+
+     BUDGET OFFICE OF THE FEDERATION
+MINISTRY OF BUDGET AND ECONOMIC PLANNING
+FOREWORD
+I am delighted to present to you the Second Quarter and Half-Year 2026
+Budget Implementation Report (BIR). This report is produced by the Budget
+Office of the Federation (BOF) in compliance with the provisions of the
+Fiscal Responsibility Act (FRA), 2007. It reflects the Government’s
+continued commitment to transparency, accountability, fiscal discipline and
+sound public financial management.
+Effective budget implementation remains central to achieving Government’s
+economic development objectives and delivering tangible improvements in
+the welfare of Nigerians. In this regard, regular monitoring and evaluation of
+budget performance are essential to assessing the extent to which
+approved fiscal policies and expenditure priorities are being translated into
+results. As the Government continues to address prevailing
+macroeconomic and fiscal challenges, strengthening revenue mobilization;
+improving expenditure efficiency; prioritising critical investments and
+ensuring prudent management of public resources remain imperative for
+sustaining fiscal stability and promoting inclusive economic growth.
+This report provides an important accountability framework for assessing
+the performance of the 2026 Federal Government Budget, identifying
+implementation gaps and informing appropriate policy and administrative
+interventions. It also reinforces the need for continuous improvements in
+budget planning, execution and monitoring. I therefore encourage
+Ministries, Departments and Agencies (MDAs) and other relevant
+stakeholders to utilise the findings and recommendations of this report to
+strengthen budget implementation and enhance institutional accountability.
+This report is the result of collaboration among financial and statistical
+agencies, with particular recognition of the efforts of the Budget Monitoring
+and Evaluation Department of the BOF. I commend all stakeholders who
+contributed to its preparation and reaffirm the Ministry’s commitment to
+strengthening the institutional processes that support credible budget
+reporting, and the attainment of Nigeria’s development objectives.
+
+
+Sen. Abubakar Atiku Bagudu, CON
+Honourable Minister, Budget and Economic Planning.
+
+                                      i
+PREFACE
+The Second Quarter 2026 BIR provides a transparent, data-driven account
+of Federal Government fiscal operations in line with Sections 30 and 50 of
+the FRA, 2007. It is designed to serve both as a statutory compliance
+instrument and a technical performance evaluation framework to inform
+policy recalibration.
+Macroeconomic Context
+   Real GDP Growth: The Nigerian economy recorded a real GDP
+     growth of 4.43 percent year-on-year in Q2 2026, compared with 4.23
+     percent in the corresponding period of 2025, mainly supported by the
+     services sector, which expanded by 4.60 percent.
+     Price Developments: Headline inflation moderated to 15.91 percent
+      in June 2026, compared with 25.29 percent in June 2025, indicating a
+      substantial easing of inflationary pressures over the twelve-month
+      period. However, persistence of price pressures, particularly in food
+      markets, remain.
+     Oil Production and External Sector: Average crude oil production
+      stood at 1.72 million barrels per day (mbpd), representing an
+      improvement over the 1.68 mbpd recorded in Q2 2025, but remaining
+      below the 2026 budget benchmark of 1.84 mbpd.
+Fiscal Performance (April – June 2026)
+    Aggregate FGN Revenue: Total Federal Government revenue
+      amounted to ₦6.81 trillion, representing 73.88 percent of the prorated
+      quarterly budget estimate of ₦9.22 trillion and a shortfall of 26.12
+      percent.
+     Oil revenue: FGN oil revenue stood at ₦2.24 trillion, representing
+      32.93 percent of aggregate Federal Government revenue and 63.84
+      percent of the prorated quarterly budget estimate of ₦3.51 trillion.
+     Non-oil revenue: Non-oil revenue amounted to ₦4.57 trillion,
+      accounting for 67.07 percent of aggregate FGN revenue during the
+      quarter.
+     Aggregate Expenditure: Total Federal Government expenditure,
+      including relevant GOE and project-tied loan-funded spending,
+
+                                     ii
+      amounted to ₦11.03 trillion, compared with the prorated quarterly
+      budget estimate of ₦17.08 trillion.
+     Capital expenditure and MDAs' Budget Implementation:
+      Aggregate capital expenditure amounted to ₦2.67 trillion during the
+      quarter. However, implementation of the MDAs' 2026 capital budget
+      remained at zero as at 30 June 2026.
+     Non-Debt Recurrent Expenditure: Non-debt recurrent expenditure
+      amounted to ₦3.93 trillion, slightly exceeding the prorated quarterly
+      estimate of ₦3.86 trillion by 1.96 percent.
+     Debt Service: Total debt service expenditure stood at ₦3.21 trillion,
+      representing 17.31 percent below the prorated quarterly estimate of
+      ₦3.88 trillion.
+     Fiscal Deficit: The Federal Government recorded a fiscal deficit of
+      ₦4.22 trillion during the quarter, compared with the prorated budget
+      projection of ₦7.86 trillion.
+Key Technical Observations
+
+1. Persistent oil revenue Vulnerability
+The performance of oil revenue highlights the continued vulnerability of the
+fiscal framework to production shortfalls and structural constraints in the
+petroleum sector. Despite the favourable international crude oil price
+environment during the quarter, average production remained below the
+budget benchmark, limiting the revenue gains available to the Federation.
+Addressing persistent production challenges, improving operational
+efficiency, strengthening security around oil infrastructure and ensuring
+effective enforcement of royalty and other statutory payment obligations
+remain critical to improving oil revenue performance.
+2. Non-oil revenue Mobilisation and Diversification
+Non-oil revenue accounted for the larger share of Federal Government
+revenue during the quarter, demonstrating its growing importance to fiscal
+sustainability. However, the outturn remained below the prorated budget
+estimate, indicating that further improvements in tax administration,
+compliance enforcement, customs revenue collection, digitalisation and the
+
+
+                                     iii
+remittance of independent revenues by GOEs are necessary to fully realise
+the potential of non-oil revenue sources.
+3. Debt Service and Fiscal Sustainability
+Although debt service expenditure was below its prorated quarterly
+projection, the overall debt service burden continues to exert pressure on
+available fiscal resources. The fiscal deficit-to-GDP ratio of 3.54 percent,
+which exceeded the national and ECOWAS convergence threshold of 3
+percent, further highlights the importance of strengthening domestic
+revenue mobilisation, improving expenditure prioritisation and ensuring that
+borrowing remains consistent with debt sustainability objectives.
+4. Budget Execution and Cash Management Constraints
+The gap between prorated expenditure projections and actual expenditure,
+particularly the absence of implementation under the MDAs' 2026 capital
+budget during the quarter, highlights the importance of improving cash
+planning, release predictability and commitment control. While the
+extension of the 2025 capital budget implementation period provides
+continuity for ongoing projects, timely commencement of the 2026 capital
+budget will be essential to avoid implementation delays, compressed
+execution periods and potential cost escalations.
+Reform and Policy Priorities
+   Realistic Fiscal Benchmarking: Strengthen the realism of oil
+     production assumptions by aligning budget benchmarks with
+     verifiable production capacity and operational realities, while
+     maintaining prudent oil price assumptions to safeguard the fiscal
+     framework against external shocks.
+     Revenue Expansion and Diversification: Deepen tax compliance
+      and enforcement, strengthen customs administration and accelerate
+      the deployment of digital revenue collection platforms, including e-
+      Customs. Further improve the efficiency, accountability and
+      remittance of independent revenues by GOEs, while addressing
+      leakages and rationalising tax expenditures.
+     Expenditure Efficiency and Capital Budget Implementation:
+      Strengthen project appraisal, procurement planning, value-for-money
+      assessments and performance monitoring. Prioritise projects with
+
+                                     iv
+       measurable economic and social returns, while ensuring timely
+       capital releases and effective implementation of approved MDA
+       projects.
+      Debt and Fiscal Management: Strengthen debt and liability
+       management, improve the revenue base and progressively reduce
+       the fiscal burden associated with debt service. Borrowing decisions
+       should remain guided by sustainability considerations, with greater
+       emphasis on concessional and semi-concessional financing where
+       appropriate.
+      Cash Management and Implementation Processes: Improve the
+       coordination of cash planning, budget releases and commitment
+       controls across MDAs to enhance predictability, reduce
+       implementation bottlenecks and ensure that available resources
+       translate into timely delivery of approved programmes and projects.
+Outlook
+The outlook for the remainder of 2026 will continue to be shaped by both
+domestic and international developments, including geopolitical tensions
+and disruptions to global energy supplies, commodity price volatility, as well
+as efforts towards oil production recovery, food supply and price stability
+and improved revenue mobilisation. In this regard, the Budget Office of the
+Federation will sustain its commitment to rigorous budget monitoring,
+strengthened fiscal reporting, in line with the strategic priorities of the 2026
+Budget of Consolidation, Renewed Resilience and Shared Prosperity and
+the National Development Plan.
+
+
+Tanimu Yakubu
+Director General, Budget Office of the Federation
+
+
+
+
+                                       v
+TABLE OF CONTENTS
+
+
+FOREWORD          -       -       -       -           -       -           -               -               -           -               -           -           -               -               -           -               -    i
+PREFACE           -       -       -       -           -       -           -               -               -           -               -           -           -               -               -           -               -   ii
+TABLE OF CONTENTS             -       -           -           -           -               -               -           -               -           -           -               -               -           -               - vi
+TABLE OF ACRONYMS             -       -           -           -           -               -               -           -               -           -       -               -                   -           -               - viii
+LIST OF TABLES        -       -           -           -           -            -                  -               -               -               -           -                   -               -                   -       ix
+LIST OF FIGURES               -       -           -           -           -                   -                   -                   -           -               -               -                   -                   -   xi
+EXECUTIVE SUMMARY -                   -           -       -               -               -                   -                       -           -               -               -                   -               -       xii
+1.0   INTRODUCTION            -       -           -       -               -               -                   -               -                   -           -                   -                   -               -        1
+2.0   MACROECONOMIC DEVELOPMENTS AND ANALYSIS                                                                                                                 -               -                       -               -        4
+2.1   PERFORMANCE OF THE GLOBAL ECONOMY                                                                                                   -           -                   -                       -                   -        4
+2.2   DOMESTIC MACROECONOMIC PERFORMANCE                                                                                                  -           -                   -                       -                   -        4
+      2.2.1   Developments in Real Sector -                                                                   -                   -               -                   -                       -                       -        4
+      2.2.1.1 GDP Growth                      -           -                   -                       -                       -                   -                   -                       -                   -            4
+      2.2.1.2 Oil Sector                      -           -                   -                   -                           -                   -                   -                       -                   -            5
+      2.2.1.3 Non-Oil Sector                  -           -                   -                   -                       -                       -                   -                       -                   -            6
+      2.2.2   Developments in Prices                                          -                       -                   -                       -               -                           -                   -            6
+      2.2.3   Developments in Money Market -                                                                                  -                   -                   -                       -               -                7
+      2.2.4   Developments in the External Sector -                                                                                           -                       -                       -                   -            8
+      2.2.4.1 External Trade                                          -                   -                   -               -               -               -                               -                   -            8
+      2.2.4.2 Balance of Trade                                        -               -                   -               -               -                   -                           -                   -                9
+      2.2.4.3 Exchange Rates                                          -               -                   -               -               -               -                           -                       -                9
+      2.2.4.4 External Reserves                                       -               -                   -               -                   -               -                       -                       -               10
+      2.2.5   Debt Stock                                              -           -                   -                   -               -                   -                       -                       -               11
+      2.2.5.1 Total Public Debt Stock                                             -                   -               -                   -               -                           -                       -               11
+      2.2.5.2 Domestic Debt Stock                                             -                   -                   -                   -               -                           -                   -                   12
+      2.2.5.3 External Debt Stock                                             -                   -                   -                   -               -                           -                   -                   12
+
+                                                                          vi
+3.0    FINANCIAL ANALYSIS OF THE 2026 BUDGET IMPLEMENTATION -                                                                                                                    -       - 13
+3.1    KEY ASSUMPTIONS AND PROJECTIONS                                                          -               -               -                    -           -                   -    13
+       3.1.1    Budget Benchmark Oil Price and Production                                                                               -                    -       -                    14
+3.2    ANALYSIS OF REVENUE PERFORMANCE: -                                                                       -                       -                    -                            16
+       3.2.1 Performance of Key oil revenue Parameters                              -               -               -                       16
+
+3.3    AGGREGATE REVENUE OF THE FEDERATION: -                                                                                       -                    -               -                16
+3.4    OIL REVENUE PERFORMANCE:                            -                    -                           -                       -                    -               -                16
+       3.4.1 Net oil revenue              -           -             -                   -                   -               -                17
+
+       3.4.2 Half Year oil revenue Performance                  -                   -                   -               -                   18
+
+3.5    NON-OIL REVENUE PERFORMANCE                                                  -                       -                       -                        -               -            19
+       3.5.1 Half Year Non-oil revenue Performance                                  -                   -               -                   20
+
+3.6    COMPARATIVE REVENUE PERFORMANCE ANALYSIS -                                                                                                        -               -                22
+3.7    DISTRIBUTABLE REVENUE                      -                     -                       -                           -                        -                   -                23
+3.8    EXCESS CRUDE ACCOUNT                       -                     -                       -                           -                        -                   -                24
+3.9    FGN BUDGET REVENUE                         -                     -                       -                           -                        -                       -            25
+       3.9.1    Total Inflow of the Federal Government                                                              -               -                        -               -            28
+3.10   EXPENDITURE DEVELOPMENTS                                         -                   -                               -                    -                       -                28
+       3.10.1 Non-Debt Recurrent Expenditure                                                    -                           -                    -                           -            29
+       3.10.2 Recurrent Debt Expenditure                                                    -                           -                        -                   -                    29
+       3.10.3    Personnel and Overhead Cost                                                    -                           -                        -                       -            30
+       3.10.4   statutory transfers - -       -             -                   -                   -                       -                30
+
+       3.10.5   capital expenditure Performance             -                       -                   -                       -                30
+
+       3.10.6 MDAs Capital Vote Utilization                                                 -                       -                        -                       -                    32
+       3.10.7   Performance as at 30 June 2026 -                            -               -                       -                       32
+
+       3.10.8    Budget Deficit and Performance of the Financing Items                                                                                                   -                32
+4.0    CONCLUSION              -     -            -                     -                       -                       -                    -                       -                    34
+
+
+
+
+                                                          vii
+TABLE OF ACRONYMS
+
+A/C:        Account
+AIE:        Authority to Incur Expenditure
+AF:         Alternative Funding
+AEs:        Advanced Economies
+B:          Billion
+BDC:        Bureau De-Change
+BOF:        Budget Office of the Federation
+BREXIT:     British Exit
+CBN:        Central Bank of Nigeria
+CIT:        Company Income Tax
+COVID-19:   Corona Virus Disease - 2019
+DMO:        Debt Management Office
+ECA:        Excess Crude Account
+EMDEs:      Emerging Markets and Developing Economies
+EMEs:       Emerging Markets Economies
+FAAC:       Federation Account Allocation Committee
+FGN:        Federal Government of Nigeria
+FMFBNP:     Federal Ministry of Finance, Budget and National Planning
+GDP:        Gross Domestic Product
+IMF:        International Monetary Fund
+INEC:       Independent National Electoral Commission
+JVC:        Joint Venture
+LNG:        Liquefied Natural Gas
+M2:         Money Supply
+MBandEP:    Ministry of Budget and Economic Planning
+MBPD:       Million Barrels Per Day
+MDAs:       Ministries, Departments and Agencies
+                                    viii
+MPR:             Monetary Policy Rate
+MSMS:            Micro, Small and Medium Scale
+MTFF:            Medium Term Fiscal Framework
+N:               Naira
+NBS:             National Bureau of Statistics
+NDDC:            Niger Delta Development Commission
+NHRC:            National Human Rights Commission
+NJC:             National Judiciary Commission
+NNPC:            Nigerian National Petroleum Corporation
+NTB:             Nigerian Treasury Bills
+OAGF:            Office of the Account General of the Federation
+ONSA:            Office of National Security Adviser
+OPEC:            Organization of Petroleum Exporting Countries
+OTC-FMDQ-OTC: Over the Counter Financial Market Dealer Quotation
+PCC:             Public Complaint Commission
+PPT:             Petroleum Profit Tax
+PSC:             Production Sharing Contracts
+SC:              Service Contracts
+SITC:            Standard International Trade Classification
+SWF:             Sovereign Wealth Fund
+TSA:             Treasury Single Account
+UBEC:            Universal Basic Education Commission
+US:              United States
+VAT:             Value Added Tax
+WEO:             World Economic Outlook
+ZBB:             Zero Base Budgeting
+
+
+
+
+                                           ix
+LIST OF TABLES
+
+Table 3.1:   Key Assumptions and Targets for 2022 - 2026 Budget -                                       -           -               13
+Table 3.2:   Detailed Assumptions for Oil Production and Taxes (2022 – 2026)                                                    -   15
+Table 3.3:   Performance of Revenue in the Second Quarter of 2026 Vs 2025                                                   -       18
+Table 3.4:   Net Distributable Revenue as at June 2026              -               -               -           -           -       21
+Table 3.5:   Actual Performance of Non-oil revenue Categories
+
+             (Second Quarter) 2017 – 2026          -    -       -               -               -               -           -       22
+Table 3.6:   Percentage Growth in Non-oil revenue Performances
+             (Second Quarter) 2018 – 2026          -    -       -           -                   -               -                   22
+
+Table 3.7:   Net Excess Crude Account              -    -       -           -               -               -                       24
+Table 3.8:   Inflows to the 2026 Federal Budget as at June 2026                             -               -                       25
+Table 3.9:   FGN Budget Expenditure and Fiscal Account
+             (in N’ Billion) as at June 2026 - -    -                   -               -               -               -           31
+
+
+
+
+                                               x
+LIST OF FIGURES
+
+Figure 2.1: GDP Percentage Growth (Q2 2022 – Q2 2026) -                             -           -           -                   -              5
+Figure 2.2:   Quarterly Oil and Non-Oil Real GDP Growth Rate percent
+              (Q2 2024 – Q2 2026)             -        -    -           -           -           -               -       -                     6
+
+Figure 2.3: Inflation Rate (April 2025 – June 2026)                 -           -               -           -               -                 7
+Figure 2.4: M2 Growth Rate and Interest Rates Trend (June 2025 – June 2026) -                                                                 8
+Figure 2.5: Naira/US$ Exchange Rates Trend (June 2025 – June 2026) -                                                                -        10
+Figure 2.6: Level of External Reserves in Billion Dollars
+            (June 2025 – June 2026) -         -     -     -                         -               -               -                   -    11
+
+Figure 2.7: Total Public Debt Stock (Second Quarter 2026)                           -               -               -                        11
+Figure 3.1: Budget Oil Production by Business Arrangements 2012 – 2026 -                                                                     15
+Figure 3.2: 2025 Vs 2026 Revenue Performance (Second Quarter)                                               -               -                19
+Figure 3.3: Projected Vs Actual FAAC Revenue Receipts (as at June 2026) -                                                                    23
+Figure 3.4: Contributions to Distributable Revenue (in the 2nd Quarter of 2026) - - 24
+Figure 3.5: Contributions to FGN Budget in the Second Quarter of 2026 -                                                 -                    27
+Figure 3.6: FGN Revenue (Budget Vs Actual as at June 2026)                              -               -               -                   - 27
+Figure 3.7: 2016 – 2026 Budget Expenditure Profile                  -           -           -               -               -                28
+Figure 3.8:   Personnel, Overhead and capital expenditure
+              Trends (2016 – 2026)        -            -        -           -           -                   -               -                29
+
+
+
+
+                                                  xi
+EXECUTIVE SUMMARY
+The Federal Budget is a vital instrument for achieving the Government’s
+strategic objectives and plans for the socio-economic development of the
+nation. It provides the framework for allocating resources to different
+sectors and agencies in the delivery of public goods and services. The
+2026 Budget was prepared within the framework of the 2026–2028
+Medium-Term Expenditure Framework (MTEF) and Fiscal Strategy Paper
+(FSP), which established the macroeconomic assumptions, fiscal policy
+objectives and expenditure priorities of Government over the medium term.
+The 2026 Budget, titled “Budget of Consolidation, Renewed Resilience and
+Shared Prosperity”, reflects Government’s commitment to consolidating
+macroeconomic stability, strengthening economic competitiveness and
+promoting inclusive growth. The allocations to MDAs were guided by the
+strategic priorities of Government, including economic diversification,
+investment in critical infrastructure, strengthening security and governance,
+human capital development, poverty reduction and the reduction of
+regional, economic and social disparities.
+Gross Domestic Product (GDP) grew by 4.43 percent year-on-year in real
+terms in Q2 2026, compared with 4.23 percent in Q2 2025, representing an
+improvement of 0.20 percentage points. Nominal GDP at basic prices
+increased to ₦119.29 trillion from ₦100.73 trillion in the corresponding
+quarter of 2025, representing nominal growth of 18.43 percent. Growth was
+driven principally by the services sector, which expanded by 4.60 percent,
+while the broader non-oil sector recorded a real growth of 4.31 percent.
+The oil sector also improved, recording a growth of 7.31 percent. The
+performance indicates a sustained contribution of non-oil activities to
+economic growth, notwithstanding the moderation in industrial sector
+growth.
+Headline inflation moderated to 15.91 percent in June 2026 from 25.29
+percent in June 2025. Similarly, food inflation declined to 17.52 percent
+from 25.41 percent, while core inflation eased to 15.92 percent from 25.41
+percent over the same period. The moderation in inflation reflects
+improvements in food supply, exchange-rate stability and the cumulative
+impact of monetary policy measures. However, persistent price pressures,
+
+
+                                     xii
+particularly in food markets, remain a concern for household welfare and
+the cost of doing business.
+Monetary aggregates recorded increased during the review period. Broad
+Money Supply (M2) increased by ₦9.50 trillion (7.68 percent), from
+₦123.76 trillion in March 2026 to ₦133.26 trillion in June 2026. Net
+Domestic Credit (NDC) increased by 20.50 percent compared with the
+corresponding period of 2025 to ₦120.33 trillion, although it declined
+marginally by 0.39 percent relative to March 2026. Credit to the private
+sector increased to ₦83.25 trillion in June 2026 from ₦80.16 trillion in
+March 2026. The Central Bank of Nigeria maintained the Monetary Policy
+Rate at 26.50 percent, the Cash Reserve Ratio at 45.0 percent and the
+Liquidity Ratio at 30.0 percent, indicating the continued pursuit of restrictive
+monetary conditions to sustain price stability.
+Nigeria’s merchandise trade in Q2 2026 stood at ₦41.44 trillion,
+representing an increase of 5.61 percent compared with ₦39.24 trillion in
+Q2 2025. Total exports amounted to ₦27.02 trillion, accounting for 65.20
+percent of total trade, while imports stood at ₦14.42 trillion. Consequently,
+the merchandise trade balance recorded a surplus of ₦12.60 trillion,
+representing an increase of 101.28 percent over the corresponding quarter
+of 2025. The exchange rate of the naira at the Investors and Exporters
+segment appreciated to ₦1,366.99/US$ in June 2026 from ₦1,379.98/US$
+in March 2026. Similarly, gross external reserves increased to US$51.39
+billion as at June 2026 from US$48.35 billion in March 2026, providing
+approximately 14.6 months’ import cover. These developments reflect
+improvements in the country's external position and foreign exchange
+stability.
+Nigeria’s total public debt stock as at 30th June 2026 stood at ₦166.79
+trillion (US$120.93 billion), representing an increase of ₦7.44 trillion (4.67
+percent) compared with ₦159.36 trillion recorded at the end of March 2026.
+Domestic debt amounted to ₦91.59 trillion (54.91 percent), while external
+debt stood at ₦75.20 trillion (45.09 percent) of the total debt stock. The net
+present value of the total public debt-to-GDP ratio stood at 30.32 percent
+as at the end of June 2026. This remained well below the country's national
+debt threshold of 60 percent and the international threshold of 56 percent
+for comparator countries, indicating that the debt stock remained within the
+
+                                      xiii
+established national and international thresholds. Nevertheless, the
+increase in public debt reinforces the importance of prudent borrowing,
+effective debt management and improved domestic revenue mobilisation to
+maintain fiscal sustainability.
+The international crude oil price averaged US$104.52 per barrel in Q2
+2026, significantly above the 2026 Budget benchmark of US$64.85 per
+barrel. Average crude oil production stood at 1.72 million barrels per day
+(mbpd), representing an improvement over the 1.68 mbpd recorded in Q2
+2025, but remained below the 2026 Budget benchmark of 1.84 mbpd.
+Consequently, despite the favourable international oil price environment,
+production constraints continued to limit the country's ability to fully realise
+the potential revenue gains from the petroleum sector.
+Actual gross oil revenue stood at ₦4.91 trillion in Q2 2026, representing a
+shortfall of ₦4.42 trillion (47.36 percent) against the prorated quarterly
+budget estimate of ₦9.33 trillion. Gross non-oil revenue amounted to ₦6.36
+trillion, representing a shortfall of ₦906.15 billion (12.48 percent) against
+the quarterly estimate of ₦7.26 trillion. Consequently, net distributable
+revenue for the three tiers of Government, after cost deductions, amounted
+to ₦9.77 trillion, representing a shortfall of ₦3.82 trillion (28.09 percent).
+These revenue shortfalls underscore the need to address oil production
+constraints, expand the tax base, improve tax compliance and strengthen
+revenue collection and remittance efficiency.
+The prorated Q2 2026 revenue budget for funding the Federal Government
+budget stood at ₦9.22 trillion, comprising ₦3.51 trillion in oil revenue and
+₦5.71 trillion in other revenues. Actual receipts amounted to ₦6.81 trillion,
+representing 73.88 percent of the quarterly projection and an increase of
+14.07 percent over the ₦5.97 trillion recorded in Q2 2025. For the first half
+of 2026, aggregate Federal Government revenue stood at ₦11.88 trillion
+against the prorated budget estimate of ₦18.43 trillion, representing a
+shortfall of 35.53 percent. This performance highlights the urgency of
+strengthening revenue mobilisation to ensure the successful
+implementation of the 2026 Budget.
+The Federal Government continued to pursue its objective of containing
+recurrent expenditure growth in line with the 2026–2028 MTEF/FSP. Total
+Government expenditure in Q2 2026 amounted to ₦11.03 trillion, compared
+
+                                      xiv
+with the prorated quarterly budget of ₦17.08 trillion. Non-debt recurrent
+expenditure stood at ₦3.93 trillion, exceeding the quarterly estimate by
+1.96 percent, while statutory transfers amounted to ₦1.18 trillion. Total
+recurrent debt expenditure amounted to ₦3.24 trillion during the quarter,
+representing 18.02 percent below the prorated quarterly projection of ₦3.95
+trillion. Domestic debt service stood at ₦2.14 trillion, while external debt
+service amounted to ₦1.06 trillion. Aggregate capital expenditure stood at
+₦2.67 trillion. However, implementation of the MDAs' 2026 capital budget
+remained at zero as at 30 June 2026, reflecting the extension of the
+utilisation period for funds released under the 2025 capital budget to 31st
+December 2026.
+The Federal Government recorded a fiscal deficit of ₦4.22 trillion in Q2
+2026, which stood at ₦3.65 trillion (46.38 percent) below the prorated
+quarterly deficit projection of ₦7.86 trillion. For the first half of 2026,
+aggregate expenditure amounted to ₦20.60 trillion, while the cumulative
+fiscal deficit stood at ₦8.72 trillion against the half-year budget estimate of
+₦15.73 trillion. The deficit was financed predominantly through domestic
+borrowing. Notwithstanding the lower-than-projected deficit, the quarter’s
+deficit-to-GDP ratio of 3.54 percent remained above the 3 percent national
+and ECOWAS convergence threshold.
+Overall, Q2 2026 was characterised by improved economic growth,
+moderating inflation and strengthening external-sector indicators, alongside
+persistent fiscal and budget implementation challenges. The economy
+recorded real GDP growth of 4.43 percent, while the trade surplus and
+external reserves improved. However, oil production remained below the
+budget benchmark, revenue collections fell short of projections and
+implementation of the MDAs' 2026 capital budget had yet to commence.
+The central policy priorities for the remaining quarters of 2026 therefore
+include strengthening domestic revenue mobilisation, improving oil
+production,     containing   recurrent    expenditure,    ensuring     timely
+commencement of capital budget implementation and enhancing
+expenditure efficiency. The Government remains committed to
+transparency, accountability, effective budget monitoring and prudent fiscal
+management to consolidate the gains of ongoing reforms and achieving the
+objectives of the 2026 Budget.
+
+
+                                      xv
+1.0   INTRODUCTION
+
+The Federal Budget is a vital tool used in achieving the Government’s
+strategic objectives and plans for the socio-economic development of the
+nation. It provides the framework for allocating scarce public resources
+among competing national priorities, while also establishing the revenue,
+financing and fiscal parameters within which Government operates.
+The 2026 Budget, titled “Budget of Consolidation, Renewed Resilience and
+Shared Prosperity,” represents a further step in Government’s efforts to
+consolidate ongoing economic reforms, strengthen macroeconomic
+resilience, promote sustainable economic growth and improve the welfare
+of citizens. The Budget is designed to support an economic environment
+characterised by greater stability, improved investment conditions,
+increased productivity, employment generation and broader access to
+economic opportunities.
+The implementation of the 2026 Budget is anchored on four broad
+objectives, namely: consolidating macroeconomic stability; improving the
+business and investment environment; promoting job-rich growth and
+reducing poverty; and strengthening human capital development while
+protecting vulnerable populations. These objectives provide the broad
+policy context for assessing budget implementation during the year,
+particularly the extent to which public resources are being deployed
+towards programmes and projects that support economic growth, enhance
+productivity, improve social outcomes and strengthen national resilience.
+The Budget was prepared within the framework of the 2026–2028 Medium-
+Term Expenditure Framework (MTEF) and Fiscal Strategy Paper (FSP),
+which provide the medium-term fiscal and macroeconomic framework for
+revenue generation, expenditure planning, deficit management and debt
+sustainability. The MTEF/FSP establishes the key assumptions and policy
+parameters underpinning the annual budget and provides the basis for
+aligning annual appropriations with the Government’s medium-term
+development objectives. It also supports a more predictable and disciplined
+approach to resource allocation by linking expenditure decisions to
+available fiscal space, identified risks and priority interventions.
+Revenue mobilisation remains central to the implementation of the 2026
+Budget and the sustainability of Government’s fiscal programme. Measures
+to strengthen revenue performance include improving tax administration
+and compliance, enhancing customs revenue mobilisation, safeguarding
+and growing revenues from the oil and gas sector, and improving the
+operational efficiency and remittance performance of Government-Owned
+Enterprises (GOEs). Greater use of technology, automation, digital
+collections, improved reconciliation and stronger monitoring of revenue
+performance are also expected to reduce leakages, improve transparency
+and expand the resources available to finance priority programmes and
+projects.
+The emphasis on revenue mobilisation is complemented by a continued
+focus on fiscal prudence, expenditure efficiency and value for money. The
+fiscal framework for 2026 is therefore also being implemented within the
+broader objective of maintaining macroeconomic and fiscal stability. This
+requires effective revenue and expenditure management, prudent
+financing, close monitoring of fiscal risks and adherence to approved
+budgetary provisions.
+The allocation of resources under the 2026 Budget reflects the
+Government’s key development priorities, with significant attention to
+defence and security, infrastructure, education and health. Defence and
+internal security remain major priorities, given the need to safeguard lives,
+property, investment and national development. Budgetary provisions in
+this area are therefore directed towards strengthening the operational
+capacity of the Armed Forces, security agencies and other relevant
+institutions. Effective implementation is expected to contribute to a more
+secure environment for economic activity, investment and the delivery of
+public services.
+Infrastructure development, food security and productive investment also
+constitute important components of the 2026 fiscal agenda. Continued
+investment in transport, energy, agriculture, irrigation, storage, processing
+and other critical infrastructure is intended to improve productivity, reduce
+production and transaction costs, strengthen domestic value chains and
+expand economic opportunities. Increased attention to agricultural
+productivity and food security is expected to improve food supply,
+
+                                      2
+strengthen farmers’ incomes, reduce post-harvest losses and enhance the
+resilience of the economy.
+Human capital development and social protection remain integral to the
+objective of shared prosperity. The 2026 Budget recognises the importance
+of sustained investment in education, health, skills development and
+targeted support for vulnerable populations. These interventions are
+expected to improve labour productivity, expand economic opportunities
+and ensure that the benefits of economic growth and reforms are more
+broadly distributed.
+The implementation of the 2026 Budget therefore places increased
+emphasis on monitoring, evaluation, procurement discipline, accountability
+and results-based public financial management. In addition, the
+Government continues to explore opportunities for private-sector
+participation and alternative financing through Public-Private Partnerships
+(PPPs), concessions and other appropriate financing mechanisms. These
+arrangements are expected to complement budgetary resources and
+facilitate the mobilisation of additional capital for infrastructure and other
+strategic investments, while ensuring appropriate safeguards for value for
+money, fiscal sustainability and the public interest.
+Against this background, the Second Quarter 2026 Budget Implementation
+Report provides an assessment of fiscal and macroeconomic
+developments as well as the implementation of Government’s Budget
+during the period under review. The remainder of the Report is organised
+as follows. Following this introductory section, Section 2 reviews
+macroeconomic performance during the period under review, highlighting
+developments in the real, monetary and external sectors. Section 3
+presents an analysis of Government revenue receipts and expenditure,
+including the performance of budget implementation during the quarter,
+while Section 4 provides a brief conclusion and highlights key observations
+arising from the review.
+
+
+
+
+                                      3
+2.0   MACROECONOMIC DEVELOPMENT AND ANALYSIS
+2.1   Performance of the Global Economy
+Global Economic Development
+The global economy remained resilient in the second quarter of 2026,
+although economic performance was increasingly shaped by geopolitical
+tensions, disruptions to global energy supplies and uneven recovery across
+regions. The IMF projects global economic growth at 3.0 percent in 2026
+and 3.4 percent in 2027, reflecting the combined effects of geopolitical
+disruptions and sustained investment in technology. While technology-
+driven investment and demand continued to support economic activity in
+some economies, the impact of geopolitical tensions, particularly on
+energy-importing countries, moderated the overall growth outlook. Global
+inflationary pressures also intensified, with headline inflation projected to
+average 4.7 percent in 2026, reflecting higher energy and food prices and a
+temporary interruption of the disinflationary trend.
+The global environment remained challenging during the review period, as
+governments continued to contend with elevated public debt, rising debt-
+service obligations and competing expenditure demands. The renewed
+pressure on energy and food prices increased the need for government
+interventions to cushion the impact on households and businesses, while
+geopolitical uncertainties sustained spending pressures on defence, social
+protection and strategic infrastructure. These competing priorities further
+constrained fiscal flexibility and reinforced the need for governments to
+rebuild fiscal buffers, safeguard debt sustainability and improve the
+efficiency of public expenditure, particularly in emerging and developing
+economies.
+Global financial conditions remained relatively supportive during the second
+quarter, notwithstanding episodes of heightened volatility associated with
+geopolitical uncertainties, energy market disruptions and changing investor
+expectations. Although financial markets demonstrated some resilience, the
+possibility of renewed market repricing, tighter financing conditions and
+shifts in global capital flows remained significant downside risks. For
+developing economies, movements in global interest rates, sovereign risk
+premia, portfolio investment flows and the availability and cost of external
+financing continued to influence domestic fiscal and exchange-rate
+                                      4
+conditions. Consequently, elevated public debt, high debt-service
+obligations and constrained fiscal space remained important challenges,
+underscoring the need for prudent debt management, fiscal consolidation,
+improved expenditure efficiency and stronger domestic revenue
+mobilisation.
+
+
+
+2.2     DOMESTIC MACROECONOMIC PERFORMANCE
+2.2.1   Development in Real Sector
+2.2.1.1 GDP Growth
+Gross Domestic Product (GDP) grew by 4.43% (year-on-year) in real terms
+in the second quarter of 2026, higher than the 4.23% recorded in the
+second quarter of 2025. During the quarter under review, agriculture grew
+by 4.39%, an improvement from the 2.82% recorded in the corresponding
+quarter of 2025. The growth of the industry sector stood at 3.96% from
+7.46% recorded in the second quarter of 2025, while the services sector
+recorded a growth of 4.60% from 3.94% in the corresponding quarter of
+2025. In terms of share of the GDP, the services sector contributed more to
+the aggregate GDP in the second quarter of 2026 at 56.62% compared to
+the corresponding quarter of 2025 at 56.53%.
+In the quarter under review, aggregate GDP at basic price stood at N119.29
+trillion in nominal terms. This performance is higher compared with the
+second quarter of 2025, which recorded an aggregate GDP of N100.73
+trillion, indicating a year-on-year nominal growth of 18.43%.
+
+
+
+
+                                     5
+Figure 2.1: GDP Growth Rate (Q1 2022 – Q4 2026)
+  5
+ 4.5
+  4
+ 3.5
+  3
+ 2.5
+  2
+ 1.5
+  1
+ 0.5
+  0
+            2022               2023                 2024               2025      2026
+
+                              Quarter1   Quaretr2       Quarter3   Quarter4
+
+
+Source: National Bureau of Statistics
+
+2.2.1.2     Oil Sector
+In the second quarter of 2026, the country recorded an average daily oil
+production of 1.72 million barrels per day (mbpd), higher than the daily
+average production of 1.68 mbpd recorded in the corresponding quarter of
+2025 by 0.05 mbpd and higher than the first quarter of 2026 production
+volume of 1.55 mbpd by 0.17 mbpd.
+
+
+The real growth of the oil sector was 7.31 percent year-on-year in Q2 2026,
+indicating a decrease of 13.15 percentage points relative to the rate
+recorded in the corresponding quarter of 2025 (20.46 percent). Growth,
+however, increased by 4.74 percentage points compared with Q1 2026,
+which was 2.57%. On a quarter-on-quarter basis, the oil sector recorded a
+growth rate of 10.91% in Q2 2026 from the rate in Q1 2026. The Oil sector
+contributed 4.16% to the total real GDP in Q2 2026, up from the figure
+recorded in the corresponding period of 2025 at 4.05 percent and from 3.90
+percent in the preceding quarter.
+
+
+Figure 2.2 Oil and Non-Oil Real GDP Growth Rate Percentage (Q2 2024 – Q2 2026)
+
+
+
+
+                                                    6
+ 25
+
+
+ 20
+
+
+ 15
+
+
+ 10
+
+
+  5
+
+
+  0
+        Q2 2024   Q3 2024   Q4 2024   Q1 2025         Q2 2025    Q3 2025   Q4 2025   Q1 2026   Q2 2026
+                                                OIL      NON OIL
+
+Source: National Bureau of Statistics, 2026
+
+
+2.2.1.3      Non-Oil Sector
+The non-oil sector grew by 4.31% in real terms during the reference quarter
+(Q2 2026). This rate was higher by 0.67 percentage points compared to the
+rate recorded in the corresponding quarter of 2025, which was 3.64%, and
+higher than the 3.94% recorded in the first quarter of 2026. This sector was
+driven, in the second quarter of 2026, mainly by Agriculture (Crop
+production); Information and Communication (Telecommunications); Real
+Estate; Trade; Financial & Insurance (Financial Institutions); Manufacturing
+(Cement); and Construction, accounting for positive GDP growth. In real
+terms, the non-oil sector contributed 95.84% to the nation’s GDP in the
+second quarter of 2026, slightly lower than the share recorded in the
+second quarter of 2025, which was 95.95%, and lower than the first quarter
+of 2026, recorded as 96.08%.
+
+
+2.2.2     Development in Prices
+The headline inflation rate was 15.91 percent, down from 25.29 percent in
+the corresponding month of the preceding year (June 2025). This indicates
+that the June 2026 headline inflation rate showed a decrease of 9.38
+percentage points compared with June 2025.
+
+
+
+
+                                                       7
+The food inflation rate in June 2026 was 17.52 percent year-on-year, down
+from 25.41 percent in the corresponding month of the preceding year by
+7.89 percentage points. This could be attributed to the decline in the
+average prices of the following products: Crayfish, Pepper (Fresh),
+Tomatoes (Fresh), Green Peas (dried), Fresh Pepper, Yam Flour (Sold
+loose), Water Yam, Beef, Banana, Cassava Flour, Cow Pea, Garri, Irish
+Potatoes, Yam Tuber, etc.
+
+
+The “All items less farm produces and energy” or core inflation stood at
+15.92% in June 2026 on a year-on-year basis; representing a decline of
+9.49 percentage points compared with the 25.41 percent recorded in June
+2025.
+
+
+Figure 2.3: Inflation Rate (April, 2025 – June, 2026)
+
+ 40
+ 35
+ 30
+ 25
+ 20
+ 15
+ 10
+  5
+  0
+            Apr.25 May. Jun. 25 Jul. 25 Aug. Sep. 25Oct. 25 Nov.   Dec. Jan. 26 Feb. 26 Mar. Apr. 26 May- Jun. 26
+                    25                   25                  25     25                   26           26
+
+                         HEADLINE INFLATION             CORE INFLATION         FOOD INFLATION
+
+Source: National Bureau of Statistics, 2026
+
+
+2.2.3      Developments in Money Market
+Monetary aggregates increased in the review period relative to the
+corresponding period of 2025 and the first quarter of 2026. Broad Money
+Supply (M2) increased by ₦15.77 trillion (13.42 percent) from ₦117.49
+trillion in June 2025 to ₦133.26 trillion in June 2026. It equally rose by ₦9.5
+trillion (7.68 percent) from ₦123.76 trillion in March 2026. Net Domestic
+Credit (NDC) increased by 20.50 percent (₦20.47 trillion) from ₦99.86
+
+                                                         8
+trillion in the corresponding period of 2025 to ₦120.33 trillion in June 2026
+but slightly decreased by 0.39 percent (₦0.47 trillion) compared with the
+₦120.80 trillion recorded in March 2026. This was driven by the expansion
+in Net Credit to Government and Credit to the Private Sector in the review
+period. Net Credit to Government increased by 35.83 percent (₦13.25
+trillion) from ₦23.73 trillion in the corresponding period of 2025 and 9.87
+percent (₦3.65 trillion) in March 2026, to ₦36.98 trillion in June 2026.
+Similarly, Credit to Private Sector increased by 9.34 percent (₦7.11 trillion)
+compared to the rate in the corresponding period of 2025 to ₦83.25 trillion
+in June 2026. This also indicates a rise by 3.85 percent (₦3.09 trillion) from
+₦80.16 trillion recorded in March 2026.
+
+
+The Central Bank of Nigeria maintained the Monetary Policy Rate (MPR) at
+26.50 percent in the review period. The asymmetric corridor around the
+MPR was also kept at +50/-450 basis points. The Cash Reserve Ratio
+(CRR) was retained at 45.00 percent during the period. While the Liquidity
+Ratio was retained at 30.0 percent.
+Figure 2.4: M2 Growth Rate and Interest Rates Trend (June, 2025 – June, 2026)
+
+ 40
+ 35
+ 30
+ 25
+ 20
+ 15
+ 10
+  5
+  0
+ -5   JUN.25 JUL.25 AUG.25 SEP.25 Oct. 25 Nov. 25 Dec. 25 Jan. 26 Feb. 26 Mar. 26 Apr. 26 26-May Jun. 26
+
+                    M2 Growth Rate            MPR                      Prime Lending Rate
+                    Maximun Lending Rate      Inter-Bank Call Rate
+
+
+Source: Central Bank of Nigeria, 2026
+
+The above developments led to mixed outcome in the deposit and lending
+rates in the economy. The average interbank call rate declined to 22.0
+percent in June from 22.50 percent in March 2026. The average prime
+lending rate decreased from 19.29 percent in March to 19.06 percent in
+
+                                                     9
+June 2026 however, the average maximum lending rate moved from 33.16
+percent in March to 35.16 percent in June 2026.
+
+2.2.4     Developments in the External Sector
+2.2.4.1   External Trade
+The total external merchandise trade stood at ₦41.44 trillion in Q2 2026.
+This represents an increase of 5.61% from ₦39.24 trillion recorded in the
+corresponding quarter of 2025 and a 19.13% increase from ₦34.79 trillion
+recorded in the preceding quarter. In the quarter under review, exports
+accounted for 65.20% of total trade valued at ₦27.02 trillion. This
+represents an 18.77% increase from the ₦22.75 trillion recorded in the
+corresponding quarter of 2025 and a 27.64% increase from ₦21.17 trillion
+value recorded in Q1 2026.
+Analysis shows that crude oil remained Nigeria's major single exported
+commodity in the second quarter of 2026, valued at ₦12.91 trillion and
+accounting for 47.79% of total exports. Further analysis reveals that non-
+crude oil exports were valued at ₦14.11 trillion, representing 52.21% of
+total exports, of which non-oil products contributed ₦3.73 trillion, or 13.80%
+of total exports. This indicates that non-crude exports continued to tower
+above crude oil exports in the review period.
+On the other hand, import accounted for 34.80% of total trade in the
+second quarter of 2026, with a value of ₦14.42 trillion. This represents a
+12.55% decrease from ₦16.49 trillion recorded in Q2 2025 but a 5.91%
+increase from ₦13.62 trillion recorded in Q1 2026.
+
+2.2.4.2   Balance of Trade
+The above developments led to trade balance for Q2 2026 increasing to
+N12.60 trillion, indicating a rise of N6.34 trillion (101.28%) compared to the
+value recorded in the corresponding period of 2025 and an increase of
+N5.05 trillion (66.89 percent) compared to the value in the first quarter of
+2026. The rise in the trade balance resulted from the expansion of exports
+beyond the increases in imports during the review period.
+
+
+
+                                      10
+2.2.4.3       Exchange Rates
+The naira-to-US-dollar exchange rate in the Investors and Exporters
+segment of the Nigerian foreign exchange market stood at ₦1,366.99/US$
+in June, indicating a slight appreciation of ₦12.99/US$ (0.94 percent) from
+₦1,379.98/US$ in March 2026. The naira also appreciated when compared
+to ₦1,549.79/US$ recorded in March, 2025 by ₦180.80/US$ (11.67
+percent). There was no data for the Official/Inter-Bank segment and
+Bureau-de-Change (BDC) segments of the foreign exchange market.
+
+
+Figure 2.5: Naira/US$ Exchange Rates Trend (June 2025 – June 2026)
+ 1,600.00
+
+ 1,550.00
+
+ 1,500.00
+
+ 1,450.00
+
+ 1,400.00
+
+ 1,350.00
+
+ 1,300.00
+
+ 1,250.00
+            JUN. 25 JUL;.25 AUG.25 SEP.25 Oct. 25 Nov. 25 Dec. 25 Jan. 26 Feb. 26 Mar. 26 Apr. 26 May-26 Jun. 26
+
+Source: Central Bank of Nigeria, 2026
+
+2.2.4.4       External Reserves
+
+Data from the CBN showed that Nigeria’s gross external reserve increased
+at the end of the second quarter of 2026. The reserve position moved
+upward by US$3.04 billion (6.29 percent) from US$48.35 billion in March to
+US$51.39 billion in June 2026. Similarly, it increased compared to
+US$37.81 billion in the corresponding month of 2025 by US$13.58 billion
+(35.92 percent).
+Further analysis indicates that the external reserves could provide 14.6
+months’ import cover using the average import figure for the review period
+of N4.81 trillion per month. The import cover for the review period is 3.28
+
+                                                          11
+months higher than the 11.32 months’ import cover for the corresponding
+period of 2025 but 0.10 month less than the first quarter of 2026 cover. The
+increase in import cover relative to Q2 2025 reflects the rise in external
+reserve as well as the reduction in imports over the period. However,
+average monthly imports have risen from the figure in the first quarter of
+2026 to moderate the current import cover relative to its March 2026 level.
+The level of external reserves is anticipated to go higher in subsequent
+quarters due to expected improvement in crude oil production and prices in
+the near term.
+Figure 2.6: Level of External Reserves in Billion Dollars (June 2025 – June 2026)
+60.00
+
+50.00
+
+40.00
+
+30.00
+
+20.00
+
+10.00
+
+ 0.00
+        JUN. 25 JUL.25 AUG.25 SEP.25 Oct. 25 Nov. 25 Dec. 25 Jan., 26 Feb. 26 Mar. 26 Apr. 26 May-26 Jun. 26
+Source: Central Bank of Nigeria, 2026
+
+2.2.5         Debt Stock
+2.2.5.1       Total Public Debt Stock
+Total public debt stock as at 30 June 2026 stood at ₦166.79 trillion
+(US$120.93 billion). This indicates an increase of ₦7.44 trillion (4.67
+percent) compared with the ₦159.36 trillion recorded at the end of March
+2026. The breakdown comprised ₦91.59 trillion (US$66.41 billion) or 54.91
+percent for domestic debt stock while the balance of ₦75.20 trillion
+(US$54.52 billion) or 45.09 percent was for external debt stock. This
+translates to a net present value of total public debt/GDP ratio of 30.32
+percent as at the end of June 2026. This is below the country’s threshold of
+60 percent and the international threshold of 56 percent for comparator
+countries.
+
+
+
+
+                                                       12
+Figure 2.7: Total Public Debt Stock (Second Quarter 2026)
+
+
+
+                                                                          Eternal Debt
+          Domestic Debt                                                       45%
+             55%
+
+
+
+
+                                      Eternal Debt        Domestic Debt
+
+Source: Debt Management Office, 2026
+2.2.5.2        Domestic Debt Stock
+The Government’s domestic debt stock stood at ₦91.59 trillion as at the
+end of June 2026 comprising ₦87.00 trillion (94.99 percent) for FGN and
+₦4.59 trillion (5.01 percent) for FCT and States. The total represents an
+increase of ₦8.71 trillion (10.51 percent) above the ₦82.88 trillion recorded
+in the first quarter of 2026. It was also ₦15.00 trillion (19.58 percent) above
+the ₦76.59 trillion reported in the corresponding period of 2025. The
+increase in domestic debt relative to the second quarter of 2025 was mainly
+due to new issuances of FGN bonds during the period.
+
+
+A breakdown of the FGN domestic debt stock as at 30 June 2026 shows
+that ₦64.84 trillion (74.53 percent) is for FGN Bonds, ₦19.48 trillion (22.39
+percent) is for Nigerian Treasury Bills (NTBs), ₦122.45 billion (0.14
+percent) is for FGN Savings Bonds, ₦1.19 trillion (1.37 percent) is for FGN
+Sukuk, ₦47.36 billion (0.05 percent) is for Green Bond, ₦1.22 trillion (1.40
+percent) is for Promissory Notes and ₦100.00 billion (0.11 percent) for
+UFTF FGN Security.
+
+2.5.3 External Debt Stock
+Nigeria’s external debt stock as at 30 June 2026 stood at US$54.52 billion,
+representing increases of US$2.62 billion (5.05 percent) and US$7.54
+billion (16.05 percent), respectively, compared with the US$51.90 billion
+reported in the first quarter of 2026 and the US$46.98 billion reported in the
+corresponding quarter of 2025.
+                                                     13
+A breakdown of the external debt stock as at 30 June 2026 revealed that
+Multilateral Debts amounted to US$24.76 billion (45.42 percent), Bilateral
+Debts amounted to US$6.61 billion (12.12 percent) and commercial (Euro-
+Bond) amounted to US$23.16 billion (42.47 percent).
+
+
+
+
+                                    14
+3.0 FINANCIAL ANALYSIS OF THE 2026 BUDGET IMPLEMENTATION
+3.1 Key Assumptions and Projections
+The 2026 Budget was based on the 2026-2028 Medium Term Fiscal
+Framework and Fiscal Strategy Paper (MTFF/FSP) which was in line with
+the Government’s National Development Plan. Table 3.1 presents the key
+assumptions and targets over the period 2022-2026.
+
+
+Table 3.1: Key Budget Assumptions and Targets, 2022 – 2026.
+KEY BUDGET ASSUMPTIONS AND TARGETS 2022 - 2026
+ITEMS                                                 2022      2023   2024  2025    2026
+Projected production in mbpd                            1.6      1.69  1.78   2.12    1.84
+budget Benchmark price (per barrel in US)                73        75 77.96     75 64.85
+Technical Cost of JVC Pbl to oil Companies
+Operating Expenses (T1) in US$                         14.3 27.5668   22.57 13.44 13.44
+Capital Expenses(T2) in US$                          11.56 12.77281   10.77   8.32    8.32
+Petroleum Investment Allowance (10%)                   0.35 0.284689   0.24   0.24    0.24
+Technical Cost of PSC Pbl to oil Companies
+Operating Expenses (T1) in US$                       12.02 20.0612    18.06 18.06 18.06
+Capital Expenses(T2) in US$                            7.51 7.09165    7.09   7.09    7.09
+Investment Tax Credit                                  1.28 3.831049   3.63   3.83    1.28
+Technical Cost of SC pbl to oil Company
+Operating Expenses (T1) in US$                       27.08 24.73096   26.05
+Capital Expenses(T2) in US$                             5.8 3.776715   4.02
+Investment Allowances                                  1.03 0.890411   0.89
+Technical Costs of Independent pbl to oil Company
+Operating Expenses (T1) in US$                       15.73 15.72945   12.03 15.93 22.94
+Capital Expenses(T2) in US$                          12.71 12.7107    11.55 12.71 24.72
+Investment Allowances                                  0.44 0.439317   0.26   0.44
+Weighted Average Rate of PPT-JV Oil                    85%       85%   85%    30% 85.00%
+Weighted Average Rate of PPT-PSC Oil                50.10%       50%   50%    30% 50.10%
+Weighted Average Rate of PPT - SC Oil                  85%       85%   85%         85.00%
+Weighted Average Rate of PPT- Independent (indigenous 85%        85%   85%    30% 85,0%
+Weighted Average Rate of PPT- Marginal                 85%       85%   85%    30% 85,0%
+Royalty Rates
+Weighted Average Rate of Royalties- JV Oil          19.70%       20%   20% 16.60% 19.77%
+Weighted Average Rate of Royalties - PSC            10.40%       12%   12% 12.50% 13.40%
+Weighted Average Rate of Royalties -SC Oil             20%       20%   20%
+Weighted Average Rate Of Royalties- Independent     17.70%       18%   18% 16.90% 19.51%
+Weighted Average Rate Of Royalties- Marginal         4.10%        3%     3% 7.90% 7.90%
+Average Exchange Rate(NGN/US$)                          410   435.57    800 1,500 1,512
+Vate Rate                                            7.50%     7.50% 7.50% 7.50% 7.50%
+CIT Rate                                               30% 30.00% 30.00%      30%     30%
+
+Source: BOF, NNPC, FIRS, and NCS, 2026
+
+                                                  15
+3.1.1 Budget Benchmark Oil Price and Production
+Government continues to use benchmark oil production and price for the
+yearly budget so as to insulate budget expenditures from the instabilities in
+domestic production and the price of crude oil in the global market. The
+benchmark price of crude oil for the 2026 Budget was pegged at
+US$64.85/barrel while benchmark oil production was estimated at 1.84
+mbpd.
+Budgeted crude oil output was projected downward from 2.12mbpd in 2025
+to 1.84 mbpd in 2026 while the projected cost outlays were mostly pegged
+at their 2025 level. The Technical Cost comprising average of operating and
+capital expenses remained constant in the 2026 fiscal year compared with
+the rates in 2025 for both the Joint Ventures (JVs) and the Production
+Sharing Contracts. The average expenses [Capital (T1) and Operating
+(T2)] for the JVs production arrangement also remained constant at
+US$21.76 per barrel in 2025 and 2026 respectively.
+Equally, the average expenses [Capital (T1) and Operating (T2)] for the
+Production Sharing Contracts remained constant at US$25.15 per barrel in
+2025 and 2026. The average expenses for the Independent Contracts
+production arrangement was however increased to US$47.66 per barrel in
+2026 well above the US$28.64 per barrel in 2025.
+The share of oil production by business arrangement remained dominated
+by the JVs and PSCs at approximately 51.60 percent and 32.10 percent
+respectively. The share of Independent Contract increased slightly from
+15.17 percent in 2025 to 15.20 percent in 2026. Information on expected
+contributions of oil production by business arrangement are presented in
+Figure 3.1 while the analysis of contributions and duties for key oil taxes
+that are projected to accrue to the Federation are represented in Table 3.2.
+Some of these rates recorded some change over the rates in the 2025
+budget framework.
+
+
+
+
+                                     16
+Figure 3.1: Budget Oil Production by Business Arrangements 2022-2026
+         4
+       3.5
+         3
+       2.5
+         2
+       1.5
+         1
+       0.5
+         0
+                                                                             Modified
+               Prod.                                                Repayme           Alternati
+                         Joint Independ Marginal External Equity              Carry              Service
+              Sharing                                                  nt                ve
+                       Ventures   ents   fields Financing Financing          Arrange            Contracts
+             Contracts                                               Arrears          Fundung
+                                                                              ment
+      2026    0.592        0.952      0.281          0.02       0           0             0              0          0            0
+      2025     0.72         0.72       0.33          0.02       0           0            0.06           0.01        0            0
+      2024    0.779        0.635      0.284          0.081      0           0             0              0          0            0
+      2023    0.554        0.683      0.228          0.086     0.06         0            0.069          0.082       0            0
+      2022    0.469        0.664      0.302          0.04                                0.067          0.067       0          0.002
+
+                                              2022      2023    2024       2025         2026
+
+Source: NAPIMS/NNPC, 2026
+
+Table 3.2: Detailed Assumptions for Oil Production and Taxes (2022 - 2026)
+                        2022                   2023                      2024                    2025                2026
+                        production 2022        Production 2023           production 2024         Producti 2025       Producti 2026
+Share of Production     volume 2018Percentage Volume        Percentage volume        percentage onVolum Percentage onVolum Percentage
+Joint Ventures               0.664      39.80%       0.683         38.76       0.635        35.8      0.72    33.96%     0.952   51.60%
+Altetrnative Funding             0       0.00%            0         0.00           0           0         0         0
+External Financing           0.056       3.36%         0.06         3.41           0           0         0         0
+Modified Carry
+Arrangement                  0.067      4.02%          0.082        4.65           0               0         0.12       5.66
+Production Sharimg
+Contract                     0.469     28.13%          0.554     31.44          0.779            43.9        0.72    33.96      0.592   32.10%
+Idependents                  0.302     18.12%          0.228     12.94          0.281            15.8        0.33    15.17      0.281   15.20%
+Service Contract             0.002      0.12%              0      0.00          0.081               0           0        0
+Marginal                      0.04      2.40%          0.086      4.88              0             4.6        0.17     8.02       0.02    1.10%
+Base Production                1.6     95.98%          1.693     96.08           1.78             100
+Repayment Arrears            0.067      4.02%          0.069      3.92              0               0        0.06       2.83
+Equity Financing                                                  0.00              0               0           0          0
+Total oil Production         1.667       100%          1.762    100.00           1.78             100        2.12        100     1.84     100
+PPT Rates
+weighed Average
+MAFIndependentMargina
+l                                         85%                   85.00%                     85.00%            30%        30%      30%      30%
+Weighed Average PSC                    50.10%                   50.10%                     50.10%            30%        30%      30%      30%
+Weighed Average SC                        85%                   85.00%                     85.00%
+Royalties Fares
+Weighed Average JV                     19.70%                   19.80%                     19.80%        16.60%     16.60%     16.60%   16.60%
+Weighed Average-
+Independents                           17.70%                   17.50%                     17.50%        16.90%     16.90%     16.90%   16.90%
+Weighed Average-
+Marginal                                4.10%                    3.00%                      3.00%         7.90%      7.90%      7.90%    7.90%
+Weighed Average PSC                    10.40%                   11.50%                     11.50%        12.50%     12.50%     12.50%   12.50%
+Weighed Averag-SC Oil                     20%                   20.00%                     20.00%
+
+Source: NNPC and BOF, 2026
+
+                                                                    17
+3.2    Analysis of Revenue Performance
+3.2.1 Performance of Key Oil Revenue Parameters
+The price of crude oil in the international market averaged US$104.52 per
+barrel in the second quarter of 2026 which is US$30.52 per barrel (41.23
+percent) and US$39.67 per barrel (61.17 percent) higher than US$74.00
+per barrel in the corresponding quarter of 2025 and the US$64.85 per
+barrel bench mark price for 2026 budget.
+
+Also, the nation, in the second quarter of 2026, recorded an average daily
+oil production of 1.72 million barrels per day (mbpd) higher than the daily
+average production of 1.68 mbpd recorded in the second quarter of 2025. It
+was however 0.34 mbpd (19.54 percent) below the production budget
+benchmark of 1.84 mbpd.
+Nigeria's oil sector faces significant challenges including persistent crude
+oil theft, pipeline vandalism security challenges leading to production
+declines and supply disruptions. Other key issues are under-investment in
+modern technology and infrastructure, corruption, regulatory uncertainties,
+and the country's overreliance on oil exports which makes it vulnerable to
+market volatility.
+
+3.3   Aggregate Revenue of the Federation
+In the 2026 Fiscal Framework, gross federally collectible revenue is
+projected at ₦70.56 trillion, comprising ₦37.31 trillion (52.88 percent) oil
+revenue and ₦33.25 trillion (47.12 percent) other revenues. This translates
+into a prorated quarterly gross federally collectible revenue projection of
+₦17.64 trillion for 2026 comprising of ₦9.33 trillion of gross oil revenue and
+₦8.31 trillion in gross other revenue.
+
+The actual total gross federally collected revenue in the second quarter
+was approximately ₦13.30 trillion. This translates into a ₦4.34 trillion (24.60
+percent) shortfall compared with the quarterly budget estimate of ₦17.64
+trillion. The performance was, however, ₦4.17 trillion (45.67 percent) above
+
+                                      18
+the ₦9.13 trillion collected in the first quarter of 2026 and ₦0.45 trillion
+(3.50 percent) above the ₦12.85 trillion in the corresponding period of
+2025.
+Total Gross Revenue stood at ₦22.43 trillion in the first half of 2026. This
+translates into a ₦12.85 trillion (36.42 percent) shortfall compared with the
+2026 half-year budget estimate of ₦35.28 trillion and ₦0.71 trillion (3.27
+percent) above the ₦21.72 trillion in the corresponding period of 2025.
+
+
+
+3.4 Oil Revenue Performance
+Actual gross oil revenue stood at ₦4.91 trillion in the second quarter of
+2026. This translates into a ₦4.42 trillion (47.36 percent) shortfall compared
+with the 2026 quarterly budget estimate of ₦9.33 trillion. The performance
+was, however, ₦1.94 trillion (65.53 percent) above the ₦2.97 trillion
+generated in the first quarter of 2026 and ₦0.14 trillion (2.94 percent)
+above the ₦4.77 trillion in the corresponding period of 2025.
+A breakdown of the oil revenue performance in the second quarter of 2026
+showed that Concessional Rentals of ₦10.88 billion, Miscellaneous
+(Pipeline Fees etc.) of ₦416.37 billion and Incidental oil revenue (Royalty
+Recovery & Marginal Field Licenses) of ₦105.53 billion exceeded their
+quarterly budget estimate of ₦9.72 billion, ₦1.54 billion and ₦41.00 billion
+by ₦1.17 billion (11.99 percent), ₦414.83 billion (26,960.54 percent) and
+₦64.52 billion (157.36 percent). However, other oil revenue items
+performed below their respective quarterly budget projections. Crude Oil
+and Gas Sales of ₦105.59 billion, Petroleum Profit & Gas Taxes of ₦1.57
+trillion and Royalties (Oil & Gas) of ₦2.62 trillion fell below their quarterly
+estimate of ₦585.22 billion, ₦5.98 trillion and ₦2.71 trillion by ₦479.63
+billion (81.96 percent), ₦4.41 trillion (73.71 percent) and ₦83.43 billion
+(3.08 percent) respectively. On the other hand, Gas Flared Penalty which
+had no budgetary projection, generated ₦149.97 billion in the quarter under
+review. Please see Table 3.4.
+
+
+
+
+                                      19
+3.4.1 Net Oil Revenue Performance
+The Net oil revenue that accrued into the Federation Account in the second
+quarter of 2026 stood at ₦4.12 trillion, depicting a decrease of ₦3.87 trillion
+(48.44 percent) from the estimated quarterly budget of ₦8.00 trillion (see
+Table 3.4). The inflow was however higher than the ₦2.53 trillion net oil
+revenue performance recorded in the first quarter of 2026 by ₦1.59 trillion
+(62.74 percent). It was also slightly higher than the ₦4.10 trillion reported in
+the corresponding period of 2025 by ₦0.02 trillion (0.49 percent).
+The low Net oil revenue performance in the second quarter of 2026
+compared with the quarterly budget projection could be attributed to the
+decrease in oil production and lifting which was also due to low sector
+investment and legacy oil production constraint issues. The performance
+could also be ascribed to high fiscal deduction as provided in the PIA.
+
+
+3.4.2 Half Year Oil Revenue Performance
+Gross oil revenue amounting to ₦7.88 trillion was collected in the first half
+of 2026 as against ₦18.65 trillion prorate budget projection for the period.
+This denotes a decrease of ₦10.78 trillion (57.78 percent) from the 2026
+half-year budget estimate. It also reflects a decrease of ₦1.44 trillion (15.45
+percent) from the actual half year gross oil revenue performance reported
+in 2025.
+A breakdown of the revenue by sub-head showed that Concessional
+Rentals of ₦25.02 billion, Miscellaneous (Pipeline Fees etc.) of ₦444.73
+billion and Incidental oil revenue (Royalty Recovery & Marginal Field
+Licenses) of ₦113.31 billion surpassed their half-year projection of ₦19.43
+billion, ₦3.08 billion and ₦82.01 billion by ₦5.59 billion (28.74 percent),
+₦441.65 billion (14,352.02 percent) and ₦31.30 billion (38.16 percent)
+respectively.
+Other oil revenue items performed below their respective half-year
+projections. Crude Oil and Gas Sales of ₦285.64 billion, Petroleum Profit
+and Gas Taxes of ₦2.92 trillion and Royalties (Oil & Gas) of ₦4.07 trillion
+fell below their half-year projections of ₦1.17 trillion, ₦11.96 trillion and
+
+                                       20
+₦5.42 trillion by ₦884.81 billion (75.60 percent), ₦9.05 trillion (75.62
+percent) and ₦1.35 trillion (24.87 percent) respectively. Also, Gas Flared
+Penalty which had no half-year budgetary projection, generated ₦324.56
+billion in the quarter under review. Please see Table 3.4.
+
+Table 3.3: Federation Revenue Performance in the Second Quarter of 2026 Vs 2025
+                                                2025            2026                 Variance
+             Revenue Items                    Second          Second
+                                                                             2nd Quarter 2026 Vs
+                                              Quarter         Quarter
+                                                                              2nd Quarter 2025
+                                               Actual          Actual
+Oil Revenue                                      N'bns             N'bns            N'bns        %
+Crude Oil Sales                                 274.03            105.59          -168.44   (61.47)
+Petroleun Profit Tax (PPT)                    2,350.79          1,572.53          -778.26   (33.11)
+Royalties                                     1,733.08          2,624.15           891.07    51.42
+Gross Oil Receipts                            4,769.47          4,910.09           140.62     2.95
+Net Oil Receipts                              4,101.95          4,123.70            21.75     0.53
+Non-Oil Revenue
+Value Added Tax (VAT)                         2,063.25          2,350.03           286.78    13.90
+Company Income Tax (CIT)                      3,205.36          2,874.72          -330.64   (10.32)
+Customs Revenues                                961.14            915.63           -45.51    (4.73)
+Special Levies                                   71.66             44.89           -26.77   (37.36)
+Gross Non-Oil Revenue                         7,235.33          6,356.18          -879.15   (12.15)
+Net Non-Oil Receipts                          6,562.41          5,598.13          -964.28   (14.69)
+
+
+Source: OAGF and BOF, (PRMRC) 2026
+The Oil revenue performance, while improving relative to Q2 2025 in gross
+terms, crude oil & gas sales and petroleum profit tax remained below the
+Q2 2025 actual performance. The non-oil revenue items however under-
+performed compared with their gross outturns in 2025. The poor
+performance of the non-oil revenue sources could be partly attributed to
+exchange-rate movements during the period. (Table 3.3)
+The oil revenue and non-oil revenue performance is expected to improve in
+subsequent quarters as measures put in place by the government to
+stimulate the economy would have started yielding more positive results,
+while increased oil production and lifting, as well as more effective
+implementation of the new tax law, are expected to support revenue
+performance. (Figure 3.2).
+
+
+
+
+                                                 21
+Figure 3.2: 2025 Vs 2026 Revenue Performance (Second Quarter)
+
+
+
+
+Source: OAGF and Budget Office of the Federation, 2026
+
+
+3.5 Non-Oil Revenue Performance
+Actual gross non-oil revenue amounting to ₦6.36 trillion was received in the
+second quarter of 2026, representing a decrease of ₦906.15 billion (12.48
+percent) from the quarterly estimate of ₦7.26 trillion. A breakdown of the
+non-oil revenue items showed that only Solid Minerals & Other Mining
+Revenue of ₦39.48 billion and Stamp Duties (formerly the Electronic
+Money Transfer Levy) of ₦189.34 billion surpassed their quarterly estimate
+of ₦23.99 billion and ₦114.02 billion by ₦15.50 billion (64.61 percent) and
+₦75.32 billion (66.06 percent) respectively.
+On the other hand, Company Income Tax of ₦2.87 trillion, Value Added Tax
+of ₦2.35 trillion, customs revenue of ₦915.63 billion and Special Levies
+collection of ₦44.89 billion were below their quarterly estimates of ₦3.11
+trillion, ₦2.49 trillion, ₦1.30 trillion and ₦255.59 billion by ₦231.99 billion
+(7.47 percent), ₦139.54 billion (5.60 percent), ₦380.80 billion (29.37
+percent) and ₦210.70 billion (82.44 percent) respectively. Also, Nigerian
+Police Trust Fund (NPTF) Levy which had no budgetary projection,
+generated ₦0.51 billion in the quarter under review.
+When compared with their corresponding first quarter performances,
+Company Income Tax, Stamp Duties (formerly the Electronic Money
+Transfer Levy), Nigerian Police Trust Fund (NPTF) Levy and customs
+revenue grew by ₦1.31 trillion (83.78 percent), ₦48.64 billion (34.57
+percent), ₦0.46 billion (910.20 percent) and ₦93.56 billion (11.38 percent)
+respectively. Solid Minerals & Other Mining Revenue also increased by
+
+                                                22
+₦23.86 billion (152.73 percent) above the quarterly projection. However,
+Value Added Tax and Special Levies collection fell below by ₦66.01 billion
+(2.73 percent) and ₦3.26 billion (6.78 percent) respectively. The
+underperformance of most of the non-oil revenue items in the second
+quarter of 2026 could be ascribed to the decrease in economic activities in
+their respective sectors/areas of operation.
+3.5.1 Half Year Non-Oil Revenue Performance
+The gross non-oil revenue in the first half of the year amounted to ₦11.27
+trillion portraying a decrease of ₦3.25 trillion (22.41 percent) below the half-
+year estimate of ₦14.52 trillion. This reflects the underperformance in some
+of the non-oil revenue items compared with their corresponding budget
+estimates. Solid Minerals & Other Mining Revenue of ₦55.11 billion and
+Stamp Duties (formerly the Electronic Money Transfer Levy) of ₦330.05
+billion represents an increase of ₦7.13 billion (14.87 percent) and ₦102.01
+billion (44.74 percent) above the half-year estimates of ₦47.97 billion and
+₦228.04 billion respectively.
+On the other hand, Company Income Tax of ₦4.44 trillion, Value Added Tax
+of ₦4.77 trillion, customs revenue of ₦1.74 trillion and Special Levies of
+₦93.04 billion fell short of their 2026 projected half-year budgets by ₦1.77
+trillion (28.56 percent), ₦213.07 billion (4.28 percent), ₦855.15 billion
+(32.98 percent) and ₦418.14 billion (81.80 percent). Also, Nigerian Police
+Trust Fund (NPTF) Levy which had no half-year budgetary projection,
+generated ₦0.56 billion in the quarter under review.
+
+
+
+
+                                       23
+Table 3.4: Distributable Revenue as June, 2026 (oil revenue at Benchmark Assumptions)
+                                                                             2026 APPROVED BUDGET                                   ACTUAL                                             VARIANCE
+
+                                DESCRIPTION                                                                              First      Second                Second Quarter Actual Second Quarter Vs       Half Year Actual Vs
+                                                                           Budget       Quarterly       Half Year                               Half Year
+                                                                                                                        Quarter     Quarter                Vs Quarterly Budget First Quarterly (Actual) Half Year Budget
+
+A    OIL REVENUE                                                             ₦b           ₦b              ₦b              ₦b          ₦b           ₦b          ₦b          %          ₦b           %        ₦b          %
+ 1   Gross Profit Oil from Crude Oil & Gas Sales                            2,340.89       585.22        1,170.44          180.05      105.59       285.64     -479.63    (81.96)      -74.46     (41.35)   -884.81    (75.60)
+ 2   PPT & Gas Income @ CITA                                               23,928.20     5,982.05       11,964.10        1,344.56    1,572.53     2,917.09   -4,409.52    (73.71)      227.97      16.96 -9,047.01     (75.62)
+ 3   Oil & Gas Royalties                                                   10,830.31     2,707.58        5,415.15        1,444.40    2,624.15     4,068.55      -83.43      (3.08)   1,179.75      81.68 -1,346.61     (24.87)
+ 4   Concessional Rentals                                                      38.87         9.72           19.43           14.14       10.88        25.02        1.17     11.99        -3.26     (23.03)      5.59     28.74
+ 5   Gas Flared Penalty                                                            -            -               -          174.59      149.97       324.56      149.97                 -24.62     (14.10)    324.56
+ 6   Miscellaneous (Pipeline Fees etc)                                          6.15         1.54            3.08           28.37      416.37       444.73      414.83 26,960.54       388.00   1,367.88     441.65 14,352.02
+ 7   Incidental Oil Revenue (Royalty Recovery & Marginal Field Licences)      164.02        41.00           82.01            7.78      105.53       113.31       64.52    157.36        97.75   1,256.89      31.30     38.16
+ 8   Exchange Gain/ Loss Oil & Gas                                              0.00         0.00            0.00         -227.61      -74.93      -302.54      -74.93                 152.69     (67.08)   -302.54
+ 9   Gross Oil & Gas Revenue                                               37,308.43     9,327.11       18,654.22        2,966.26    4,910.09     7,876.35   -4,417.02    (47.36)    1,943.82      65.53 -10,777.87    (57.78)
+10   13% Derivation                                                         4,850.10     1,212.52        2,425.05          386.35      706.23     1,092.58     -506.29    (41.76)      319.88      82.79 -1,332.46     (54.95)
+11   Total Oil & Gas Revenue after Derivation                              32,458.34     8,114.58       16,229.17        2,579.91    4,203.85     6,783.76   -3,910.73    (48.19)    1,623.94      62.95 -9,445.41     (58.20)
+12   Deductions
+13   Fiscal Deductions (Base JV Cash Call + EF + MCA + RA)                                                                      -           -            -       0.00                    0.00                  0.00
+14   Other Federally Funded Upstream Projects                                       -               -               -        0.00        0.00         0.00       0.00                    0.00                  0.00
+     NUPRC 2.5% Cost of Collection (Royalty,Concessional,Gas Flared &
+15   Miscellanous)                                                            462.25       115.56          231.12           45.93       80.15       126.08      -35.41     (30.64)      34.22     74.52      -105.04    (45.45)
+16   NUPRC 4% CoC with Incidental Rev & Signature Bonus                         6.56         1.64            3.28            0.00        0.00         0.00       -1.64    (100.00)       0.00                  -3.28   (100.00)
+17   Total Deductions                                                         468.81       117.20          234.40           45.93       80.15       126.08      -37.05     (31.61)      34.22     74.52      -108.32    (46.21)
+18   Net Oil Revenue                                                       31,989.53     7,997.38       15,994.76        2,533.98    4,123.70     6,657.68   -3,873.68     (48.44)   1,589.72     62.74    -9,337.08    (58.38)
+19   TO FEDERATION ACCOUNT (OIL)                                           31,989.53     7,997.38       15,994.76        2,533.98    4,123.70     6,657.68   -3,873.68     (48.44)   1,589.72     62.74    -9,337.08    (58.38)
+B    SOLID MINERAL & OTHER MINING REVENUES
+20   Total Solid Minerals Revenue                                             95.95         23.99           47.97           15.62      39.48        55.11       15.50      64.61       23.86     152.73        7.13     14.87
+21   Less 13% Derivation                                                      12.47          3.12            6.24            2.03       5.13         7.16        2.01      64.61        3.10     152.73        0.93     14.87
+22   Net Solid Minerals after Derivation                                      83.47         20.87           41.74           13.59      34.35        47.94       13.48      64.61       20.76     152.73        6.21     14.87
+C    DIVIDEND PAYMENT (NLNG)                                                      -             -               -            0.00       0.00         0.00        0.00                   0.00                   0.00
+D    NON-OIL TAX REVENUE
+23   Corporate Tax                                                         12,426.87     3,106.72        6,213.44        1,564.24    2,874.72    4,438.96     -231.99      (7.47)    1,310.49     83.78    -1,774.48    (28.56)
+24   Value-Added Tax                                                        9,958.28     2,489.57        4,979.14        2,416.04    2,350.03    4,766.07     -139.54      (5.60)      -66.01     (2.73)     -213.07     (4.28)
+25   Stamp Duties (formarly Electronic Money Transfer Levy)                   456.07       114.02          228.04          140.71      189.34      330.05       75.32      66.06        48.64     34.57       102.01     44.74
+26   Nigerian Police Trust Fund (NPTF) Levy                                        -            -               -            0.05        0.51        0.56        0.51                    0.46    910.20         0.56
+27   Customs Revenues                                                       5,185.73     1,296.43        2,592.86          822.08      915.63    1,737.71     -380.80      (29.37)      93.56     11.38      -855.15    (32.98)
+28   Special Levies (Federation Account)                                    1,022.36       255.59          511.18           48.15       44.89       93.04     -210.70      (82.44)      -3.26     (6.78)     -418.14    (81.80)
+29   Exchange Gain / Loss (Non Oil)                                                                                        -77.52      -18.95      -96.47      -18.95                   58.57    (75.55)      -96.47
+30   Gross Non-Oil Revenue                                                 29,049.31     7,262.33       14,524.65        4,913.74    6,356.18   11,269.92     -906.15     (12.48)    1,442.44     29.36    -3,254.74   (22.41)
+31   FIRS Tax Refunds                                                         150.11        37.53           75.05          200.00      350.00      550.00      312.47     832.66       150.00     75.00       474.95   632.80
+32   4% Collection Cost (CIT, Stamp Duties & Capital Gains)                   497.07       124.27          248.54          101.84      180.72      282.56       56.45      45.43        78.88     77.45        34.03    13.69
+33   4% Collection Cost (VAT & Surcharge on Luxury Items)                     398.33        99.58          199.17           96.64       89.08      185.73      -10.50     (10.54)       -7.56     (7.82)      -13.44    (6.75)
+34   3% Transfer to North East Development Commission (NEDC) from VAT         286.80        71.70          143.40           72.48       70.50      142.98        -1.20      (1.67)      -1.98     (2.73)     -0.42       (0.29)
+35   0.5% Transfer to Nigerian Police Trust Fund from VAT                      47.80        11.95           23.90            0.05        0.51        0.56       -11.44     (95.72)       0.46    910.20     -23.34      (97.65)
+36   7% Cost of Collection (Duty, Excise & Fees)                              363.00        90.75          181.50           57.55       64.09      121.64       -26.66     (29.37)       6.55     11.38     -59.86      (32.98)
+37   7% Cost of Collection (Spec. Levies -Fed. Acct.)                          71.57        17.89           35.78            3.37        3.14        6.51       -14.75     (82.44)      -0.23     (6.78)    -29.27      (81.80)
+38   TO FEDERATION ACCOUNT (NON-OIL)                                       17,636.69     4,409.17        8,818.34        2,085.34    3,272.15    5,357.50    -1,137.02     (25.79)   1,186.81     56.91 -3,460.85       (39.25)
+39   Total VAT Pool                                                         9,225.35     2,306.34        4,612.67        2,246.86    2,189.93    4,436.80      -116.40      (5.05)     -56.93     (2.53)   -175.88       (3.81)
+40   Net Non-Oil Revenue                                                   27,234.63     6,808.66       13,617.32        4,381.80    5,598.13    9,979.93    -1,210.53     (17.78)   1,216.32     27.76 -3,637.38       (26.71)
+41   TO FEDERATION ACCOUNT (Main Pool)                                     49,626.21    12,406.55       24,813.11        4,619.33    7,395.85   12,015.18    -5,010.70     (40.39)   2,776.53     60.11 -12,797.93      (51.58)
+E    TOTAL DISTRIBUTABLE REVENUE
+ 1   Federation Account (Main Pool)                                        49,626.21    12,406.55       24,813.11        4,619.33    7,395.85   12,015.18    -5,010.70     (40.39)   2,776.53     60.11 -12,797.93      (51.58)
+ 2   VAT Pool Account                                                       9,225.35     2,306.34        4,612.67        2,246.86    2,189.93    4,436.80      -116.40      (5.05)     -56.93     (2.53)   -175.88       (3.81)
+ 3   Stamp Duties (formarly Electronic Money Transfer Levy)                   456.07       114.02          228.04          140.71      189.34      330.05        75.32      66.06       48.64     34.57     102.01       44.74
+ 4   GRAND TOTAL                                                           59,307.63    14,826.91       29,653.82        7,006.89    9,775.13   16,782.02    -5,051.78     (34.07)   2,768.23     39.51 -12,871.79      (43.41)
+
+
+Source: OAGF and BOF, (PRMRC) 2026
+
+
+
+
+                                                                                                              24
+Table 3.5: Actual Performance of Non-oil revenue (Second Quarter) 2017-2026
+
+                                                      SECOND QUARTER ACTUAL
+      Description                                                                                     10 - Year
+                         2017    2018   2019    2020 2021 2022        2023    2024    2025     2026
+                                                                                                      Average
+                        N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn N'bn
+Customs Revenues        139.59 157.62 199.36 195.82 275.81 385.79 326.74 727.12 961.14 915.63 428.46
+Company Income Tax      206.38 315.13 442.38 387.52 477.03 636.69 1,283.81 1,484.58 3,205.36 2,874.72 1,131.36
+Value Added Tax         243.31 264.00 311.94 327.20 512.25 600.15 781.35 1,561.27 2,063.25 2,350.03 901.48
+FGN Independent Revenue 97.49 147.58 125.26 83.49 287.89 299.84 653.73 1,307.56 775.54 666.39 444.48
+Source: OAGF and BOF, 2026
+
+Further analysis of non-oil revenue performance revealed that its key
+subheads generally improved over time, especially from 2019,
+notwithstanding a few years of fluctuations. See Table 3.5 and 3.6
+respectively.
+
+Table 3.6: Growth in Second Quarter Non-oil revenue 2018-2026 (%)
+
+                                                                                  9 -Year
+       Description           2018 2019 2020 2021 2022 2023 2024 2025 2026
+                                                                                  Average
+                         %      %     %      %    %     %       %      %      %      %
+Customs Revenues        12.92 26.48 -1.78 40.85 39.88 -15.31 122.54 32.18 -4.73 28.11
+Company Income Tax      52.69 40.38 -12.40 23.10 33.47 101.64 15.64 115.91 -10.32 40.01
+Value Added Tax          8.50 18.16 4.89 56.56 17.16 30.19 99.82 32.15 13.90 31.26
+FGN Independent Revenue 51.38 -15.12 -33.4 244.82 4.15 118.03 100.01 -40.69 -14.07 46.13
+Source: OAGF and BOF, 2026
+
+3.6     Comparative Revenue Performance Analysis
+A breakdown of the actual performance of revenue compared with
+budgeted estimates as at the end of June 2026 indicated an
+underperformance of crude oil & gas sales. On the other hand, oil taxes
+and non-oil taxes showed slight improvement (Figure 3.3).
+
+
+
+                                                     25
+Figure 3.3: Projected Vs Actual FAAC Revenue Receipts (as at June 2026)
+
+
+
+
+Source: Budget Office of the Federation, 2026
+
+3.7     Distributable Revenue
+The net revenue available for sharing among the three tiers of government
+(after all deductions) stood at ₦9.78 trillion in the second quarter of 2026.
+This represents a shortfall of ₦5.05 trillion (34.07 percent) compared with
+the quarterly projection of ₦14.83 trillion. This was driven by significant
+shortfall in the inflow into the Federation Account mostly from the oil sector.
+The oil and non-oil revenue accruing to the Federation Account fell short by
+₦3.87 trillion (48.44 percent) and ₦1.14 trillion (25.79 percent),
+respectively.
+The percentage contribution of the different revenue classifications to
+distributable revenue in the second quarter of 2026 is presented in Figure
+3.4. Oil revenue contributed 37 percent, CIT 26 percent, VAT 21 percent,
+customs revenue 8 percent, Independent Revenue 6 percent, Stamp
+Duties (formerly the Electronic Money Transfer Levy) 2 percent and Special
+Levies 0 percent.
+
+
+
+
+                                                   26
+Figure 3.4: Contributions to Distributable Revenue (2nd Quarter of 2026)
+
+
+
+
+Source: Budget Office of the Federation, 2026
+
+
+
+3.8     Excess Crude Account
+Analysis of the reports of the Excess Crude Account (ECA) revealed an
+opening balance of US$0.535 million in the Account as at 1st April, 2026.
+There was no accrued interest on fund investment and no
+outflow/withdrawal from the account during the period under review. This
+resulted to a closing balance was US$0.535 million as at 30th June, 2026.
+The figure however represents an increase of 0.062 million (13.11 percent)
+when compared to the US$0.473 million as at 30th June, 2025 (Table 3.7).
+
+
+
+
+                                                   27
+Table 3.7: Net Excess Crude Account Flow
+
+                                                2025 Actual                        2026 Actual
+               Description
+                                       First Quarter     Second Quarter   First Quarter   Second Quarter
+
+Opening Balance                       US$0.473 million US$0.473 million US$0.535 million US$0.535 million
+Inflows
+
+Accrued Interest on Fund Investment   US$0.000 million US$0.000 million US$0.000 million US$0.000 million
+
+Total Inflow                          US$0.000 million US$0.000 million US$0.000 million US$0.000 million
+Total Outflows                                  -                -                -                -
+Net Excess Crude Account Closing
+Balance                          US$0.473 million US$0.473 million US$0.535 million US$0.535 million
+
+Source: OAGF, 2026
+
+3.9       FGN Budget Revenue
+Based on the amended Budget Framework, the sum of ₦36.87 trillion was
+projected to fund the Federal Budget in 2026, indicating a quarterly share
+of ₦9.22 trillion. Receipts amounted to ₦6.81 trillion in the second quarter
+of 2026. This amount was ₦2.41 trillion (26.12 percent) below the quarterly
+projection of ₦9.22 trillion. The figure was, however, ₦0.84 trillion (14.07
+percent) higher than the ₦5.97 trillion generated in the second quarter of
+2025.
+The sum of ₦2.24 trillion that was generated from oil sources in the second
+quarter of 2026 was below the quarterly estimate of ₦3.51 trillion by ₦1.27
+trillion (36.16 percent). A breakdown of the non-oil revenue indicates that
+FGN’s share of Minerals & Mining of ₦16.58 billion and Stamp Duties
+(formerly the Electronic Money Transfer Levy) of ₦28.26 billion were above
+their corresponding quarterly budget estimates of ₦8.97 billion and ₦15.96
+billion by ₦7.61 billion (84.93 percent) and ₦12.30 billion (77.04 percent)
+respectively.
+However, FGN’s share of Dividend (NLNG, BOI and BOA etc.) of ₦0.17
+billion, Company Income Tax of ₦1.08 trillion, VAT of ₦306.59 billion
+Customs revenues of ₦410.93 billion, Federation Account Levies of ₦20.14
+billion, Independent Revenue of ₦666.39 billion, Grants & Donor Funding
+of ₦204.94 billion, Education Tax (TETFUND) of ₦125.53 billion and GOEs
+Retained Revenue of ₦1.24 trillion were below their corresponding
+                                                    28
+quarterly budget estimates of ₦14.49 billion, ₦1.27 trillion, ₦322.89 billion,
+₦518.01 billion, ₦102.12 billion, ₦1.30 trillion, ₦341.79 billion, ₦237.44
+billion and ₦1.25 trillion by ₦14.32 billion (98.83 percent), ₦182.35 billion
+(14.41 percent), ₦16.30 billion (5.05 percent), ₦107.08 billion (20.67
+percent), ₦81.98 billion (80.28 percent), ₦628.94 billion (48.55 percent),
+₦136.85 billion (40.04 percent), ₦111.91 billion (47.13 percent) and ₦7.07
+billion (0.57 percent) respectively. On the other hand, Signature Bonus and
+Nigerian Police Trust Fund (NPTF) Levy which had no budgetary
+projection, generated ₦62.69 billion and ₦0.51 billion in the review period.
+There were, however, no contributions from Share of Oil Price Royalty,
+Draw Down from Special Levies Accounts and Domestic Recoveries
+towards funding the budget during the quarter (Table 3.8).
+
+
+
+
+                                      29
+Table 3.8: Federal Government Revenue Inflows as at June 2026
+                                                      2026 APPROVED BUDGET                      ACTUAL                                    VARIANCE
+
+                     ITEMS                                                            First Second             Second Quarter Actual Second Quarter Vs Half Year Actual Vs
+                                                    Budget Quarterly Half Year                       Half Year
+                                                                                     Quarter Quarter            Vs Quarterly Budget First Quarter (Actual) Half Year Budget
+
+Inflow for the Federal Budget (CRF)                    ₦b        ₦b       ₦b        ₦b       ₦b       ₦b       ₦b              %          ₦b         %        ₦b        %
+FGN Share of Oil Revenue                            14,049.26   3,512.31 7,024.63 1,225.58 2,242.12 3,467.70 -1,270.19         (36.16)   1,016.54    82.94 -3,556.93    (50.64)
+ FGN Share of Dividend (NLNG)                           57.97      14.49      28.99     0.00 0.17         0.17        -14.32 (98.83)        0.17          -28.82 (99.41)
+ FGN Share of Minerals & Mining                         35.86       8.97      17.93     6.56 16.58       23.14          7.61 84.93         10.02 152.79     5.21 29.04
+ FGN Share of Non-Oil                                8,833.09   2,208.27   4,416.54 1,362.57 1,820.57 3,183.14       -387.70 (17.56)      458.00 33.61 -1,233.40 (27.93)
+ FGN Share of Company Income Tax                     5,061.01   1,265.25   2,530.50 657.46 1,082.90 1,740.36         -182.35 (14.41)      425.45 64.71 -790.14 (31.22)
+ FGN Share of VAT                                    1,291.55     322.89     645.77 314.56 306.59 621.15              -16.30 (5.05)        -7.97 (2.53) -24.62 (3.81)
+ FGN Share of Customs Revenues                       2,072.03     518.01   1,036.01 368.94 410.93 779.87             -107.08 (20.67)       41.98 11.38 -256.14 (24.72)
+ FGN Share of Federation Account Levies                408.50     102.12     204.25 21.61 20.14          41.75        -81.98 (80.28)       -1.47 (6.80) -162.50 (79.56)
+Stamp Duty (formerly Electronic Money Transfer Levy) 63.85         15.96      31.92 19.65 28.26          47.91         12.30 77.04          8.61 43.81 15.99 50.07
+Share of Oil Price Royalty                              75.09      18.77      37.54     0.00      -       0.00        -18.77 (100.00)       0.00          -37.54 (100.00)
+FGN Independent Revenue                              5,181.33   1,295.33   2,590.67 558.30 666.39 1,224.69           -628.94 (48.55)      108.09 19.36 -1,365.98 (52.73)
+FGN Draw-Down from Special Levies Accounts            300.00      75.00     150.00       0.00       -       0.00      -75.00 (100.00)        0.00            -150.00 (100.00)
+FGN Share of Signature Bonus                            0.00        0.00      0.00       7.77     62.69    70.46      62.69                54.92 706.79        70.46
+Domestic Recoveries+Assets+Fines                       22.68     5.67 11.34         0.00     -         0.00     -5.67         (100.00)       0.00             -11.34 (100.00)
+Grants and Donor Funding                            1,367.15 341.79 683.58 249.50 204.94 454.44 -136.85                        (40.04)     -44.56 (17.86)    -229.14 (33.52)
+Development Levy                                    1,899.52 474.88 949.76 408.00 519.21 999.21                 44.33            9.34      111.21 27.26        49.45    5.21
+  Development Levy Others                                                           2.27 465.68 467.95 465.68                              463.41 20414.54    467.95
+ Education Tax (TETFUND)                              949.76 237.44 474.88 405.73 125.53 531.26 -111.91                        (47.13)    -280.20 (69.06)      56.38 11.87
+ Nigeria Education Loan (NEL)                         284.93 71.23 142.46              -     -            - -71.23            (100.00)          -            -142.46 (100.00)
+ Transfer of Nat. Information Tech. Devt. Fund Net
+ of Cost of Collection                                151.96 37.99 75.98               -     -            - -37.99            (100.00)          -             -75.98 (100.00)
+ National Agency for Science and Engineering
+ Infrastructure (NASENI)                              151.96 37.99 75.98               -     -            - -37.99            (100.00)          -          -75.98      (100.00)
+ National Board for Technology Incubation (NBTI)       75.98 19.00 37.99               -     -            - -19.00            (100.00)          -          -37.99      (100.00)
+ Defence and Security Infrastructure Fund             189.95 47.49 94.98               -     -            - -47.49            (100.00)          -          -94.98      (100.00)
+ National Cybersecurity Fund                           94.98 23.74 47.49               -     -            - -23.74            (100.00)          -          -47.49      (100.00)
+ NPTF Levy                                                -      0.00      0.00     0.05 0.51          0.56      0.51                        0.46 920.00     0.56
+GOEs Retained Revenue                               4,980.88 1,245.22 2,490.44 1,245.22 1,238.15 2,483.37       -7.07           (0.57)      -7.07 (0.57) -7.07           (0.28)
+FGN RETAINED REVENUES (Excl. GOEs)                 31,885.80 7,971.45 15,942.90 3,830.21 5,570.75 9,400.96 -2,400.70           (30.12)   1,740.55 45.44 -6,541.94       (41.03)
+AGGREGATE FEDERAL GOVERNMENT
+REVENUE                                            36,866.68 9,216.67 18,433.34 5,075.43 6,808.90 11,884.33 -2,407.77          (26.12)   1,733.48    34.15 -6,549.01    (35.53)
+Source: BOF and OAGF, 2026
+
+
+
+
+                                                                                         30
+Figure 3.5: Contributions to FGN Budget Revenue in the Second Quarter of 2026
+
+
+
+
+Source: The OAGF and BOF, 2026
+Note: This excludes FGN’s Unspent Balances and FGN’s Balances in Special Accounts and
+      Other Funding Sources.
+
+Oil revenue, FGN Share of CIT, customs revenue, independent revenue,
+Grants & Donor Funding and Education Tax (TETFUND) continued to drag
+FGN revenue generation in the quarter under review, posting a shortfall of
+₦1.27 trillion (36.16 percent), ₦182.35 billion (14.41 percent), ₦107.08
+billion (20.67 percent), ₦628.94 billion (48.55 percent), ₦136.85 billion
+(40.04 percent) and ₦111.91 billion (47.13 percent) respectively.
+Figure 3.6: FGN Revenue (Budget vs. Actual as at June 2026)
+
+
+
+
+Source: OAGF and BOF, 2026
+
+                                                   31
+3.9.1 Total Inflow of the Federal Government
+Total retained revenue of the Federal Government stood at ₦9.40 trillion in
+the first half of 2026. This represents a shortfall of ₦6.54 trillion (41.03
+percent) from the 2026 half-year prorated budget estimate. FGN aggregate
+revenue stood at ₦11.88 trillion, equally falling short of the prorated first-
+half budget projection of ₦18.43 trillion by ₦6.55 trillion (35.53 percent).
+
+3.10 Expenditure Developments
+A total of ₦68.32 trillion was appropriated for expenditure in the 2026
+Budget. This comprises ₦15.43 trillion (22.58 percent) for recurrent (non-
+debt), ₦15.81 trillion (23.14 percent) for recurrent (debt), ₦4.79 trillion (7.02
+percent) for statutory transfers and ₦32.29 trillion (47.26 percent) for capital
+expenditure. This translates into a prorated quarterly expenditure outlay of
+₦17.08 trillion in 2026.
+Actual expenditure outflow of ₦11.03 trillion was recorded in the second
+quarter of 2026, representing a shortfall of ₦6.06 trillion (35.45 percent)
+against the quarterly budget projection for the year.
+Figure 3.7: 2016 – 2026 Budget Expenditure Profile
+
+
+
+
+Source: Budget Office of the Federation, 2026
+
+
+3.10.1          Non-Debt Recurrent Expenditure
+
+
+                                                     32
+The FGN continued to pursue its goal of curbing the growth of recurrent
+expenditure, as stated in the 2026–2028 MTEF/FSP. Key initiatives aimed
+at reducing recurrent costs were therefore pursued vigorously during the
+period. This includes the embargo on unapproved recruitment by MDAs. All
+requests for recruitment and enrolment of staff into the FGN payroll are
+required, among other things, to obtain financial clearance from the Budget
+Office of the Federation. Another measure is the continued rollout of the
+Integrated Payroll and Personnel Information System (IPPIS) to MDAs that
+are yet to be covered by the scheme as well as the capturing of newly
+recruited staff.
+A total of ₦3.93 trillion was spent on non-debt recurrent expenditure in the
+second quarter of 2026. This amount reflects an increase of ₦75.67 billion
+(1.96 percent) from the quarterly estimate of ₦3.86 trillion (details in Table
+3.9).
+Figure 3.8: Personnel, Overhead and capital expenditure Trends (2016 – 2026)
+
+
+
+
+Source: BOF and OAGF, 2026
+
+
+3.10.2      Recurrent Debt Expenditure
+Total recurrent debt expenditure in the second quarter of 2026 stood at
+₦3.24 trillion, indicating a decrease of ₦712.17 billion (18.02 percent) from
+the ₦3.95 trillion projected for the quarter. A total of ₦2.14 trillion was used
+to service FGN domestic debt during the quarter. This represents a
+difference of ₦396.24 billion (15.60 percent) below the prorated quarterly
+estimate. External debt service payment was projected at ₦1.34 trillion for
+
+                                                  33
+the quarter under review. Actual external debt service payment, however,
+amounted to ₦1.06 trillion representing a difference of ₦275.23 billion
+(20.54 percent) below the prorated sum. Sinking Fund amounted to ₦31.44
+billion in the quarter under review. Total debt service for the period
+therefore stood at ₦3.21 trillion, indicating a decrease of ₦0.67 trillion
+(17.31 percent) from the ₦3.88 trillion projected for the quarter.
+3.10.3   Personnel and Overhead Cost
+The sum of ₦8.35 trillion was appropriated for MDAs’ personnel costs in the
+2026 Budget. This translates into a prorated quarterly expenditure outlay of
+₦2.09 trillion in 2026. Actual expenditure of ₦1.87 trillion was released in
+the second quarter of 2026, representing a shortfall of ₦217.14 billion
+(10.40 percent) from the quarterly projection for the year. A total of ₦100.97
+billion was released as overhead costs in the second quarter of 2026,
+which stood at ₦212.69 billion (67.81 percent) lower than the quarterly
+projection of ₦313.66 billion. A total of ₦1.25 trillion was allocated to
+overhead spending in the 2026 Budget.
+3.10.4   Statutory Transfers
+A total of ₦1.18 trillion was released as statutory transfers in the second
+quarter of 2026. This translates into a ₦20.87 billion (1.74 percent) lower
+spending compared with the quarterly budget estimate of ₦1.20 trillion. The
+performance was, however, ₦534.17 billion (82.83 percent) above the
+₦644.87 billion released in the first quarter of 2026 and ₦679.33 billion
+(135.94 percent) above the ₦499.71 billion released in the corresponding
+period of 2025. It is important to note that quarterly releases to
+beneficiaries under this subhead are determined by budgetary provisions,
+needs and availability of funds.
+3.10.5   Capital Expenditure Performance
+The Government’s available fiscal resources were strategically deployed
+towards advancing structural reforms, expanding critical infrastructure
+across the roads, power, housing, rail and aviation sectors, and
+strengthening national security, including physical and food security. In view
+of this, a total of ₦32.29 trillion (including MDAs/GOEs capital expenditure,
+
+                                      34
+Multilateral/bilateral Project-tied loans and grant- and donor-funded
+projects) was allocated to capital spending in the 2026 Budget. Capital
+expenditure amounted to ₦2.67 trillion in the second quarter of 2026, which
+was approximately ₦5.40 trillion (66.87 percent) below the prorated
+quarterly budget. The detailed breakdown of expenditure in the second
+quarter of 2026 is presented in Table 3.9.
+
+
+
+
+                                    35
+Table 3.9: FGN Budget Expenditure and Fiscal Account (in N’ Billion) as at June 2026
+                                                                    2026 APPROVED BUDGET                        ACTUAL                                      VARIANCE
+
+S/No                                  ITEMS                                                           First Second             Second Quarter Actual Second Quarter Vs Half Year Actual Vs
+                                                                  Budget      Quarterly Half Year                    Half Year
+                                                                                                     Quarter Quarter            Vs Quarterly Budget First Quarter (Actual) Half Year Budget
+
+                                                                    ₦b          ₦b        ₦b        ₦b       ₦b        ₦b        ₦b              %         ₦b        %        ₦b           %
+ A AGGREGATE FEDERAL GOVERNMENT REVENUE                           36,866.68    9,216.67 18,433.34 5,075.43 6,808.90 11,884.33 -2,407.77          (26.12) 1,733.48    34.15 -6,549.01      (35.53)
+ B EXPENDITURE:
+ 1 RECURRENT NON-DEBT:
+ 2 Personnel Cost (MDAs)                                           8,354.18    2,088.54   4,177.09 1,702.77     1,871.40 3,574.17     -217.14    (10.40)   168.64      9.90 -602.92       (14.43)
+ 3 Personnel Cost (GOEs)                                           1,017.41      254.35     508.71 254.35         772.30 1,026.65      517.94    203.63    517.94    203.63 517.94        101.82
+ 4 Pensions & Gratuities including Service Wide Pension            1,376.50      344.13     688.25 330.72         335.48 666.20         -8.64     (2.51)     4.76    1.44 -22.05      (3.20)
+ 5 Overhead Cost (MDAs)                                            1,254.62      313.66     627.31 183.52         100.97 284.49       -212.68    (67.81)   -82.55 (44.98) -342.82 (54.65)
+ 6 Overhead Cost (GOEs)                                            1,002.20      250.55     501.10 250.55         711.79 962.34        461.24    184.09    461.24 184.09 461.24        92.04
+ 7 Other Service Wide Votes                                        2,012.37      503.09   1,006.18     4.16        67.76    71.91     -435.34    (86.53)    63.60 1530.69 -934.27 (92.85)
+ 8 Presidential Amnesty Programme                                    115.00       28.75      57.50    28.75        19.17    47.92       -9.58    (33.32)    -9.58 (33.32)     -9.58 (16.66)
+ 9 Development Levy- Recurrent                                        94.98       23.75      47.49     0.11        49.85    49.96       26.10    109.92     49.73              2.47     5.20
+ 10 TETFUND - Recurrent                                               0.00         0.00       0.00    12.17         3.77    15.94        3.77               -8.40 (69.02) 15.94
+ 11 Special Intervention Programme                                   200.00       50.00     100.00     0.00         0.00     0.00      -50.00   (100.00)     0.00           -100.00 (100.00)
+ 12 Sub-Total (Non-Debt)                                          15,427.26    3,856.82   7,713.63 2,767.10     3,932.48 6,699.58       75.67       1.96 1,165.39   42.12 -1,014.05 (13.15)
+ 13 Domestic Debts                                                10,160.86    2,540.21   5,080.43 3,138.89     2,143.97 5,282.86     -396.25    (15.60) -994.92 (31.70) 202.43         3.98
+ 14 Foreign Debts                                                  5,359.97    1,339.99   2,679.98 1,488.94     1,064.76 2,553.70     -275.23    (20.54) -424.18     (28.49) -126.28        (4.71)
+ 15 Sub-Total Debt Service                                        15,520.82    3,880.21   7,760.41 4,627.83 3,208.73 7,836.56         -671.48    (17.31) -1,419.10   (30.66)      76.15      0.98
+ 16 Interest on FGN Bond for securitized Ways & Means                  0.00        0.00       0.00     0.00     0.00     0.00            0.00                0.00                  0.00
+ 17    Sinking Fund                                                  288.54       72.14    144.27    32.24    31.44     63.68          -40.70    (56.42)     -0.80    (2.48) -80.59       (55.86)
+ 18    Total Debts                                                15,809.36    3,952.34 7,904.68 4,660.07 3,240.17 7,900.24           -712.17    (18.02) -1,419.90   (30.47)     -4.44     (0.06)
+ 19    Total Recurrent Expenditure                                31,236.62    7,809.16 15,618.31 7,427.17 7,172.65 14,599.82         -636.50     (8.15) -254.51      (3.43) -1,018.49     (6.52)
+ 20    CAPITAL EXPENDITURE                                                                                                               0.00
+ 21    Capital Expenditure (MDAs)                                 15,681.76    3,920.44   7,840.88       0.00       0.00       0.00 -3,920.44   (100.00)     0.00              -7,840.88 (100.00)
+ 22    Capital Expenditure (MDAs) 2025 in 2026                                                                    677.14     677.14 677.14
+ 23    Capital Expenditure (GOEs)                                  2,961.26      740.32 1,480.63 740.32          -245.94     494.38 -986.25     (133.22) -986.25 (133.22) -986.25         (66.61)
+ 24    Capital Supplementation & Others                            8,423.43    2,105.86 4,211.72     17.49         44.85      62.34 -2,061.01    (97.87) 27.37 156.49 -4,149.38           (98.52)
+ 25    Development Levy- Capital                                   1,804.54      451.14    902.27     2.16        947.09     949.25 495.96        109.94 944.94 43,814.54 46.98              5.21
+ 26    TETFUND - Capital                                               0.00        0.00      0.00 393.56          121.77     515.33 121.77                -271.78 (69.06) 515.33
+ 27    Multi-lateral/Bilateral Project-Tied Loans                  2,048.92      512.23 1,024.46 287.44           737.02   1,024.46 224.80         43.89 449.59 156.41          0.00         0.00
+ 28    Grants and Donor Funded Projects                            1,367.15      341.79    683.58    62.42        392.02     454.44     50.23      14.70 329.60 528.04 -229.14            (33.52)
+ 29    Total Capital Expenditure                                  32,287.06    8,071.77 16,143.53 1,503.37      2,673.97   4,177.34 -5,397.80    (66.87) 1,170.60   77.86 -11,966.19      (74.12)
+ 30    TRANSFERS
+ 31    Statutory Transfers                                         4,799.63    1,199.91   2,399.81     644.87 1,179.04 1,823.91        -20.87     (1.74)   534.17      82.83 -575.91      (24.00)
+ 32    TOTAL FGN EXPENDITURE (Excl. GEOs & Project-tied Loans)    61,293.52 15,323.38 30,646.76 8,042.75 9,050.49 17,093.24 -6,272.89            (40.94) 1,007.74      12.53 -13,553.52   (44.22)
+ 33    AGGREGATE FGN EXPENDITURE                                  68,323.31 17,080.83 34,161.65 9,575.40 11,025.66 20,601.07 -6,055.16           (35.45) 1,450.26      15.15 -13,560.59   (39.70)
+ 34    Aggregate Fiscal Deficit                                  -31,456.63 -7,864.16 -15,728.31 -4,499.98 -4,216.76 -8,716.74 -3,647.40         (46.38) 283.22        (6.29) 7,011.58    (44.58)
+ C     FINANCING ITEMS
+ 1 Privitization Proceeds                                           189.16        47.29      94.58       3.32       9.24     12.56     -38.05    (80.46)     5.92    178.49      -82.02   (86.72)
+ 2 Multi-lateral / Bi-lateral Project-tied Loans                   2,048.92      512.23   1,024.46     287.44     737.02 1,024.46 224.80           43.89   449.59    156.41         0.00     0.00
+ 3 Foreign Borrowing                                              10,790.37    2,697.59   5,395.18       0.00       0.00     0.00 -2,697.59     (100.00)     0.00              -5,395.18 (100.00)
+ 4 Domestic Borrowing                                             18,428.19    4,607.05   9,214.10 3,903.02 4,126.47 8,029.49         -480.57    (10.43)   223.46       5.73 -1,184.61    (12.86)
+ 5 Total                                                          31,456.63    7,864.16 15,728.32 4,193.77 4,872.74 9,066.51 -2,991.42           (38.04)   678.97      16.19 -6,661.81    (42.36)
+
+Source: OAGF and Budget Office of the Federation, 2026
+
+
+3.10.6                     MDAs’ Capital Vote Utilization
+Funds for MDAs’ capital expenditure were not released in the second
+
+                                                                                           36
+quarter of 2026 because some MDAs were still utilising funds released
+under the 2025 capital budget, whose implementation period had been
+extended to 31st December 2026.
+
+3.10.7      Performance as at 30 June 2026
+Implementation of the MDAs’ 2026 capital budget was zero as at 30 June
+2026, reflecting the extension of the utilisation period for funds released
+under the 2025 capital budget to 31st December 2026. It is expected that
+MDAs’ 2026 capital budget will be released in subsequent quarters of the
+fiscal year.
+
+3.10.8 Budget Deficit and Performance of the Financing Items
+In the 2026 Fiscal Framework, quarterly fiscal deficit is estimated at ₦7.86
+trillion. The quarterly deficit is expected to be financed predominantly
+through Domestic Borrowing (FGN Bond) of ₦4.61 trillion, supplemented by
+Multilateral / Bilateral Project-tied Loans of ₦512.23 billion, earnings from
+Privatization Proceeds of ₦47.29 billion, and Foreign Borrowing of ₦2.70
+trillion.
+
+The inflow and outflow of funds for the Federal Government resulted in a
+fiscal deficit of ₦4.22 trillion in the second quarter of 2026. This represents
+a decrease in deficit to the tune of ₦3.65 trillion (46.38 percent) of the
+projected deficit for the period. The deficit was financed through domestic
+borrowing (FGN Bond) of ₦4.13 trillion, supplemented by privatization
+proceeds of ₦9.24 billion and multilateral/bilateral project-tied loans of
+₦737.02 billion.
+
+
+
+
+                                      37
+Table 2.10: Budget Deficit Financing (in N’ Billion) as at June 2026
+
+                                                  2026 APPROVED BUDGET
+                                                                              Actual
+              FISCAL ITEMS                      Budget         Half Year                    Variance
+                                                                            (Half Year)
+                                                           Billions of Naira            Billions of Naira
+Aggregate Federal Government Revenue             36,866.68      18,433.34    11,884.32         (6,549.02)
+Aggregate FGN Expenditure                        68,323.31      34,161.66    20,601.06        (13,560.60)
+Aggregate Fiscal Deficit                        (31,456.63) (15,728.32)      (8,716.74)         7,011.58
+
+ FINANCING ITEMS                                 31,456.63      15,728.32      9,066.51        (6,661.81)
+ Privatisation Proceeds                             189.16         94.58          12.56           (82.02)
+Multi-lateral / Bilateral Project-tied Loans      2,048.92      1,024.46       1,024.46                -
+NEW BORROWINGS                                   29,218.56      14,609.28      8,029.49        (6,579.79)
+ Domestic Borrowing                              18,428.19      9,214.10       8,029.49        (1,184.61)
+ Foreign Borrowing                               10,790.37      5,395.18             -         (5,395.18)
+
+Source: BOF (PRM&RC), 2026
+
+
+The total deficit in the first half of the year amounted to ₦8.72 trillion which
+was below the estimated 2026 half-year budget deficit of ₦15.72 trillion by
+₦7.00 trillion (44.53 percent). The deficit was financed predominantly
+through Domestic Borrowing (FGN Bond) of ₦8.03 trillion, supplemented by
+Multi-lateral / Bi-lateral Project-tied Loans of ₦1.02 trillion, and earnings
+from Privatization Proceeds of ₦12.56 billion respectively.
+
+
+
+
+                                                      38
+4.0      CONCLUSION
+The macroeconomic environment during the second quarter of 2026
+remained influenced by global economic uncertainties, geopolitical tensions
+and disruptions to global energy supplies. Notwithstanding these
+challenges, the Nigerian economy recorded a robust real GDP growth of
+4.43 percent in Q2 2026, compared with 4.23 percent in the corresponding
+quarter of 2025. The oil sector grew by 7.31 percent, while the non-oil
+sector recorded a growth of 4.31 percent. Headline inflation moderated to
+15.91 percent in June 2026 from 25.29 percent in June 2025, while
+improvements in the exchange rate and external reserves provided further
+indications of macroeconomic stability. These developments reflect gradual
+improvements in economic performance, although sustaining the recovery
+and translating stability into improved welfare remain important policy
+priorities.
+The fiscal performance of the Federal Government during the quarter
+continued to be constrained by revenue shortfalls, notwithstanding an
+improvement over the corresponding period of 2025. Aggregate FGN
+revenue stood at ₦6.81 trillion, representing 73.88 percent of the prorated
+quarterly budget estimate of ₦9.22 trillion, with non-oil revenue contributing
+67.07 percent. Oil revenue performance remained constrained by
+production shortfalls, as average crude oil production of 1.72 mbpd fell
+below the 2026 Budget benchmark, despite favourable international crude
+oil prices. Total Government expenditure amounted to ₦11.03 trillion, while
+aggregate capital expenditure stood at ₦2.67 trillion with implementation of
+the MDAs' 2026 capital budget remained at zero as at 30 June 2026.
+
+Government would therefore continue to intensify efforts towards improving
+revenue mobilisation through enhanced tax administration, improved
+compliance, digitalisation of revenue collection, effective monitoring of
+Government-Owned Enterprises' remittances and increased oil production.
+Measures to contain recurrent expenditure growth, particularly personnel
+and overhead costs, remain important, alongside prudent debt
+management and improved cash planning. The timely release and effective
+implementation of the 2026 capital budget will also be critical to
+accelerating infrastructure development, stimulating economic activities
+
+                                      39
+and achieving the objectives of the 2026 Budget. Furthermore, sustained
+attention to security, food production, domestic manufacturing and private-
+sector investment will be essential to strengthening economic resilience
+and promoting inclusive growth.
+
+The Federal Government remains committed to promoting openness,
+transparency and accountability in budget preparation, implementation,
+monitoring and evaluation. Accordingly, Government will continue to
+strengthen adherence to budget implementation guidelines, improve
+procurement and project management processes, and enhance monitoring
+and evaluation of capital projects to ensure value for money and effective
+utilisation of public resources. These efforts will be sustained in the
+succeeding quarters of 2026 and beyond to consolidate macroeconomic
+stability, improve fiscal performance and advance the objectives of the
+2026 Budget of Consolidation, Renewed Resilience and Shared Prosperity.
+
+
+
+
+                                    40
+

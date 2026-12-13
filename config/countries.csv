@@ -1,0 +1,12 @@
+iso3,country,panel_role,monetary_regime_2025,currency,fiscal_year,weo_fiscal_label_rule,weo_gg_coverage,fy_status
+NGA,Nigeria,core_primary,Managed rate to June 2023; market-determined since,NGN,Jan-Dec,Calendar year,"Central, state and local government",confirmed_weo_metadata_2026_10
+GHA,Ghana,core,Inflation targeting; floating cedi,GHS,Jan-Dec,Calendar year,Central government only,confirmed_weo_metadata_2026_10
+EGY,Egypt,core,Floating pound after repeated devaluations,EGP,Jul-Jun,"FY(t-1/t) = CY(t); 2025 = FY2024/25 (fiscal, GDP and CPI all on FY basis)","Central, local, social security, other (budget sector + NIB)",confirmed_weo_metadata_2026_10
+KEN,Kenya,core,Floating shilling,KES,Jul-Jun,CY(t) = average of FY(t-1/t) and FY(t/t+1); WEO publishes calendar years,Central government only,confirmed_weo_metadata_2026_10
+ZAF,South Africa,core,Inflation targeting (3% from Nov 2025); floating rand,ZAR,Apr-Mar,CY(t) = 0.75*FY(t/t+1) + 0.25*FY(t-1/t); CY2025 fiscal is part projection,"Central, provincial, social security (debt = central only)",confirmed_weo_metadata_2026_10
+SEN,Senegal,core,WAEMU currency union; CFA franc pegged to euro,XOF,Jan-Dec,Calendar year,Central government only,confirmed_weo_metadata_2026_10
+ZMB,Zambia,core,Floating kwacha,ZMW,Jan-Dec,Calendar year,Central government only,confirmed_weo_metadata_2026_10
+AGO,Angola,core,Kwanza; managed float (regime history to document),AOA,Jan-Dec,Calendar year,Central and provincial government (from methodology notes),confirmed_weo_metadata_2026_10
+ZWE,Zimbabwe,case_study,Multi-currency; ZiG since April 2024,ZWG,Jan-Dec,Calendar year; GDP base year 2025 after currency changes,Central government only,confirmed_weo_metadata_2026_10
+ETH,Ethiopia,case_study,Birr floated 29 July 2024,ETB,Jul-Jul,"FY(t-1/t) = CY(t); e.g. 2011 = FY2010/11","Central, regional and local government",confirmed_weo_metadata_2026_10
+CIV,Cote d'Ivoire,reserve,WAEMU currency union; CFA franc pegged to euro,XOF,Jan-Dec,Calendar year,Central government only,confirmed_weo_metadata_2026_10

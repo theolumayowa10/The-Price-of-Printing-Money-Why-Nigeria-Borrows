@@ -1,0 +1,62 @@
+column,definition,unit,source,nominal_real,currency,first,last,n_obs
+regime_period,Blueprint C1 regime period,label,Phase 1 blueprint,,,2000-01,2026-10,322
+cpi_headline_yoy_pct,"CPI y/y, All items; old base to Dec 2024; 2025 = NBS revised vintage (Dec 2025 review, 2024 average = 100; first release about 3 pp lower; new 2025 basket against the old 2024 basket); 2026 = new basket both years",%,"CBN C2.1, C2.5; IMF CPI for 2026 headline",nominal,,2000-01,2026-08,320
+cpi_headline_yoy_source,Source of the y/y value in that month,label,,,,2000-01,2026-08,320
+cpi_headline_index_oldbase,"CPI index, All items, linked old base (Dec 2024=100 table), to Nov 2024 only",index,CBN C2.1,nominal,,2000-01,2024-11,299
+cpi_headline_index_2024base,"CPI index, All items, 2024=100",index,CBN C2.5,nominal,,2024-01,2025-12,24
+cpi_headline_mom_pct,"CPI m/m, All items, as published (not seasonally adjusted); none for Jan 2025 (it would compare two baskets)",%,"CBN C2.1, C2.5",nominal,,2000-01,2025-12,311
+cpi_food_yoy_pct,"CPI y/y, Food; old base to Dec 2024; 2025 = NBS revised vintage (Dec 2025 review, 2024 average = 100; first release about 3 pp lower; new 2025 basket against the old 2024 basket); 2026 = new basket both years",%,"CBN C2.1, C2.5; IMF CPI for 2026 headline",nominal,,2000-01,2025-12,312
+cpi_food_yoy_source,Source of the y/y value in that month,label,,,,2000-01,2025-12,312
+cpi_food_index_oldbase,"CPI index, Food, linked old base (Dec 2024=100 table), to Nov 2024 only",index,CBN C2.1,nominal,,2000-01,2024-11,299
+cpi_food_index_2024base,"CPI index, Food, 2024=100",index,CBN C2.5,nominal,,2024-01,2025-12,24
+cpi_food_mom_pct,"CPI m/m, Food, as published (not seasonally adjusted); none for Jan 2025 (it would compare two baskets)",%,"CBN C2.1, C2.5",nominal,,2000-01,2025-12,311
+cpi_core_yoy_pct,"CPI y/y, All items less farm produce and energy; old base to Dec 2024; 2025 = NBS revised vintage (Dec 2025 review, 2024 average = 100; first release about 3 pp lower; new 2025 basket against the old 2024 basket); 2026 = new basket both years",%,"CBN C2.1, C2.5; IMF CPI for 2026 headline",nominal,,2000-01,2025-12,312
+cpi_core_yoy_source,Source of the y/y value in that month,label,,,,2000-01,2025-12,312
+cpi_core_index_oldbase,"CPI index, All items less farm produce and energy, linked old base (Dec 2024=100 table), to Nov 2024 only",index,CBN C2.1,nominal,,2000-01,2024-11,299
+cpi_core_index_2024base,"CPI index, All items less farm produce and energy, 2024=100",index,CBN C2.5,nominal,,2024-01,2025-12,24
+cpi_core_mom_pct,"CPI m/m, All items less farm produce and energy, as published (not seasonally adjusted); none for Jan 2025 (it would compare two baskets)",%,"CBN C2.1, C2.5",nominal,,2000-01,2025-12,311
+cpi_exfarm_yoy_pct,"CPI y/y, All items less farm produce; old base to Dec 2024; 2025 = NBS revised vintage (Dec 2025 review, 2024 average = 100; first release about 3 pp lower; new 2025 basket against the old 2024 basket); 2026 = new basket both years",%,"CBN C2.1, C2.5; IMF CPI for 2026 headline",nominal,,2000-01,2025-12,312
+cpi_exfarm_yoy_source,Source of the y/y value in that month,label,,,,2000-01,2025-12,312
+cpi_exfarm_index_oldbase,"CPI index, All items less farm produce, linked old base (Dec 2024=100 table), to Nov 2024 only",index,CBN C2.1,nominal,,2000-01,2024-11,299
+cpi_exfarm_index_2024base,"CPI index, All items less farm produce, 2024=100",index,CBN C2.5,nominal,,2024-01,2025-12,24
+cpi_exfarm_mom_pct,"CPI m/m, All items less farm produce, as published (not seasonally adjusted); none for Jan 2025 (it would compare two baskets)",%,"CBN C2.1, C2.5",nominal,,2000-01,2025-12,311
+cpi_headline_index_linked,"CPI m/m, All items, as published (not seasonally adjusted); none for Jan 2025 (it would compare two baskets)",%,"CBN C2.1, C2.5",nominal,,2000-01,2026-08,320
+cpi_base,CPI base the row's y/y rates are on,label,NBS via CBN,,,2000-01,2026-10,322
+cbn_claims_cg_ngn_bn,CBN gross claims on central government (Ways and Means proxy),NGN bn,IMF MFS_CBS S121_A_ACO_S1311MIXED,nominal,NGN,2001-12,2026-04,293
+cbn_net_claims_cg_ngn_bn,CBN net claims on central government,NGN bn,IMF MFS_CBS S121_N_NCO_S1311MIXED,nominal,NGN,2001-12,2026-04,293
+broad_money_ngn_bn,Broad money,NGN bn,IMF MFS_MA BM_MAI,nominal,NGN,2001-12,2026-04,293
+monetary_base_ngn_bn,Monetary base,NGN bn,IMF MFS_CBS S121_L_MB,nominal,NGN,2001-12,2026-04,293
+fin_proxy_pct_bm,12-month change in CBN gross claims on central government / broad money 12 months earlier,% of broad money,"IMF MFS_CBS, MFS_MA",nominal,NGN,2002-12,2026-04,281
+broad_money_dlog_yoy,"100 x 12-month log change, broad money",log points,derived,nominal,NGN,2002-12,2026-04,281
+monetary_base_dlog_yoy,"100 x 12-month log change, monetary base",log points,derived,nominal,NGN,2002-12,2026-04,281
+claims_cg_dlog_yoy,"100 x 12-month log change, CBN claims on central government",log points,derived,nominal,NGN,2002-12,2026-04,281
+wm_official_ngn_bn,"Official Ways and Means balance (year-end to 2023, quarter-end 2024-25)",NGN bn,"CBN Statistical Bulletin 2025, A.2.5",nominal,NGN,2007-12,2025-12,25
+wm_status,Revision status of the W&M value,label,CBN,,,2024-03,2025-12,8
+fx_official_avg,"Official exchange rate, monthly average",NGN per USD,CBN D.4.1 to Dec 2025; IMF ER after,nominal,NGN/USD,2000-01,2026-08,320
+fx_official_source,Source of fx_official_avg in that month,label,,,,2000-01,2026-08,320
+fx_ie_avg,"I&E / NFEM window rate, monthly average",NGN per USD,CBN D.4.8,nominal,NGN/USD,2017-04,2025-12,105
+fx_interbank_avg,"Interbank rate, monthly average",NGN per USD,CBN D.4.8,nominal,NGN/USD,2004-01,2020-12,200
+fx_official_dlog_mom,"100 x 1-month log change, official rate (positive = naira weaker)",log points,derived,nominal,NGN/USD,2000-02,2026-08,319
+fx_official_dlog_yoy,"100 x 12-month log change, official rate (positive = naira weaker)",log points,derived,nominal,NGN/USD,2001-01,2026-08,308
+fx_crypto_implied,Crypto-implied parallel rate: local bitcoin price relative to the US price,NGN per USD,IMF WPCPER BIT_SHD_RT,nominal,NGN/USD,2019-01,2025-10,82
+crypto_premium_pct,Premium of the crypto-implied rate over the official rate,%,IMF WPCPER BIT_SHD_PT,,,2019-01,2025-10,82
+crypto_volume_usd,Local bitcoin trading volume used for the crypto-implied rate,USD,IMF WPCPER TVBIT_USD,nominal,USD,2019-01,2025-10,82
+brent_usd,"Brent crude, monthly average",USD per barrel,IMF PCPS POILBRE,nominal,USD,2000-01,2026-10,322
+oil_apsp_usd,"Average of Brent, Dubai and WTI",USD per barrel,IMF PCPS POILAPSP,nominal,USD,2000-01,2026-10,322
+imf_food_index,IMF food price index,index,IMF PCPS PFOOD,nominal,USD,2000-01,2026-10,322
+brent_dlog_yoy,"100 x 12-month log change, Brent",log points,derived,nominal,USD,2001-01,2026-10,310
+oil_apsp_dlog_yoy,"100 x 12-month log change, APSP",log points,derived,nominal,USD,2001-01,2026-10,310
+imf_food_dlog_yoy,"100 x 12-month log change, IMF food index",log points,derived,nominal,USD,2001-01,2026-10,310
+reserves_usd_mn,"Gross external reserves, end of month",USD mn,CBN D.3.1,nominal,USD,2000-01,2025-12,312
+reserves_dlog_yoy,"100 x 12-month log change, reserves",log points,derived,nominal,USD,2001-01,2025-12,300
+mpr_pct,Monetary policy rate (IMF: 'Monetary policy-related'),% per year,IMF MFS_IR MFS166,nominal,,2007-01,2026-04,232
+tbill_yield_pct,Treasury bill yield,% per year,IMF MFS_IR GSTBILY,nominal,,2000-01,2026-04,315
+lending_rate_pct,Lending rate,% per year,IMF MFS_IR MFS162,nominal,,2000-01,2026-04,316
+deposit_rate_pct,Deposit rate,% per year,IMF MFS_IR MFS135,nominal,,2000-01,2026-04,316
+real_mpr_expost_pct,"MPR minus headline CPI y/y (ex post, descriptive)",pp,derived,real,,2007-01,2026-04,232
+break_event,Structural break dated in this month,label,structural_breaks.csv,,,2015-02,2025-07,7
+break_domain,Domain of the break,label,structural_breaks.csv,,,2015-02,2025-07,7
+post_fx_unification,1 from June 2023,flag,derived,,,2000-01,2026-10,322
+post_cpi_rebase,1 from January 2025 (2024=100 CPI),flag,derived,,,2000-01,2026-10,322
+in_main_window,"1 in the pre-registered main window, Jan 2006 - Dec 2024",flag,pre_analysis_note.md,,,2000-01,2026-10,322
+crypto_low_volume,"1 if crypto_volume_usd < USD 100,000 in the month (premium less reliable)",flag,derived,,,2019-01,2025-10,82

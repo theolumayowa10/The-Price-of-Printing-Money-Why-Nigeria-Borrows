@@ -1,0 +1,10 @@
+year,revenue_bof,revenue_label,debt_service_bof,deficit_bof,source_file,lines
+2015,2776.36,TOTAL RETAINED REVENUE (2015 column),1060.39,1527.14,bof_bir_2016_q4.pdf,"1884, 1899, 1930"
+2016,2621.15,TOTAL RETAINED REVENUE,1313.46,2194.44,bof_bir_2016_q4.pdf,"1884, 1899, 1930"
+2017,2377.01,TOTAL RETAINED REVENUE,1823.89,3805.94,bof_bir_2017_q4.pdf,"1635, 376, 416"
+2018,3480.9,TOTAL RETAINED REVENUE,2161.37,3644.7,bof_bir_2018_q4.pdf,"1488, 348, 362"
+2019,4120.09,Total Revenue Inflow of the Federal Government,2453.74,4178.73,bof_bir_2019_q4.pdf,"1662, 356, 365"
+2021,4643.51,Total Revenue Inflow of the Federal Government,3000.73,6436.19,bof_bir_2021_q4.pdf,"1617, 408, 418"
+2022,6611.72,Amount available for FGN budget (excluding GOEs),3763.13,7030.22,bof_bir_2022_q4.pdf,"1613, 1751, 435"
+2023,10291.15,FGN RETAINED REVENUES (Excl. GOEs),6860.28,10551.42,bof_bir_2024_q4.pdf,see nga_bof_fiscal.csv
+2024,19879.76,FGN RETAINED REVENUES (Excl. GOEs),12361.97,13514.19,bof_bir_2024_q4.pdf,see nga_bof_fiscal.csv

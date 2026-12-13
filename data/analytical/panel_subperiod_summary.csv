@@ -1,0 +1,459 @@
+iso3,sample,regime_group,subperiod,measure,n_years,median,mean
+AGO,core,Floating commodity exporter,2000-2007,inflation_avg,8,70.872115,97.095808875
+AGO,core,Floating commodity exporter,2000-2007,broad_money_growth_dlog,7,47.44063877675438,59.5507814677304
+AGO,core,Floating commodity exporter,2000-2007,excess_money_growth,7,35.71723852611066,49.862320439462906
+AGO,core,Floating commodity exporter,2000-2007,real_gdp_growth,8,11.629999999999999,9.35328875
+AGO,core,Floating commodity exporter,2000-2007,fx_depreciation_dlog,7,11.311690327247062,29.047864007279113
+AGO,core,Floating commodity exporter,2000-2007,gg_debt_pct_gdp,8,46.193265999999994,55.17179075
+AGO,core,Floating commodity exporter,2000-2007,gg_net_interest_pct_rev,8,5.5051417647204826,6.3174913225555605
+AGO,core,Floating commodity exporter,2000-2007,gg_balance_pct_gdp,8,2.4130700000000003,2.2678906249999997
+AGO,core,Floating commodity exporter,2000-2007,gg_revenue_pct_gdp,8,31.5868885,31.627801
+AGO,core,Floating commodity exporter,2000-2007,external_debt_pct_gdp,8,40.5549656170075,43.08697973648667
+AGO,core,Floating commodity exporter,2000-2007,reserves_months,8,1.59363691506497,1.9625001953093588
+AGO,core,Floating commodity exporter,2000-2007,tbill_yield,1,30.262,30.262
+EGY,core,"Managed, then floated",2000-2007,inflation_avg,8,3.852071,5.3706784999999995
+EGY,core,"Managed, then floated",2000-2007,broad_money_growth_dlog,7,13.978031243564063,14.427488963341846
+EGY,core,"Managed, then floated",2000-2007,excess_money_growth,7,8.948657464696966,9.913818329367711
+EGY,core,"Managed, then floated",2000-2007,real_gdp_growth,8,4.281908,4.7227296249999995
+EGY,core,"Managed, then floated",2000-2007,fx_depreciation_dlog,7,5.735170274380814,6.918983532061967
+EGY,core,"Managed, then floated",2000-2007,gg_debt_pct_gdp,8,85.850121,86.333833
+EGY,core,"Managed, then floated",2000-2007,gg_net_interest_pct_rev,8,16.994204684265675,16.841166347471862
+EGY,core,"Managed, then floated",2000-2007,gg_balance_pct_gdp,8,-5.745635,-4.618658625
+EGY,core,"Managed, then floated",2000-2007,gg_revenue_pct_gdp,8,25.6355195,25.587050875000003
+EGY,core,"Managed, then floated",2000-2007,external_debt_pct_gdp,8,30.16728508947182,30.894769887667493
+EGY,core,"Managed, then floated",2000-2007,reserves_months,8,7.346932710421705,7.433457442235662
+EGY,core,"Managed, then floated",2000-2007,tbill_yield,8,8.89425,8.64240625
+ETH,case study,"Managed, then floated",2000-2007,inflation_avg,8,7.72866,6.5414615000000005
+ETH,case study,"Managed, then floated",2000-2007,broad_money_growth_dlog,7,17.051797122840068,15.528473285069932
+ETH,case study,"Managed, then floated",2000-2007,excess_money_growth,7,7.341431696114766,8.160565595914386
+ETH,case study,"Managed, then floated",2000-2007,real_gdp_growth,8,10.6688145,8.042203624999999
+ETH,case study,"Managed, then floated",2000-2007,fx_depreciation_dlog,7,0.41658829669909353,1.2456778821883074
+ETH,case study,"Managed, then floated",2000-2007,gg_debt_pct_gdp,8,95.4786795,89.836108375
+ETH,case study,"Managed, then floated",2000-2007,gg_net_interest_pct_rev,8,6.851554043884207,6.680765937156497
+ETH,case study,"Managed, then floated",2000-2007,gg_balance_pct_gdp,8,-3.9551054999999997,-4.765740500000001
+ETH,case study,"Managed, then floated",2000-2007,gg_revenue_pct_gdp,8,18.7227035,18.80612625
+ETH,case study,"Managed, then floated",2000-2007,external_debt_pct_gdp,8,65.86611238520672,55.85965955374255
+ETH,case study,"Managed, then floated",2000-2007,reserves_months,8,2.638988645448075,3.33387696067887
+GHA,core,Float with inflation targeting,2000-2007,inflation_avg,8,14.970589499999999,18.711157125
+GHA,core,Float with inflation targeting,2000-2007,broad_money_growth_dlog,7,31.360197281442776,29.318943976254904
+GHA,core,Float with inflation targeting,2000-2007,excess_money_growth,7,27.36708005585314,24.431821157844997
+GHA,core,Float with inflation targeting,2000-2007,real_gdp_growth,8,4.864853,4.8347796249999995
+GHA,core,Float with inflation targeting,2000-2007,fx_depreciation_dlog,7,3.7066218980618655,7.676564055689825
+GHA,core,Float with inflation targeting,2000-2007,gg_debt_pct_gdp,8,43.831378,43.000389125
+GHA,core,Float with inflation targeting,2000-2007,gg_net_interest_pct_rev,8,19.131600990287815,20.21066930079238
+GHA,core,Float with inflation targeting,2000-2007,gg_balance_pct_gdp,8,-2.916748,-3.03214725
+GHA,core,Float with inflation targeting,2000-2007,gg_revenue_pct_gdp,8,10.5791395,10.261480625
+GHA,core,Float with inflation targeting,2000-2007,external_debt_pct_gdp,8,38.738048215397846,38.440012871309506
+GHA,core,Float with inflation targeting,2000-2007,reserves_months,8,2.870430870414045,2.663099633633955
+GHA,core,Float with inflation targeting,2000-2007,tbill_yield,8,20.835583496476943,22.5822344157859
+KEN,core,Float with inflation targeting,2000-2007,inflation_avg,8,7.9188505,7.435930750000001
+KEN,core,Float with inflation targeting,2000-2007,broad_money_growth_dlog,7,11.142776573252137,11.772301481774479
+KEN,core,Float with inflation targeting,2000-2007,excess_money_growth,7,8.236467857040688,7.537322840951908
+KEN,core,Float with inflation targeting,2000-2007,real_gdp_growth,8,4.30696,3.8451235000000006
+KEN,core,Float with inflation targeting,2000-2007,fx_depreciation_dlog,7,-3.6382167917562365,-1.7659735895460087
+KEN,core,Float with inflation targeting,2000-2007,gg_debt_pct_gdp,8,41.015285500000005,39.953366375
+KEN,core,Float with inflation targeting,2000-2007,gg_net_interest_pct_rev,8,11.33798035362528,11.863283920929215
+KEN,core,Float with inflation targeting,2000-2007,gg_balance_pct_gdp,8,-0.479943,-0.4058045
+KEN,core,Float with inflation targeting,2000-2007,gg_revenue_pct_gdp,8,15.6181945,15.566994125
+KEN,core,Float with inflation targeting,2000-2007,external_debt_pct_gdp,8,29.870532800092874,28.11666439215548
+KEN,core,Float with inflation targeting,2000-2007,reserves_months,8,3.253459251729235,3.348548721245616
+KEN,core,Float with inflation targeting,2000-2007,tbill_yield,8,7.624895833333333,7.809722743055555
+NGA,core,"Managed, then floated",2000-2007,inflation_avg,8,13.458342,12.39916775
+NGA,core,"Managed, then floated",2000-2007,broad_money_growth_dlog,7,20.378646611581253,26.643930836528167
+NGA,core,"Managed, then floated",2000-2007,excess_money_growth,7,13.604878338210955,18.15230812491041
+NGA,core,"Managed, then floated",2000-2007,real_gdp_growth,8,7.163269,8.473356375
+NGA,core,"Managed, then floated",2000-2007,fx_depreciation_dlog,7,2.797229231313845,3.039381636424847
+NGA,core,"Managed, then floated",2000-2007,gg_debt_pct_gdp,8,27.5431775,23.788749874999997
+NGA,core,"Managed, then floated",2000-2007,gg_net_interest_pct_rev,8,8.646403307001687,9.765668614560774
+NGA,core,"Managed, then floated",2000-2007,gg_balance_pct_gdp,8,1.920003,1.600355375
+NGA,core,"Managed, then floated",2000-2007,gg_revenue_pct_gdp,8,15.5499775,16.227846999999997
+NGA,core,"Managed, then floated",2000-2007,external_debt_pct_gdp,8,26.401214655549545,21.529804438336043
+NGA,core,"Managed, then floated",2000-2007,reserves_months,8,8.31320136471898,7.971015601824668
+NGA,core,"Managed, then floated",2000-2007,tbill_yield,8,14.565,13.086145833333331
+SEN,core,Currency union,2000-2007,inflation_avg,8,1.890591,1.922361875
+SEN,core,Currency union,2000-2007,broad_money_growth_dlog,7,11.559063944509226,10.427503495516868
+SEN,core,Currency union,2000-2007,excess_money_growth,7,9.244267044695757,7.05852446075807
+SEN,core,Currency union,2000-2007,real_gdp_growth,8,4.098725,3.496516625
+SEN,core,Currency union,2000-2007,fx_depreciation_dlog,7,-5.4265006428968965,-5.637460389044209
+SEN,core,Currency union,2000-2007,gg_debt_pct_gdp,8,40.440936,39.522118375000005
+SEN,core,Currency union,2000-2007,gg_net_interest_pct_rev,8,4.624616687808333,4.6671216716480615
+SEN,core,Currency union,2000-2007,gg_balance_pct_gdp,8,-0.38960300000000003,-0.9408232500000001
+SEN,core,Currency union,2000-2007,gg_revenue_pct_gdp,8,17.086073,16.877728
+SEN,core,Currency union,2000-2007,external_debt_pct_gdp,8,44.63821656606726,41.97062193145839
+ZAF,core,Float with inflation targeting,2000-2007,inflation_avg,8,5.530215,5.325632125
+ZAF,core,Float with inflation targeting,2000-2007,broad_money_growth_dlog,7,18.39026089349965,17.247754803935827
+ZAF,core,Float with inflation targeting,2000-2007,excess_money_growth,7,13.669160115393225,13.037077669486871
+ZAF,core,Float with inflation targeting,2000-2007,real_gdp_growth,8,4.377286,4.293165875
+ZAF,core,Float with inflation targeting,2000-2007,fx_depreciation_dlog,7,3.9640064892264757,0.21561307744139452
+ZAF,core,Float with inflation targeting,2000-2007,gg_debt_pct_gdp,8,31.1237905,31.501956749999998
+ZAF,core,Float with inflation targeting,2000-2007,gg_net_interest_pct_rev,8,14.14735135821839,14.088914904731807
+ZAF,core,Float with inflation targeting,2000-2007,gg_balance_pct_gdp,8,-0.9868055,-0.507673125
+ZAF,core,Float with inflation targeting,2000-2007,gg_revenue_pct_gdp,8,21.634223,22.872573875
+ZAF,core,Float with inflation targeting,2000-2007,external_debt_pct_gdp,8,19.00320677634333,19.717850245150593
+ZAF,core,Float with inflation targeting,2000-2007,reserves_months,8,2.595523288726535,2.727268867761291
+ZAF,core,Float with inflation targeting,2000-2007,tbill_yield,8,9.395833333333334,9.063333333333333
+ZMB,core,Floating commodity exporter,2000-2007,inflation_avg,8,19.84094,18.13151975
+ZMB,core,Floating commodity exporter,2000-2007,broad_money_growth_dlog,7,22.527293913446467,20.775036644630376
+ZMB,core,Floating commodity exporter,2000-2007,excess_money_growth,7,15.582009423526987,14.244615197828981
+ZMB,core,Floating commodity exporter,2000-2007,real_gdp_growth,8,6.9886845,6.398663
+ZMB,core,Floating commodity exporter,2000-2007,fx_depreciation_dlog,7,7.3331344912619985,3.5973830774126867
+ZMB,core,Floating commodity exporter,2000-2007,gg_debt_pct_gdp,8,144.685951,132.937084125
+ZMB,core,Floating commodity exporter,2000-2007,gg_net_interest_pct_rev,8,11.860783328316584,11.397529895776955
+ZMB,core,Floating commodity exporter,2000-2007,gg_balance_pct_gdp,8,-2.4402524999999997,-0.4436731249999999
+ZMB,core,Floating commodity exporter,2000-2007,gg_revenue_pct_gdp,8,22.034637,23.255541375
+ZMB,core,Floating commodity exporter,2000-2007,external_debt_pct_gdp,8,130.86811047305008,104.41940780990181
+ZMB,core,Floating commodity exporter,2000-2007,reserves_months,8,1.9329721066843901,1.9800882718171724
+ZMB,core,Floating commodity exporter,2000-2007,tbill_yield,8,23.145317013888892,23.92452566550926
+ZWE,case study,,2000-2007,inflation_avg,8,293.9025435,1119.281571625
+ZWE,case study,,2000-2007,broad_money_growth_dlog,5,36.066185973343984,7.599368627970081
+ZWE,case study,,2000-2007,excess_money_growth,5,43.76875581598057,15.669891627447734
+ZWE,case study,,2000-2007,real_gdp_growth,8,-5.250519499999999,-6.156670500000001
+ZWE,case study,,2000-2007,fx_depreciation_dlog,7,198.34387837040973,175.59276390110236
+ZWE,case study,,2000-2007,gg_debt_pct_gdp,3,26.691272,26.433439000000003
+ZWE,case study,,2000-2007,gg_net_interest_pct_rev,3,34.61538461538461,39.74904760345373
+ZWE,case study,,2000-2007,gg_balance_pct_gdp,3,-1.712403,-2.2513833333333335
+ZWE,case study,,2000-2007,gg_revenue_pct_gdp,3,4.323566,4.37179
+ZWE,case study,,2000-2007,external_debt_pct_gdp,8,34.59574570769104,34.177790780952826
+AGO,core,Floating commodity exporter,2008-2014,inflation_avg,7,12.464534,11.50201757142857
+AGO,core,Floating commodity exporter,2008-2014,broad_money_growth_dlog,7,15.004968721648805,22.96940421798802
+AGO,core,Floating commodity exporter,2008-2014,excess_money_growth,7,10.450287226051765,17.48567150057499
+AGO,core,Floating commodity exporter,2008-2014,real_gdp_growth,7,4.88,5.672857142857142
+AGO,core,Floating commodity exporter,2008-2014,fx_depreciation_dlog,7,1.8316198317390464,3.5438117172374786
+AGO,core,Floating commodity exporter,2008-2014,gg_debt_pct_gdp,7,29.473054,32.00488085714285
+AGO,core,Floating commodity exporter,2008-2014,gg_net_interest_pct_rev,7,2.7185038890910955,3.0042268566161217
+AGO,core,Floating commodity exporter,2008-2014,gg_balance_pct_gdp,7,-0.282532,-0.31548242857142866
+AGO,core,Floating commodity exporter,2008-2014,gg_revenue_pct_gdp,7,36.859588,35.71496357142857
+AGO,core,Floating commodity exporter,2008-2014,external_debt_pct_gdp,7,27.621745653411843,25.368533303437705
+AGO,core,Floating commodity exporter,2008-2014,reserves_months,7,5.41091833069452,5.228164230670972
+AGO,core,Floating commodity exporter,2008-2014,tbill_yield,4,3.8632638888888886,4.429237847222222
+EGY,core,"Managed, then floated",2008-2014,inflation_avg,7,11.05639,10.902538428571429
+EGY,core,"Managed, then floated",2008-2014,broad_money_growth_dlog,7,11.642482292055394,11.537689236031216
+EGY,core,"Managed, then floated",2008-2014,excess_money_growth,7,6.686702729783406,7.739634688646023
+EGY,core,"Managed, then floated",2008-2014,real_gdp_growth,7,3.301944,3.885732428571429
+EGY,core,"Managed, then floated",2008-2014,fx_depreciation_dlog,7,2.0558210684168468,3.255171883729446
+EGY,core,"Managed, then floated",2008-2014,gg_debt_pct_gdp,7,69.861625,72.739698
+EGY,core,"Managed, then floated",2008-2014,gg_net_interest_pct_rev,7,23.12282332934008,21.677865019537535
+EGY,core,"Managed, then floated",2008-2014,gg_balance_pct_gdp,7,-9.471082,-8.823527142857142
+EGY,core,"Managed, then floated",2008-2014,gg_revenue_pct_gdp,7,23.168913,23.04644342857143
+EGY,core,"Managed, then floated",2008-2014,external_debt_pct_gdp,7,15.343306584839105,15.688947924908883
+EGY,core,"Managed, then floated",2008-2014,reserves_months,7,3.28531568230902,4.3921840510167325
+EGY,core,"Managed, then floated",2008-2014,tbill_yield,7,11.019666666666666,11.169464285714286
+ETH,case study,"Managed, then floated",2008-2014,inflation_avg,7,18.111107,19.75983485714286
+ETH,case study,"Managed, then floated",2008-2014,broad_money_growth_dlog,1,21.01773710890924,21.01773710890924
+ETH,case study,"Managed, then floated",2008-2014,excess_money_growth,1,10.401717526070179,10.401717526070179
+ETH,case study,"Managed, then floated",2008-2014,real_gdp_growth,7,10.3,10.299999999999999
+ETH,case study,"Managed, then floated",2008-2014,fx_depreciation_dlog,7,6.830211929459355,11.162431849844491
+ETH,case study,"Managed, then floated",2008-2014,gg_debt_pct_gdp,7,44.103875,42.51881328571428
+ETH,case study,"Managed, then floated",2008-2014,gg_net_interest_pct_rev,7,2.354314933345849,2.3291426814942207
+ETH,case study,"Managed, then floated",2008-2014,gg_balance_pct_gdp,7,-1.607128,-1.775301
+ETH,case study,"Managed, then floated",2008-2014,gg_revenue_pct_gdp,7,15.873681,16.005828714285716
+ETH,case study,"Managed, then floated",2008-2014,external_debt_pct_gdp,7,24.240817969125388,22.738258217185823
+ETH,case study,"Managed, then floated",2008-2014,reserves_months,7,2.3002950163837,2.17320984670164
+GHA,core,Float with inflation targeting,2008-2014,inflation_avg,7,11.666192,11.177533142857143
+GHA,core,Float with inflation targeting,2008-2014,broad_money_growth_dlog,7,27.70082962672829,26.294728703843138
+GHA,core,Float with inflation targeting,2008-2014,excess_money_growth,7,16.5801773101896,18.781503703724905
+GHA,core,Float with inflation targeting,2008-2014,real_gdp_growth,7,7.778447,7.847994714285714
+GHA,core,Float with inflation targeting,2008-2014,fx_depreciation_dlog,7,12.071279957534568,16.18981881593394
+GHA,core,Float with inflation targeting,2008-2014,gg_debt_pct_gdp,7,32.924103,34.46222371428571
+GHA,core,Float with inflation targeting,2008-2014,gg_net_interest_pct_rev,7,18.707925789000715,20.777817163845846
+GHA,core,Float with inflation targeting,2008-2014,gg_balance_pct_gdp,7,-7.128474,-6.926055428571429
+GHA,core,Float with inflation targeting,2008-2014,gg_revenue_pct_gdp,7,12.447523,12.538071285714285
+GHA,core,Float with inflation targeting,2008-2014,external_debt_pct_gdp,7,39.75332797411913,39.65568742943901
+GHA,core,Float with inflation targeting,2008-2014,reserves_months,7,3.16791053807696,3.1704888790276127
+GHA,core,Float with inflation targeting,2008-2014,tbill_yield,7,17.790833333333335,17.941666666666666
+KEN,core,Float with inflation targeting,2008-2014,inflation_avg,7,9.378263,9.390140285714287
+KEN,core,Float with inflation targeting,2008-2014,broad_money_growth_dlog,7,15.2354693255718,16.94003254164558
+KEN,core,Float with inflation targeting,2008-2014,excess_money_growth,7,12.430876408009464,12.75103215777202
+KEN,core,Float with inflation targeting,2008-2014,real_gdp_growth,7,4.568672,4.300772857142857
+KEN,core,Float with inflation targeting,2008-2014,fx_depreciation_dlog,7,2.402820120414317,3.81470909295608
+KEN,core,Float with inflation targeting,2008-2014,gg_debt_pct_gdp,7,36.69467,37.32140728571428
+KEN,core,Float with inflation targeting,2008-2014,gg_net_interest_pct_rev,7,10.364887421369897,10.435375825182891
+KEN,core,Float with inflation targeting,2008-2014,gg_balance_pct_gdp,7,-3.673265,-4.096444714285715
+KEN,core,Float with inflation targeting,2008-2014,gg_revenue_pct_gdp,7,17.149689,17.275632428571427
+KEN,core,Float with inflation targeting,2008-2014,external_debt_pct_gdp,7,20.976329299657344,21.168419593974544
+KEN,core,Float with inflation targeting,2008-2014,reserves_months,7,3.75096597496825,3.6711813659154964
+KEN,core,Float with inflation targeting,2008-2014,tbill_yield,7,8.723654166666666,8.262838985507246
+NGA,core,"Managed, then floated",2008-2014,inflation_avg,7,11.583055,11.064905428571427
+NGA,core,"Managed, then floated",2008-2014,broad_money_growth_dlog,7,13.858170648527457,15.964977895214071
+NGA,core,"Managed, then floated",2008-2014,excess_money_growth,7,8.113515636674093,9.396661333830595
+NGA,core,"Managed, then floated",2008-2014,real_gdp_growth,7,6.309717,6.811762428571428
+NGA,core,"Managed, then floated",2008-2014,fx_depreciation_dlog,7,0.9476050886730153,3.3046980843850533
+NGA,core,"Managed, then floated",2008-2014,gg_debt_pct_gdp,7,12.377969,10.224037999999998
+NGA,core,"Managed, then floated",2008-2014,gg_net_interest_pct_rev,7,6.441517481574853,6.212017196328803
+NGA,core,"Managed, then floated",2008-2014,gg_balance_pct_gdp,7,-1.724758,-0.8712269999999999
+NGA,core,"Managed, then floated",2008-2014,gg_revenue_pct_gdp,7,8.820081,9.887251428571428
+NGA,core,"Managed, then floated",2008-2014,external_debt_pct_gdp,7,7.577607739287795,7.160844850089946
+NGA,core,"Managed, then floated",2008-2014,reserves_months,7,5.08562033779415,5.425513078570914
+NGA,core,"Managed, then floated",2008-2014,tbill_yield,7,9.700833333333334,8.6525
+SEN,core,Currency union,2008-2014,inflation_avg,7,0.710245,1.375773142857143
+SEN,core,Currency union,2008-2014,broad_money_growth_dlog,7,9.011362823503699,9.107407587594615
+SEN,core,Currency union,2008-2014,excess_money_growth,7,5.37511401488833,5.7705709653119275
+SEN,core,Currency union,2008-2014,real_gdp_growth,7,3.390889,3.4028154285714285
+SEN,core,Currency union,2008-2014,fx_depreciation_dlog,7,-0.028814453717459648,0.4444076588276879
+SEN,core,Currency union,2008-2014,gg_debt_pct_gdp,7,34.488831,32.886218142857146
+SEN,core,Currency union,2008-2014,gg_net_interest_pct_rev,7,6.354191263282171,5.35819430661895
+SEN,core,Currency union,2008-2014,gg_balance_pct_gdp,7,-3.937664,-4.067468714285714
+SEN,core,Currency union,2008-2014,gg_revenue_pct_gdp,7,17.761027,18.09953271428571
+SEN,core,Currency union,2008-2014,external_debt_pct_gdp,7,32.575340871608,34.15505117465929
+ZAF,core,Float with inflation targeting,2008-2014,inflation_avg,7,5.747126,6.398991142857142
+ZAF,core,Float with inflation targeting,2008-2014,broad_money_growth_dlog,7,6.704191518339504,6.861027102853514
+ZAF,core,Float with inflation targeting,2008-2014,excess_money_growth,7,3.7097303880592998,4.870746128047643
+ZAF,core,Float with inflation targeting,2008-2014,real_gdp_growth,7,2.485474,2.022395285714286
+ZAF,core,Float with inflation targeting,2008-2014,fx_depreciation_dlog,7,11.692807979483934,6.171997844569298
+ZAF,core,Float with inflation targeting,2008-2014,gg_debt_pct_gdp,7,34.74204,33.99771857142857
+ZAF,core,Float with inflation targeting,2008-2014,gg_net_interest_pct_rev,7,9.444676685900792,9.551567682624412
+ZAF,core,Float with inflation targeting,2008-2014,gg_balance_pct_gdp,7,-3.926334,-3.6062432857142857
+ZAF,core,Float with inflation targeting,2008-2014,gg_revenue_pct_gdp,7,24.579209,24.641724571428572
+ZAF,core,Float with inflation targeting,2008-2014,external_debt_pct_gdp,7,27.636305363497392,30.317935917874443
+ZAF,core,Float with inflation targeting,2008-2014,reserves_months,7,4.33171873217317,4.32123217493608
+ZAF,core,Float with inflation targeting,2008-2014,tbill_yield,7,5.8,6.675714285714285
+ZMB,core,Floating commodity exporter,2008-2014,inflation_avg,7,8.500102,9.19483042857143
+ZMB,core,Floating commodity exporter,2008-2014,broad_money_growth_dlog,7,18.88963910546588,17.320374650066995
+ZMB,core,Floating commodity exporter,2008-2014,excess_money_growth,7,13.400588939614394,10.41028702753032
+ZMB,core,Floating commodity exporter,2008-2014,real_gdp_growth,7,7.597381,7.172848571428571
+ZMB,core,Floating commodity exporter,2008-2014,fx_depreciation_dlog,7,4.723634693717879,6.148834545489744
+ZMB,core,Floating commodity exporter,2008-2014,gg_debt_pct_gdp,7,20.808114,23.443545571428576
+ZMB,core,Floating commodity exporter,2008-2014,gg_net_interest_pct_rev,7,8.362976831573116,8.225257940121503
+ZMB,core,Floating commodity exporter,2008-2014,gg_balance_pct_gdp,7,-2.432232,-3.132344142857143
+ZMB,core,Floating commodity exporter,2008-2014,gg_revenue_pct_gdp,7,17.743611,17.590747428571426
+ZMB,core,Floating commodity exporter,2008-2014,external_debt_pct_gdp,7,23.74747122299155,23.886669938725824
+ZMB,core,Floating commodity exporter,2008-2014,reserves_months,7,3.19989697582886,3.3367156042423116
+ZMB,core,Floating commodity exporter,2008-2014,tbill_yield,7,11.445833333333333,11.660119047619048
+ZWE,case study,,2008-2014,inflation_avg,7,3.470318,33021558.174679425
+ZWE,case study,,2008-2014,broad_money_growth_dlog,5,24.27866824885242,23.07967975580714
+ZWE,case study,,2008-2014,excess_money_growth,5,9.971530928209987,13.093192346334039
+ZWE,case study,,2008-2014,real_gdp_growth,7,7.396052,6.393855142857142
+ZWE,case study,,2008-2014,fx_depreciation_dlog,1,1345.0291577617784,1345.0291577617784
+ZWE,case study,,2008-2014,gg_debt_pct_gdp,7,30.017969,32.44054957142857
+ZWE,case study,,2008-2014,gg_net_interest_pct_rev,7,3.6447978793903246,20.196517219164008
+ZWE,case study,,2008-2014,gg_balance_pct_gdp,7,-1.210907,-1.0733911428571428
+ZWE,case study,,2008-2014,gg_revenue_pct_gdp,7,13.345492,10.986712714285716
+ZWE,case study,,2008-2014,external_debt_pct_gdp,7,37.9529735070182,40.82008274238251
+ZWE,case study,,2008-2014,reserves_months,6,0.813449880769632,1.126149507249752
+AGO,core,Floating commodity exporter,2015-2019,inflation_avg,5,19.628661,21.2812192
+AGO,core,Floating commodity exporter,2015-2019,broad_money_growth_dlog,5,12.635280745524186,13.860827829119799
+AGO,core,Floating commodity exporter,2015-2019,excess_money_growth,5,14.349896629021236,14.238734842899627
+AGO,core,Floating commodity exporter,2015-2019,real_gdp_growth,5,-0.2,-0.374
+AGO,core,Floating commodity exporter,2015-2019,fx_depreciation_dlog,5,30.977185440631317,26.227427593163746
+AGO,core,Floating commodity exporter,2015-2019,gg_debt_pct_gdp,5,65.691623,71.6238864
+AGO,core,Floating commodity exporter,2015-2019,gg_net_interest_pct_rev,5,20.59960100861424,17.37638155707295
+AGO,core,Floating commodity exporter,2015-2019,gg_balance_pct_gdp,5,-2.582085,-1.9783064
+AGO,core,Floating commodity exporter,2015-2019,gg_revenue_pct_gdp,5,19.829072,18.507208400000003
+AGO,core,Floating commodity exporter,2015-2019,external_debt_pct_gdp,5,49.311153553034984,49.33926202086737
+AGO,core,Floating commodity exporter,2015-2019,reserves_months,5,6.42509428996664,6.644367651610155
+AGO,core,Floating commodity exporter,2015-2019,tbill_yield,3,15.09190740740741,13.061469135802469
+EGY,core,"Managed, then floated",2015-2019,inflation_avg,5,13.874917,15.891949199999999
+EGY,core,"Managed, then floated",2015-2019,broad_money_growth_dlog,5,17.062815842303785,18.784478273598417
+EGY,core,"Managed, then floated",2015-2019,excess_money_growth,5,12.79500826877274,14.14221027369662
+EGY,core,"Managed, then floated",2015-2019,real_gdp_growth,5,4.360188,4.753239599999999
+EGY,core,"Managed, then floated",2015-2019,fx_depreciation_dlog,5,8.31483258328186,17.253803879449926
+EGY,core,"Managed, then floated",2015-2019,gg_debt_pct_gdp,5,87.949081,88.236289
+EGY,core,"Managed, then floated",2015-2019,gg_net_interest_pct_rev,5,40.22542923182024,39.43812061678134
+EGY,core,"Managed, then floated",2015-2019,gg_balance_pct_gdp,5,-9.898381,-9.7270176
+EGY,core,"Managed, then floated",2015-2019,gg_revenue_pct_gdp,5,19.656097,19.9359688
+EGY,core,"Managed, then floated",2015-2019,external_debt_pct_gdp,5,34.26584381014619,28.4263810801239
+EGY,core,"Managed, then floated",2015-2019,reserves_months,5,5.72306111855627,4.780425809518649
+EGY,core,"Managed, then floated",2015-2019,tbill_yield,5,16.78558333333333,16.117733333333334
+ETH,case study,"Managed, then floated",2015-2019,inflation_avg,5,9.672522,10.261345
+ETH,case study,"Managed, then floated",2015-2019,real_gdp_growth,5,9.037052,9.0698894
+ETH,case study,"Managed, then floated",2015-2019,fx_depreciation_dlog,5,5.808317249276346,7.897876320371779
+ETH,case study,"Managed, then floated",2015-2019,gg_debt_pct_gdp,5,54.698545,54.19435980000001
+ETH,case study,"Managed, then floated",2015-2019,gg_net_interest_pct_rev,5,3.052417103367984,3.325074501970222
+ETH,case study,"Managed, then floated",2015-2019,gg_balance_pct_gdp,5,-2.533413,-2.6106746000000003
+ETH,case study,"Managed, then floated",2015-2019,gg_revenue_pct_gdp,5,14.74335,14.3248356
+ETH,case study,"Managed, then floated",2015-2019,external_debt_pct_gdp,5,31.661128069667345,32.44369657613133
+ETH,case study,"Managed, then floated",2015-2019,reserves_months,5,1.84484716277073,2.0132802429707577
+GHA,core,Float with inflation targeting,2015-2019,inflation_avg,5,12.371922,12.8049116
+GHA,core,Float with inflation targeting,2015-2019,broad_money_growth_dlog,5,19.35465661047655,18.39093831328345
+GHA,core,Float with inflation targeting,2015-2019,excess_money_growth,5,13.049876491325444,13.280533771909395
+GHA,core,Float with inflation targeting,2015-2019,real_gdp_growth,5,6.200078,5.2661946
+GHA,core,Float with inflation targeting,2015-2019,fx_depreciation_dlog,5,10.680795837171802,11.769276001613678
+GHA,core,Float with inflation targeting,2015-2019,gg_debt_pct_gdp,5,56.983876,58.34504919999999
+GHA,core,Float with inflation targeting,2015-2019,gg_net_interest_pct_rev,5,37.92971924907986,37.46213311265694
+GHA,core,Float with inflation targeting,2015-2019,gg_balance_pct_gdp,5,-6.745807,-5.805989599999999
+GHA,core,Float with inflation targeting,2015-2019,gg_revenue_pct_gdp,5,14.104,14.0904022
+GHA,core,Float with inflation targeting,2015-2019,external_debt_pct_gdp,5,55.85117766890975,56.254257437438504
+GHA,core,Float with inflation targeting,2015-2019,reserves_months,5,3.09310285341031,3.051287557522244
+GHA,core,Float with inflation targeting,2015-2019,tbill_yield,5,14.191666666666668,17.0935
+KEN,core,Float with inflation targeting,2015-2019,inflation_avg,5,6.317509,6.1628492
+KEN,core,Float with inflation targeting,2015-2019,broad_money_growth_dlog,5,8.625409298348075,8.566073367737559
+KEN,core,Float with inflation targeting,2015-2019,excess_money_growth,5,4.126918752706117,3.9213803115233388
+KEN,core,Float with inflation targeting,2015-2019,real_gdp_growth,5,4.96772,4.756339
+KEN,core,Float with inflation targeting,2015-2019,fx_depreciation_dlog,5,1.859986609436281,2.9687115766452017
+KEN,core,Float with inflation targeting,2015-2019,gg_debt_pct_gdp,5,53.865569,53.1258832
+KEN,core,Float with inflation targeting,2015-2019,gg_net_interest_pct_rev,5,17.954130040147362,17.820154010411965
+KEN,core,Float with inflation targeting,2015-2019,gg_balance_pct_gdp,5,-7.366445,-7.162023
+KEN,core,Float with inflation targeting,2015-2019,gg_revenue_pct_gdp,5,17.543431,17.4764008
+KEN,core,Float with inflation targeting,2015-2019,external_debt_pct_gdp,5,32.8873470104586,31.624238883475055
+KEN,core,Float with inflation targeting,2015-2019,reserves_months,5,4.85820155529876,4.750513256130758
+KEN,core,Float with inflation targeting,2015-2019,tbill_yield,5,8.371833333333333,8.493333333333334
+NGA,core,"Managed, then floated",2015-2019,inflation_avg,5,12.095107,12.940008599999999
+NGA,core,"Managed, then floated",2015-2019,broad_money_growth_dlog,5,6.249234525274128,10.66021478310239
+NGA,core,"Managed, then floated",2015-2019,excess_money_growth,5,4.064837155005949,9.484295322211786
+NGA,core,"Managed, then floated",2015-2019,real_gdp_growth,5,1.922757,1.1945798
+NGA,core,"Managed, then floated",2015-2019,fx_depreciation_dlog,5,18.756668447752737,13.210071303784611
+NGA,core,"Managed, then floated",2015-2019,gg_debt_pct_gdp,5,18.005376,18.4257104
+NGA,core,"Managed, then floated",2015-2019,gg_net_interest_pct_rev,5,24.11575908925562,21.891938741672565
+NGA,core,"Managed, then floated",2015-2019,gg_balance_pct_gdp,5,-3.297711,-3.2423113999999997
+NGA,core,"Managed, then floated",2015-2019,gg_revenue_pct_gdp,5,5.149038,5.0106678
+NGA,core,"Managed, then floated",2015-2019,external_debt_pct_gdp,5,15.784741179436294,14.594988426777983
+NGA,core,"Managed, then floated",2015-2019,reserves_months,5,6.05210554378925,5.698973703821424
+NGA,core,"Managed, then floated",2015-2019,tbill_yield,5,10.084832938481508,10.53888719452598
+SEN,core,Currency union,2015-2019,inflation_avg,5,0.838895,0.9356120000000001
+SEN,core,Currency union,2015-2019,broad_money_growth_dlog,5,12.860728570065906,12.143321440516646
+SEN,core,Currency union,2015-2019,excess_money_growth,5,6.698486538017297,6.140275436745037
+SEN,core,Currency union,2015-2019,real_gdp_growth,5,6.356069,6.1906936
+SEN,core,Currency union,2015-2019,fx_depreciation_dlog,5,0.2354954112008513,3.422475239653841
+SEN,core,Currency union,2015-2019,gg_debt_pct_gdp,5,61.139422,58.8489268
+SEN,core,Currency union,2015-2019,gg_net_interest_pct_rev,5,9.83391461319864,9.676803922295445
+SEN,core,Currency union,2015-2019,gg_balance_pct_gdp,5,-3.662685,-5.4996318
+SEN,core,Currency union,2015-2019,gg_revenue_pct_gdp,5,19.49499,19.7393534
+SEN,core,Currency union,2015-2019,external_debt_pct_gdp,5,67.80793977403758,72.48192948524061
+ZAF,core,Float with inflation targeting,2015-2019,inflation_avg,5,4.595824,4.9827102000000005
+ZAF,core,Float with inflation targeting,2015-2019,broad_money_growth_dlog,5,5.930841700835593,6.666691327373495
+ZAF,core,Float with inflation targeting,2015-2019,excess_money_growth,5,5.239471894928334,5.68044341820573
+ZAF,core,Float with inflation targeting,2015-2019,real_gdp_growth,5,1.157956,0.9922163999999999
+ZAF,core,Float with inflation targeting,2015-2019,fx_depreciation_dlog,5,8.780183474577752,5.723515027479765
+ZAF,core,Float with inflation targeting,2015-2019,gg_debt_pct_gdp,5,48.588208,49.7110646
+ZAF,core,Float with inflation targeting,2015-2019,gg_net_interest_pct_rev,5,12.58846836511227,12.434753084347534
+ZAF,core,Float with inflation targeting,2015-2019,gg_balance_pct_gdp,5,-4.015834,-4.1838366
+ZAF,core,Float with inflation targeting,2015-2019,gg_revenue_pct_gdp,5,26.183574,26.1119058
+ZAF,core,Float with inflation targeting,2015-2019,external_debt_pct_gdp,5,44.54526041664268,44.16541009751775
+ZAF,core,Float with inflation targeting,2015-2019,reserves_months,5,5.2254571809234,5.121208248997421
+ZAF,core,Float with inflation targeting,2015-2019,tbill_yield,5,7.156666666666666,6.9703333333333335
+ZMB,core,Floating commodity exporter,2015-2019,inflation_avg,5,9.150712,10.2398056
+ZMB,core,Floating commodity exporter,2015-2019,broad_money_growth_dlog,5,15.25322949905131,14.141856655108716
+ZMB,core,Floating commodity exporter,2015-2019,excess_money_growth,5,11.297690707784652,11.058608373239665
+ZMB,core,Floating commodity exporter,2015-2019,real_gdp_growth,5,3.525547,3.1354295999999997
+ZMB,core,Floating commodity exporter,2015-2019,fx_depreciation_dlog,5,17.743417439117362,14.786449155234171
+ZMB,core,Floating commodity exporter,2015-2019,gg_debt_pct_gdp,5,66.606177,74.8253414
+ZMB,core,Floating commodity exporter,2015-2019,gg_net_interest_pct_rev,5,22.834493027600857,23.055313135539045
+ZMB,core,Floating commodity exporter,2015-2019,gg_balance_pct_gdp,5,-8.308663,-7.9566116
+ZMB,core,Floating commodity exporter,2015-2019,gg_revenue_pct_gdp,5,18.769967,18.8637156
+ZMB,core,Floating commodity exporter,2015-2019,external_debt_pct_gdp,5,91.76929550047069,88.9332217865526
+ZMB,core,Floating commodity exporter,2015-2019,reserves_months,5,2.51169346017071,2.6907593170263118
+ZMB,core,Floating commodity exporter,2015-2019,tbill_yield,5,19.015833333333333,18.755333333333333
+ZWE,case study,,2015-2019,inflation_avg,5,0.907206,52.5676826
+ZWE,case study,,2015-2019,broad_money_growth_dlog,5,24.72386349606321,41.58947608831877
+ZWE,case study,,2015-2019,excess_money_growth,5,20.500536795402724,39.62551257686795
+ZWE,case study,,2015-2019,real_gdp_growth,5,2.053089,2.1256553999999994
+ZWE,case study,,2015-2019,gg_debt_pct_gdp,5,35.053719,40.995098600000006
+ZWE,case study,,2015-2019,gg_net_interest_pct_rev,5,5.253604920842997,5.110343507760963
+ZWE,case study,,2015-2019,gg_balance_pct_gdp,5,-4.551454,-3.9764874
+ZWE,case study,,2015-2019,gg_revenue_pct_gdp,5,11.97064,11.0857096
+ZWE,case study,,2015-2019,external_debt_pct_gdp,5,35.52533366393436,34.59441365929149
+ZWE,case study,,2015-2019,reserves_months,5,0.531017617986876,0.48137747035005674
+AGO,core,Floating commodity exporter,2020-2024,inflation_avg,5,22.277253,22.254684000000005
+AGO,core,Floating commodity exporter,2020-2024,broad_money_growth_dlog,5,4.844155088703897,9.48524533089753
+AGO,core,Floating commodity exporter,2020-2024,excess_money_growth,5,0.01020977963968761,7.838599007314843
+AGO,core,Floating commodity exporter,2020-2024,real_gdp_growth,5,2.1,1.710569
+AGO,core,Floating commodity exporter,2020-2024,fx_depreciation_dlog,5,23.886802044099763,17.377928188154694
+AGO,core,Floating commodity exporter,2020-2024,gg_debt_pct_gdp,5,75.502733,76.6998632
+AGO,core,Floating commodity exporter,2020-2024,gg_net_interest_pct_rev,5,23.55554719084172,21.38538801936253
+AGO,core,Floating commodity exporter,2020-2024,gg_balance_pct_gdp,5,-1.030525,-0.5596218000000001
+AGO,core,Floating commodity exporter,2020-2024,gg_revenue_pct_gdp,5,21.865807,22.3534948
+AGO,core,Floating commodity exporter,2020-2024,external_debt_pct_gdp,5,50.62374432331596,63.99575962952823
+AGO,core,Floating commodity exporter,2020-2024,reserves_months,5,5.51374910579312,5.99103099569621
+AGO,core,Floating commodity exporter,2020-2024,tbill_yield,1,16.606994652406417,16.606994652406417
+EGY,core,"Managed, then floated",2020-2024,inflation_avg,5,8.500268,15.278904
+EGY,core,"Managed, then floated",2020-2024,broad_money_growth_dlog,5,18.16802768440666,20.811831192214548
+EGY,core,"Managed, then floated",2020-2024,excess_money_growth,5,14.476721465493037,16.968771241951686
+EGY,core,"Managed, then floated",2020-2024,real_gdp_growth,5,3.576259,3.9277345999999995
+EGY,core,"Managed, then floated",2020-2024,fx_depreciation_dlog,5,20.272656216872235,19.873288522415155
+EGY,core,"Managed, then floated",2020-2024,gg_debt_pct_gdp,5,89.902601,90.30281360000001
+EGY,core,"Managed, then floated",2020-2024,gg_net_interest_pct_rev,5,43.17828962278921,43.792608344811164
+EGY,core,"Managed, then floated",2020-2024,gg_balance_pct_gdp,5,-6.955299,-6.6108644
+EGY,core,"Managed, then floated",2020-2024,gg_revenue_pct_gdp,5,18.226764,17.7604242
+EGY,core,"Managed, then floated",2020-2024,external_debt_pct_gdp,5,34.654014762706204,37.38374258339827
+EGY,core,"Managed, then floated",2020-2024,reserves_months,5,4.38225643427728,4.337557995873164
+EGY,core,"Managed, then floated",2020-2024,tbill_yield,5,14.758166666666668,18.3321
+ETH,case study,"Managed, then floated",2020-2024,inflation_avg,5,26.570609,26.607336799999995
+ETH,case study,"Managed, then floated",2020-2024,real_gdp_growth,5,6.361836,6.7813479999999995
+ETH,case study,"Managed, then floated",2020-2024,fx_depreciation_dlog,5,18.35667901657318,20.886554887413048
+ETH,case study,"Managed, then floated",2020-2024,gg_debt_pct_gdp,5,46.944803,45.238229000000004
+ETH,case study,"Managed, then floated",2020-2024,gg_net_interest_pct_rev,5,7.325503723485783,6.224222556681332
+ETH,case study,"Managed, then floated",2020-2024,gg_balance_pct_gdp,5,-2.764307,-2.8556184
+ETH,case study,"Managed, then floated",2020-2024,gg_revenue_pct_gdp,5,8.53881,9.4091534
+ETH,case study,"Managed, then floated",2020-2024,external_debt_pct_gdp,5,24.154617488452477,24.14952913172477
+ETH,case study,"Managed, then floated",2020-2024,reserves_months,5,1.04253332393312,1.2743571783817718
+GHA,core,Float with inflation targeting,2020-2024,inflation_avg,5,22.874842,22.7799762
+GHA,core,Float with inflation targeting,2020-2024,broad_money_growth_dlog,5,27.7837016903893,26.46884690382202
+GHA,core,Float with inflation targeting,2020-2024,excess_money_growth,5,24.03726047600982,22.874170857959108
+GHA,core,Float with inflation targeting,2020-2024,real_gdp_growth,5,3.817505,3.6765802
+GHA,core,Float with inflation targeting,2020-2024,fx_depreciation_dlog,5,25.222058479842186,19.99953274117376
+GHA,core,Float with inflation targeting,2020-2024,gg_debt_pct_gdp,5,79.092146,81.582981
+GHA,core,Float with inflation targeting,2020-2024,gg_net_interest_pct_rev,5,44.61381175676093,37.01324013737643
+GHA,core,Float with inflation targeting,2020-2024,gg_balance_pct_gdp,5,-11.759892,-10.128000400000001
+GHA,core,Float with inflation targeting,2020-2024,gg_revenue_pct_gdp,5,15.182431,15.185748799999999
+GHA,core,Float with inflation targeting,2020-2024,external_debt_pct_gdp,5,55.87265958401275,52.435400705328654
+GHA,core,Float with inflation targeting,2020-2024,reserves_months,5,2.60788864106508,2.69133343170824
+GHA,core,Float with inflation targeting,2020-2024,tbill_yield,5,22.159219166666663,19.55063991666667
+KEN,core,Float with inflation targeting,2020-2024,inflation_avg,5,6.109348,6.2438598
+KEN,core,Float with inflation targeting,2020-2024,broad_money_growth_dlog,5,7.25729331059213,8.976959362878095
+KEN,core,Float with inflation targeting,2020-2024,excess_money_growth,5,2.511717314361527,4.595780297141087
+KEN,core,Float with inflation targeting,2020-2024,real_gdp_growth,5,4.859981,4.511578200000001
+KEN,core,Float with inflation targeting,2020-2024,fx_depreciation_dlog,5,4.2795220448661855,5.5814294947899965
+KEN,core,Float with inflation targeting,2020-2024,gg_debt_pct_gdp,5,67.958732,68.9404024
+KEN,core,Float with inflation targeting,2020-2024,gg_net_interest_pct_rev,5,25.572387907241797,26.31844966252275
+KEN,core,Float with inflation targeting,2020-2024,gg_balance_pct_gdp,5,-6.011129,-6.537846999999999
+KEN,core,Float with inflation targeting,2020-2024,gg_revenue_pct_gdp,5,16.989571,17.016158
+KEN,core,Float with inflation targeting,2020-2024,external_debt_pct_gdp,5,37.54178618197602,37.45496862438099
+KEN,core,Float with inflation targeting,2020-2024,reserves_months,5,3.98581728838764,3.9512582905057685
+KEN,core,Float with inflation targeting,2020-2024,tbill_yield,5,8.17225,9.894097333333333
+NGA,core,"Managed, then floated",2020-2024,inflation_avg,5,18.847188,21.3894532
+NGA,core,"Managed, then floated",2020-2024,broad_money_growth_dlog,5,16.060925116300677,23.588936976901408
+NGA,core,"Managed, then floated",2020-2024,excess_money_growth,5,17.585002045724714,22.388326402443035
+NGA,core,"Managed, then floated",2020-2024,real_gdp_growth,5,3.315904,1.2892310000000002
+NGA,core,"Managed, then floated",2020-2024,fx_depreciation_dlog,5,15.620499497951634,31.45015407637799
+NGA,core,"Managed, then floated",2020-2024,gg_debt_pct_gdp,5,29.838268,31.570610800000004
+NGA,core,"Managed, then floated",2020-2024,gg_net_interest_pct_rev,5,35.27026261617286,31.722152129468405
+NGA,core,"Managed, then floated",2020-2024,gg_balance_pct_gdp,5,-3.966849,-3.2782256
+NGA,core,"Managed, then floated",2020-2024,gg_revenue_pct_gdp,5,6.610664,6.8965836
+NGA,core,"Managed, then floated",2020-2024,external_debt_pct_gdp,5,19.699848807538512,27.593468706189405
+NGA,core,"Managed, then floated",2020-2024,reserves_months,5,5.80242492927343,5.875355184649636
+NGA,core,"Managed, then floated",2020-2024,tbill_yield,5,3.5641666666666665,5.623
+SEN,core,Currency union,2020-2024,inflation_avg,5,2.529339,4.2290978
+SEN,core,Currency union,2020-2024,broad_money_growth_dlog,5,11.634678506506473,11.67925404907174
+SEN,core,Currency union,2020-2024,excess_money_growth,5,7.933142116890871,7.302980284833266
+SEN,core,Currency union,2020-2024,real_gdp_growth,5,4.257431,4.4912288
+SEN,core,Currency union,2020-2024,fx_depreciation_dlog,5,-1.7779263296511791,0.6856339685177708
+SEN,core,Currency union,2020-2024,gg_debt_pct_gdp,5,106.940961,110.6146426
+SEN,core,Currency union,2020-2024,gg_net_interest_pct_rev,5,12.202305260504,14.259784114710712
+SEN,core,Currency union,2020-2024,gg_balance_pct_gdp,5,-13.697227,-13.568792400000001
+SEN,core,Currency union,2020-2024,gg_revenue_pct_gdp,5,20.016524,20.2409368
+SEN,core,Currency union,2020-2024,external_debt_pct_gdp,5,128.18441499309,124.86623911769252
+ZAF,core,Float with inflation targeting,2020-2024,inflation_avg,5,4.552525,5.0067262
+ZAF,core,Float with inflation targeting,2020-2024,broad_money_growth_dlog,5,7.31923074171974,7.331943654819108
+ZAF,core,Float with inflation targeting,2020-2024,excess_money_growth,5,6.247596307325976,6.981854162092984
+ZAF,core,Float with inflation targeting,2020-2024,real_gdp_growth,5,0.806094,0.4177652000000001
+ZAF,core,Float with inflation targeting,2020-2024,fx_depreciation_dlog,5,10.140036375885565,4.757605340777176
+ZAF,core,Float with inflation targeting,2020-2024,gg_debt_pct_gdp,5,70.714974,71.52885280000001
+ZAF,core,Float with inflation targeting,2020-2024,gg_net_interest_pct_rev,5,16.343330308355913,17.071154641533763
+ZAF,core,Float with inflation targeting,2020-2024,gg_balance_pct_gdp,5,-5.602042,-6.1368808
+ZAF,core,Float with inflation targeting,2020-2024,gg_revenue_pct_gdp,5,27.113666,26.791421800000002
+ZAF,core,Float with inflation targeting,2020-2024,external_debt_pct_gdp,5,43.51150096645907,44.34776894248283
+ZAF,core,Float with inflation targeting,2020-2024,reserves_months,5,5.56291275582498,5.7204234649391115
+ZAF,core,Float with inflation targeting,2020-2024,tbill_yield,5,5.1475,5.94
+ZMB,core,Floating commodity exporter,2020-2024,inflation_avg,5,14.985626,14.9233542
+ZMB,core,Floating commodity exporter,2020-2024,broad_money_growth_dlog,5,21.91668047437125,21.260643300454596
+ZMB,core,Floating commodity exporter,2020-2024,excess_money_growth,5,16.836700410417354,17.80436459850349
+ZMB,core,Floating commodity exporter,2020-2024,real_gdp_growth,5,5.211224,3.5698163999999997
+ZMB,core,Floating commodity exporter,2020-2024,fx_depreciation_dlog,5,17.674170372350854,14.160500460943165
+ZMB,core,Floating commodity exporter,2020-2024,gg_debt_pct_gdp,5,125.506126,122.5665916
+ZMB,core,Floating commodity exporter,2020-2024,gg_net_interest_pct_rev,5,28.23624782912048,28.624758195490006
+ZMB,core,Floating commodity exporter,2020-2024,gg_balance_pct_gdp,5,-7.820746,-7.730315399999999
+ZMB,core,Floating commodity exporter,2020-2024,gg_revenue_pct_gdp,5,21.905734,21.5954736
+ZMB,core,Floating commodity exporter,2020-2024,external_debt_pct_gdp,5,110.80238292324137,119.81250752999847
+ZMB,core,Floating commodity exporter,2020-2024,reserves_months,5,3.0534452951965,3.008023267295862
+ZMB,core,Floating commodity exporter,2020-2024,tbill_yield,1,20.801539583333334,20.801539583333334
+ZWE,case study,,2020-2024,inflation_avg,5,557.2098,450.52448560000005
+ZWE,case study,,2020-2024,broad_money_growth_dlog,4,168.02244807533054,157.29553344200497
+ZWE,case study,,2020-2024,excess_money_growth,4,171.36669782120566,155.7795000638479
+ZWE,case study,,2020-2024,real_gdp_growth,5,5.280215,1.8221636
+ZWE,case study,,2020-2024,fx_depreciation_dlog,4,99.42740842942098,103.82916861797918
+ZWE,case study,,2020-2024,gg_debt_pct_gdp,5,66.7895,62.0063726
+ZWE,case study,,2020-2024,gg_net_interest_pct_rev,5,4.262236893132823,3.9227630462223404
+ZWE,case study,,2020-2024,gg_balance_pct_gdp,5,-1.193202,-2.519647
+ZWE,case study,,2020-2024,gg_revenue_pct_gdp,5,11.145234,11.0318576
+ZWE,case study,,2020-2024,external_debt_pct_gdp,5,30.981571204973772,30.47206054301722
+ZWE,case study,,2020-2024,reserves_months,5,0.519375437391082,0.5127622082963402

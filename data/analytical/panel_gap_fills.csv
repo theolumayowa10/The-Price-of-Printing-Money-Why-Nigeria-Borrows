@@ -1,0 +1,603 @@
+source,indicator,iso3,year,value,obs_type,concept,unit,value_basis,role,note,in_common_window_2000_2024
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2000,10.141174576876395,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2000,10.141174576876393,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2001,11.857099371348797,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2001,11.857099371348797,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2002,9.479118967384828,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2002,9.479118967384828,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2003,11.105616636701019,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2003,11.105616636701019,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2004,8.146295505955699,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2004,8.146295505955699,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2005,8.931076518594438,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2005,8.931076518594438,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2006,7.701454236648112,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2006,7.701454236648112,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2007,8.41924520666514,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2007,8.41924520666514,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2008,10.143138926416091,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2008,9.499379205239572,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2009,8.78826553802855,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2009,8.204274360829581,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2010,10.451564949623965,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2010,9.748324596355642,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2011,12.255515818804044,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2011,11.407684187775503,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2012,9.553001076363543,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2012,8.885813926531885,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2013,8.274463475731576,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2013,7.721055634106292,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2014,8.302819881049286,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2014,7.718753588057152,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2015,8.263861312038285,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2015,7.69512402215817,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2016,6.563184393284622,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2016,6.113591704264607,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2017,6.677811267978523,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2017,6.229638626342975,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2018,7.396308411756352,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2018,6.914998261624762,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2019,9.971197009176695,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2019,9.599168950686602,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2020,9.604727858460416,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2020,9.604727858460402,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2021,9.43468388660689,reported,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2021,8.968312879521372,reported,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2022,9.887591300537112,revised,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2022,9.453544587690505,revised,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2023,10.394972671854342,revised,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2023,9.936455446259943,revised,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2024,17.243398330240282,revised,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2024,16.435319340375532,revised,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",True
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2025,16.233836757713004,provisional,"Imports (% GDP) [CBN D.1.1, incl. informal]",pct_gdp,ratio,core,informal trade estimates included from 2008,False
+CBN_SB2025_D1.1/IMF_WEO,derived,NGA,2025,15.464865974756913,provisional,"Imports (% GDP) [CBN D.1.1, formal only]",pct_gdp,ratio,core,"oil + non-oil, cif",False
+WDI/IMF_WEO,derived,AGO,2025,45.3025151871103,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,AGO,2024,47.50606313779586,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2023,50.62374432331596,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2022,43.43291836622586,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2021,79.52061604815556,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2020,98.89545627214787,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2019,65.42612481810981,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2018,53.519389386036714,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2017,41.396390089258915,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2016,49.311153553034984,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2015,37.04325225789642,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2014,27.92630104654456,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2013,28.193151626583305,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2012,25.18951844814287,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2011,27.621745653411843,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2010,28.044413137486934,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2009,24.817621411035212,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2008,15.786981800859198,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2007,16.35016401625448,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2006,16.88757527799629,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2005,29.563686297029395,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2004,36.30341841785337,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2003,44.806512816161614,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2002,52.67613939174468,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2001,70.90514830197654,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,AGO,2000,77.20319337287697,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2025,45.31665786407091,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,CIV,2024,45.693549651874164,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2023,44.980972115533994,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2022,44.502120951573346,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2021,40.908768038911425,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2020,39.808981715100956,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2019,32.856005386450725,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2018,27.685698919140094,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2017,25.61486714990289,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2016,23.6626421356278,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2015,24.85223809841339,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2014,20.056156521962556,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2013,22.793368378475694,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2012,25.7686357144707,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2011,35.9983600078414,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2010,33.98782455220433,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2009,44.20668739958357,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2008,38.56962880879654,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2007,51.088709465893025,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2006,55.40096472815661,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2005,50.83757614503417,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2004,57.48930822053784,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2003,55.08224344450194,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2002,68.28205736319065,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2001,75.04358546553897,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,CIV,2000,81.20686315021132,reported,External debt (% GDP) [derived],pct_gdp,ratio,reserve,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2025,45.04903513643303,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,EGY,2024,40.71974962655366,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2023,42.71322097296396,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2022,34.33193463549242,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2021,34.49979291927514,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2020,34.654014762706204,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2019,36.147660499288286,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2018,37.79342667095137,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2017,34.26584381014619,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2016,19.683739254351728,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2015,14.241235165881928,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2014,12.983368139957054,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2013,15.343306584839105,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2012,13.598630862040597,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2011,14.20575613621303,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2010,15.99194929025383,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2009,17.848918270916112,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2008,19.850706190142446,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2007,25.232408877971125,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2006,27.46187524348008,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2005,32.45721886529004,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2004,37.87041660373032,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2003,35.743724442043835,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2002,32.84185636163801,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2001,27.673307393532934,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,EGY,2000,27.877351313653605,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2025,31.636263539071876,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,ETH,2024,17.450102554380447,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2023,20.324882081048493,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2022,24.154617488452477,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2021,28.760024430770734,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2020,30.0580191039717,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2019,31.661128069667345,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2018,35.40139785456972,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2017,31.998171848113543,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2016,31.506386019229076,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2015,31.651399089076964,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2014,30.468684863823384,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2013,26.4117800851215,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2012,24.157279520047247,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2011,26.93493496799798,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2010,24.240817969125388,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2009,16.431614582482535,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2008,10.522695531702709,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2007,13.106832209694014,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2006,14.532691052152021,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2005,49.775061621549476,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2004,64.7678203997747,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2003,84.44809842990007,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2002,83.46467476698466,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2001,69.8176935792467,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ETH,2000,66.96440437063875,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2025,33.857122825221886,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,GHA,2024,43.34498102669148,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2023,49.35478296498714,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2022,55.87265958401275,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2021,56.04475653699459,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2020,57.55982341395731,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2019,47.81695991781678,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2018,52.185056620101825,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2017,55.85117766890975,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2016,62.091526372868074,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2015,63.326566607496105,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2014,52.15443859296439,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2013,45.362725202549576,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2012,41.49046205726607,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2011,39.75332797411913,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2010,39.572992993654424,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2009,34.914057056829854,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2008,24.34180812868962,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2007,22.742976741188738,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2006,19.570940328249804,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2005,30.63453482169131,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2004,33.29850477773595,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2003,44.17759165305974,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2002,50.16804217643157,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2001,52.32284976980525,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,GHA,2000,54.60466270231367,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2025,34.07404597716845,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,KEN,2024,36.043544979631015,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2023,39.71699196444707,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2022,36.26585406318678,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2021,37.54178618197602,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2020,37.70666593266408,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2019,34.86103001967114,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2018,34.09485014507571,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2017,32.8873470104586,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2016,28.158114716274493,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2015,28.119852525895332,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2014,24.729782510004902,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2013,22.3253186143928,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2012,20.976329299657344,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2011,21.570544905185447,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2010,19.568583165099735,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2009,20.274582032155738,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2008,18.733796631325855,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2007,20.640642033437604,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2006,22.64962551890762,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2005,24.711807198043314,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2004,30.34908062373506,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2003,31.39182516081738,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2002,32.03317779130506,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2001,29.39198497645069,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,KEN,2000,33.76517183454712,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2025,49.920843340735956,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,NGA,2024,53.94000948429561,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2023,25.99909950978865,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2022,19.667869022721973,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2021,19.699848807538512,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2020,18.660516706602294,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2019,15.784741179436294,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2018,16.000735807973467,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2017,16.746487890427307,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2016,12.488561536368858,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2015,11.954415719683979,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2014,8.264017616097458,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2013,6.601732907718081,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2012,10.359813010098664,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2011,9.151217439815113,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2010,7.577607739287795,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2009,4.556074880091079,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2008,3.6154503575214325,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2007,4.303407310301747,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2006,4.5092386712815165,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2005,12.69313612289298,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2004,25.012175459917152,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2003,28.87583098401805,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2002,27.79025385118194,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2001,33.964559645162346,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,NGA,2000,35.0898334619326,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2025,122.44649971728698,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,SEN,2024,128.31690439018047,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2023,149.72735607729174,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2022,128.18441499309,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2021,111.798104875387,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2020,106.30441525251346,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2019,88.91062050744821,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2018,86.61295131089025,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2017,67.80793977403758,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2016,60.177672502495135,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2015,58.90046333133182,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2014,54.307230415411176,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2013,43.20979309414908,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2012,40.20657142797323,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2011,32.575340871608,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2010,28.81234912640213,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2009,23.063353830798167,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2008,16.910719456273306,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2007,18.466887048377423,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2006,16.544531550865585,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2005,35.0500305870504,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2004,39.10932833828572,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2003,50.167104793848786,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2002,58.82709676322808,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2001,56.8690807159763,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,SEN,2000,60.730915654034796,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2025,48.30788963878107,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,ZAF,2024,43.76713395705606,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2023,43.51150096645907,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2022,42.160314429481076,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2021,40.36667140518223,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2020,51.933223954235736,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2019,49.01545578268409,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2018,44.492742868895654,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2017,45.911226801845906,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2016,44.54526041664268,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2015,36.86236461752043,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2014,39.1753503653948,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2013,35.3366101142546,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2012,34.063178684493394,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2011,27.064364512412027,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2010,27.636305363497392,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2009,25.47968192350798,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2008,23.470060461560927,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2007,21.888494724182994,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2006,19.05804175688157,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2005,15.61735450466297,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2004,17.180202850288925,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2003,20.36034570788762,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2002,27.128309461571394,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2001,18.94837179580509,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZAF,2000,17.561681159924206,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2025,99.7356727312436,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,ZMB,2024,110.80238292324137,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2023,105.45615154233506,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2022,97.63315531675556,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2021,122.20915667141873,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2020,162.96169119624165,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2019,126.19388887880683,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2018,93.60285482800786,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2017,91.76929550047069,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2016,75.15379070962116,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2015,57.94627901585637,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2014,35.55254408905076,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2013,23.780300017277355,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2012,24.240746238363588,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2011,22.16858355916785,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2010,21.32219264616503,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2009,23.74747122299155,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2008,16.394851798064618,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2007,19.48837156207181,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2006,17.63541964792803,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2005,64.47320234873735,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2004,121.33567385080798,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2003,140.4005470952922,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2002,159.30756830597184,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2001,151.28503594019307,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZMB,2000,161.42944372821216,reported,External debt (% GDP) [derived],pct_gdp,ratio,core,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2025,27.43110520365523,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",False
+WDI/IMF_WEO,derived,ZWE,2024,30.981571204973772,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2023,32.79360983287677,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2022,29.059334650912678,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2021,26.95143612068482,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2020,32.57435090563808,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2019,31.500569227165165,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2018,24.08214432556275,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2017,41.49502099184899,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2016,40.36900008794617,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2015,35.52533366393436,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2014,30.596955346668512,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2013,32.49351050695005,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2012,37.93607855919242,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2011,37.9529735070182,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2010,40.97169697433776,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2009,44.8106321462826,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2008,60.97873215622799,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2007,51.341214627975965,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2006,43.05547133143737,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2005,35.198676535925365,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2004,37.05603676255541,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2003,33.99281487945671,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2002,26.19346149912847,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2001,22.911025627258116,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+WDI/IMF_WEO,derived,ZWE,2000,23.673624983885215,reported,External debt (% GDP) [derived],pct_gdp,ratio,case_study,"WDI external debt stocks / WEO GDP, both current US$",True
+IMF_MFS_IR,GSTBILY,AGO,2005,30.262,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,10 months,True
+IMF_MFS_IR,GSTBILY,AGO,2011,6.925805555555556,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,AGO,2012,3.4472222222222215,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,AGO,2013,3.064618055555556,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,AGO,2014,4.279305555555555,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,AGO,2015,7.744583333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,10 months,True
+IMF_MFS_IR,GSTBILY,AGO,2016,15.09190740740741,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,AGO,2017,16.347916666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,AGO,2020,16.606994652406417,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,11 months,True
+IMF_MFS_IR,GSTBILY,EGY,1997,9.116666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,EGY,1998,8.8,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,EGY,1999,8.833333333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,EGY,2000,9.033333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2001,8.725,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2002,6.891666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2003,8.924999999999999,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2004,9.733333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2005,9.431833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2006,8.8635,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2007,7.535583333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2008,9.480166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2009,10.164666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2010,9.643583333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2011,11.989166666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2012,13.606,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2013,12.283000000000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2014,11.019666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2015,11.23025,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2016,14.252583333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2017,19.438666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2018,18.881583333333335,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2019,16.78558333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2020,13.116750000000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2021,12.706666666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2022,14.758166666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2023,23.34766666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,EGY,2024,27.73125,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,1978,13.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1979,13.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1980,13.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1981,13.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1982,13.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1983,13.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1984,14.158333333083334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1985,17.133333332416665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1986,18.46666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1987,21.712500000000002,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1988,19.75583333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1989,19.841666666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1990,21.78333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1991,29.233333333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1992,19.37666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1993,30.953333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1994,27.715,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1995,35.375,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1996,41.64,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1997,42.77333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1998,34.3325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,1999,26.366666666666664,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,GHA,2000,36.27583333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2001,40.9625,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2002,25.106041992953887,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2003,27.245833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2004,16.565125,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2005,14.892041666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2006,9.94675,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2007,9.66375,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2008,16.961666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2009,23.764166666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2010,13.284166666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2011,10.405833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2012,17.790833333333335,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2013,20.8175,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2014,22.5675,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2015,23.609166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2016,20.939166666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2017,13.625,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2018,13.1025,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2019,14.191666666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2020,13.702727916666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2021,12.423040416666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2022,22.159219166666663,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2023,25.030432083333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,GHA,2024,24.43778,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,11 months,True
+IMF_MFS_IR,GSTBILY,KEN,1990,15.264166666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1991,17.1925,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1992,18.153333333333332,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1993,55.70416666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1994,25.2025,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1995,18.979166666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1996,23.004166666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1997,22.492500000000003,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1998,23.323458333333335,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,1999,13.285295833333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,KEN,2000,12.065620833333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2001,12.729479166666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2002,8.942729166666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2003,3.7317,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2004,2.9595611111111104,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2005,8.436595833333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2006,6.8131958333333325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2007,6.7989,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2008,7.702941666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2009,7.375383333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2010,3.601125,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2011,8.723654166666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2012,12.580652065217391,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2013,8.925441666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2014,8.930675,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2015,10.926916666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2016,8.512416666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2017,8.371833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2018,7.762416666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2019,6.893083333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2020,6.853916666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2021,6.955916666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2022,8.17225,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2023,12.212458333333332,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,KEN,2024,15.275945,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,1992,17.891666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1993,24.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1994,12.866666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1995,12.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1996,12.25,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1997,12.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1998,12.258333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,1999,17.816666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,NGA,2000,15.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2001,17.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2002,19.0325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2003,14.790833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2004,14.339166666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2005,7.827500000000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2006,8.879166666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2007,6.82,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2008,8.203333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2009,3.785,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2010,3.848333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2011,9.700833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2012,13.635,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2013,10.852500000000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2014,10.5425,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2015,9.393333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2016,10.140833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2017,13.440436367481727,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,11 months,True
+IMF_MFS_IR,GSTBILY,NGA,2018,10.084832938481508,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2019,9.635,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2020,1.6325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2021,2.1666666666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2022,3.5641666666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2023,4.7325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2024,16.019166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,NGA,2025,16.5625,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1957,3.25,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1958,3.5999999995,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1959,3.4549999994166662,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1960,3.5974999992499996,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1961,4.249166666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1962,2.776666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1963,1.9883333329166666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1964,2.9016666659166668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1965,4.044166666083333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1966,4.20416666575,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1967,4.864166665833333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1968,4.89666666575,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1969,4.614166665833333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1970,4.393333332416667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1971,5.37916666575,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1972,5.30416666575,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1973,3.145833332916667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1974,5.427499999333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1975,6.118333332333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1976,7.434166665666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1977,7.8724999989999995,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1978,7.807499999083333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1979,5.258333332416666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1980,4.6416666659166665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1981,9.802499999333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1982,15.590833332666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1983,13.444999999416666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1984,19.333333333333332,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1985,17.564166666000002,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1986,10.4291666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1987,8.719090909090909,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,11 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1988,12.030833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1989,16.835833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1990,17.795833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1991,16.683333333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1992,13.770833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1993,11.311666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1994,10.929166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1995,13.527500000000002,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1996,15.036666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1997,15.2575,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1998,16.5325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,1999,12.850833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,2000,10.11,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2001,9.676666666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2002,11.1625,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2003,10.665000000000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2004,7.5325,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2005,6.905833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2006,7.339166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2007,9.115,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2008,10.8075,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2009,7.850833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2010,6.420000000000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2011,5.4875,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2012,5.285833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2013,5.078333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2014,5.8,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2015,6.052499999999999,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2016,7.229166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2017,7.329999999999999,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2018,7.156666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2019,7.083333333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2020,4.545833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2021,3.785,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2022,5.1475,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2023,7.939166666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2024,8.2825,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZAF,2025,7.179166666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZAF,2026,6.866,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,10 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1978,4.379999999,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1979,4.4399999995,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1980,4.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1981,5.75,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1982,6.0,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1983,7.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1984,7.666666666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1985,13.208333333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1986,24.25,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1987,16.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1988,15.166666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1989,18.5,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1990,25.916666666666668,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1993,124.02499999999999,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1994,74.21083333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1995,39.80833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1996,52.775,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1997,29.483333333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1998,24.936083333333332,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,1999,36.193575,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,False
+IMF_MFS_IR,GSTBILY,ZMB,2000,31.36637500000001,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2001,44.27916666666667,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2002,34.536458333333336,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2003,29.97480069444445,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2004,12.603571296296295,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2005,16.315833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2006,10.368333333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2007,11.951666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2008,13.4675,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2009,15.394166666666665,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2010,6.2775,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2011,9.5525,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2012,10.1275,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2013,11.445833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2014,15.355833333333335,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2015,19.015833333333333,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2016,24.281666666666666,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2017,14.485833333333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2018,14.863333333333335,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2019,21.13,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True
+IMF_MFS_IR,GSTBILY,ZMB,2020,20.801539583333334,reported,"Treasury bill yield (%) [IMF, annual avg]",pct,nominal,core,12 months,True

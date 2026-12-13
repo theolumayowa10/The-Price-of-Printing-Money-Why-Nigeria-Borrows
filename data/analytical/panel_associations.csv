@@ -1,0 +1,9 @@
+x,y,n_country_years,n_countries,pooled_spearman,within_country_pearson,across_country_spearman_n8,label
+inflation_avg,broad_money_growth_dlog,192,8,0.3881544452408783,0.5335219725293798,0.8571428571428572,descriptive association only; not a test; no causal reading
+inflation_avg,excess_money_growth,192,8,0.3698883237801125,0.5486028261160838,0.9047619047619048,descriptive association only; not a test; no causal reading
+inflation_avg,fx_depreciation_dlog,192,8,0.4494125416290713,0.5449736250993521,0.7380952380952381,descriptive association only; not a test; no causal reading
+broad_money_growth_dlog,fx_depreciation_dlog,192,8,0.2442337167349375,0.323004932608461,0.7380952380952381,descriptive association only; not a test; no causal reading
+real_gdp_growth,gg_debt_pct_gdp,200,8,-0.22580064501612543,-0.2740166285197938,-0.023809523809523815,descriptive association only; not a test; no causal reading
+gg_net_interest_pct_rev,gg_debt_pct_gdp,200,8,0.5891082277056927,0.4497657145449964,0.5000000000000001,descriptive association only; not a test; no causal reading
+gg_net_interest_pct_rev,inflation_avg,200,8,0.2764862658390151,0.05200053935865855,0.4047619047619048,descriptive association only; not a test; no causal reading
+tbill_yield,inflation_avg,155,7,0.5642120494121015,0.6151228664889364,0.3571428571428572,descriptive association only; not a test; no causal reading

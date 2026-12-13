@@ -1,0 +1,49 @@
+measure,label,iso3,median_2020_2024,years
+net_interest_pct_gdp,"General-government net interest, % of GDP",NGA,1.8064799999999996,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",GHA,6.276269000000001,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",EGY,8.025937,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",KEN,4.373801,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",ZAF,4.50099,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",SEN,2.4424779999999995,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",ZMB,6.089498,5
+net_interest_pct_gdp,"General-government net interest, % of GDP",AGO,4.593446,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",NGA,35.27026124687659,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",GHA,44.613809955589986,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",EGY,43.1782903490061,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",KEN,25.572388001408825,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",ZAF,16.34332770846414,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",SEN,12.20230845275633,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",ZMB,28.236247365611366,5
+net_interest_pct_rev,"General-government net interest, % of general-government revenue",AGO,23.555546797348867,5
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",NGA,,0
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",GHA,45.9420761173416,4
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",EGY,,0
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",KEN,23.1705067992343,4
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",ZAF,15.9129870924546,5
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",SEN,9.684560443241535,4
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",ZMB,28.3255923899655,5
+GC.XPN.INTP.RV.ZS,"Central-government interest, % of revenue",AGO,23.6718837565057,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",NGA,5.0149462022752,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",GHA,7.38026152906115,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",EGY,28.1310354158757,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",KEN,18.7530987761355,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",ZAF,7.95158076559592,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",SEN,15.742598178837,4
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",ZMB,3.50838969555198,5
+DT.TDS.DPPG.XP.ZS,"Public external debt service, % of exports",AGO,26.2203501544481,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",NGA,29.838268,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",GHA,79.092146,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",EGY,89.902601,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",KEN,67.958732,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",ZAF,70.714974,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",SEN,106.940961,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",ZMB,125.506126,5
+GGXWDG_NGDP,"General-government gross debt, % of GDP (stock, context)",AGO,75.502733,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",NGA,6.610664,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",GHA,15.182431,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",EGY,18.226764,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",KEN,16.989571,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",ZAF,27.113666,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",SEN,20.016524,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",ZMB,21.905734,5
+GGR_NGDP,"General-government revenue, % of GDP (context; low = less room)",AGO,21.865807,5

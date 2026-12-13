@@ -1,0 +1,14 @@
+{
+ "batch": "cbn_statbulletin_2024_public_finance",
+ "bytes": 269802,
+ "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+ "encoding": "base64",
+ "http": 200,
+ "last_modified": "Wed, 31 Dec 2025 14:28:53 GMT",
+ "origin": "https://www.cbn.gov.ng",
+ "retrieved_utc": "2026-11-15T08:33:45.219Z",
+ "sha256": "f94472a389a059b0fae644c825a08e7b6c1f0def6eb692dfdb81aa629a8664d7",
+ "total_chunks": 2,
+ "url": "https://www.cbn.gov.ng/Out/2025/STD/2024%20Statistics%20Bulletin_Public%20Finance.xlsx",
+ "ingested_utc": "2026-11-15T08:34:08+00:00"
+}

@@ -1,0 +1,170 @@
+{
+ "batch": "dmo_total_public_debt_quarterly_2021q3_2026q2",
+ "chunk": 1,
+ "index": [
+  {
+   "bytes": 236097,
+   "end": 314796,
+   "name": "Nigeria's Total Public Debt as at June 30, 2026.pdf",
+   "sha256": "c01f5296be0d0f19baebdc9c29fd0c27eb8533b016752ea3d3a9d14ea71e4aa4",
+   "start": 0,
+   "url": "https://www.dmo.gov.ng/6080-nigeria-s-total-public-debt-as-at-june-30-2026/file"
+  },
+  {
+   "bytes": 233021,
+   "end": 625492,
+   "name": "Nigeria's Total Public Debt as at March 31, 2026.pdf",
+   "sha256": "12fb5bdb1b8b1e6822ebd40233c50951709054d036af3eebe3ba355c005e5f3a",
+   "start": 314796,
+   "url": "https://www.dmo.gov.ng/6002-nigeria-s-total-public-debt-as-at-march-31-2026/file"
+  },
+  {
+   "bytes": 253639,
+   "end": 963680,
+   "name": "Nigeria's Total Public Debt as at December 31, 2025.pdf",
+   "sha256": "9af6316523993fd3a0279739378c04d5ea4f36a1dc1a70e939ce8f05e8386779",
+   "start": 625492,
+   "url": "https://www.dmo.gov.ng/5818-nigeria-s-total-public-debt-as-at-december-31-2025/file"
+  },
+  {
+   "bytes": 150853,
+   "end": 1164820,
+   "name": "Nigeria's Total Public Debt as at September 30, 2025.pdf",
+   "sha256": "1aa3a39c5dbac9a30155be0a72930e6dafa144762596bcb34d446abd8578b70a",
+   "start": 963680,
+   "url": "https://www.dmo.gov.ng/5732-nigeria-s-total-public-debt-as-at-september-30-2025/file"
+  },
+  {
+   "bytes": 210422,
+   "end": 1445384,
+   "name": "Nigeria's Total Public Debt as at June 30, 2025.pdf",
+   "sha256": "fbfad1841471edb4eae3a89576da3d60ac9d3c2a1928304e61bb3c5aa7aa63d3",
+   "start": 1164820,
+   "url": "https://www.dmo.gov.ng/5541-nigeria-s-total-public-debt-as-at-june-30-2025/file"
+  },
+  {
+   "bytes": 140335,
+   "end": 1632500,
+   "name": "Nigeria's Total Public Debt Stock as at March 31, 2025.pdf",
+   "sha256": "501694b6ace71c800c9b20f58c32c3b753f26c66de26053ba7cd22ea3a28bef9",
+   "start": 1445384,
+   "url": "https://www.dmo.gov.ng/5363-nigeria-s-total-public-debt-stock-as-at-march-31-2025/file"
+  },
+  {
+   "bytes": 610066,
+   "end": 2445924,
+   "name": "Nigeria's Total Public Debt as at December 31, 2024.pdf",
+   "sha256": "302e0d3e624964532979216f86b999741be5feda13a25d1080db2d59a063cd07",
+   "start": 1632500,
+   "url": "https://www.dmo.gov.ng/5215-total-public-debt-as-at-december-31-2024/file"
+  },
+  {
+   "bytes": 152440,
+   "end": 2649180,
+   "name": "Nigeria's Total Public Debt as at September 30, 2024.pdf",
+   "sha256": "a178346c4c14e611461c6fd93682ee889eedc9a30555caaece9a54c67b0a2225",
+   "start": 2445924,
+   "url": "https://www.dmo.gov.ng/5080-nigeria-s-total-public-debt-as-at-september-30-2024/file"
+  },
+  {
+   "bytes": 148635,
+   "end": 2847360,
+   "name": "Nigeria's Total Public Debt as at June 30, 2024.pdf",
+   "sha256": "5a61da2428418285203347e4244df46d477845fcad2c086115c94ec78957a073",
+   "start": 2649180,
+   "url": "https://www.dmo.gov.ng/4971-nigeria-s-total-public-debt-as-at-june-30-2024/file"
+  },
+  {
+   "bytes": 155357,
+   "end": 3054504,
+   "name": "Nigeria's Total Public Debt Stock as at March 31, 2024.pdf",
+   "sha256": "f76e6a6b93354c476f558329dcb4e16b9606afe03d96aff3e7c110ecb062f4f4",
+   "start": 2847360,
+   "url": "https://www.dmo.gov.ng/4731-nigeria-s-total-public-debt-stock-as-at-march-31-2024/file"
+  },
+  {
+   "bytes": 155292,
+   "end": 3261560,
+   "name": "Nigeria's Total Public Debt Stock as at December 31, 2023.pdf",
+   "sha256": "a7d0bf7d03e7e0b770d9f4d93e3f1b696348dd2d5c8cdbe44cf5a49ba2d9c29e",
+   "start": 3054504,
+   "url": "https://www.dmo.gov.ng/4591-nigeria-s-total-public-debt-stock-as-at-december-31-2023/file"
+  },
+  {
+   "bytes": 177200,
+   "end": 3497828,
+   "name": "Nigeria's Total Public Debt as at September 30, 2023.pdf",
+   "sha256": "a6f9e5c02f391367d2942c0f038f62b3c5610688710fb1d81a2827e71821c083",
+   "start": 3261560,
+   "url": "https://www.dmo.gov.ng/4499-nigeria-s-total-public-debt-as-at-september-30-2023/file"
+  },
+  {
+   "bytes": 128216,
+   "end": 3668784,
+   "name": "Nigeria's Total Public Debt as at June 30, 2023.pdf",
+   "sha256": "a6bf64f7a2f99055819adc6e1235d6c59755581ed70f561533484724cd618ab1",
+   "start": 3497828,
+   "url": "https://www.dmo.gov.ng/4404-nigeria-s-total-public-debt-as-at-june-30-2023/file"
+  },
+  {
+   "bytes": 143012,
+   "end": 3859468,
+   "name": "Nigeria's Total Public Debt as at March 31, 2023.pdf",
+   "sha256": "da27a2442a44d8558e6ead56841dd3f502d4e74b794257bf8329f6c0d3a1d646",
+   "start": 3668784,
+   "url": "https://www.dmo.gov.ng/4324-nigeria-s-total-public-debt-as-at-march-31-2023/file"
+  },
+  {
+   "bytes": 572890,
+   "end": 4623324,
+   "name": "Nigeria's Total Public Debt Stock as at December 31, 2022.pdf",
+   "sha256": "95f0712289c82b7d2fcd6d968df95d7ad363f4a175f288aaf178ce05f906e758",
+   "start": 3859468,
+   "url": "https://www.dmo.gov.ng/4233-nigeria-s-total-public-debt-stock-as-at-december-31-2022/file"
+  },
+  {
+   "bytes": 155327,
+   "end": 4830428,
+   "name": "Nigeria's Total Public Debt Stock as at September 30, 2022.pdf",
+   "sha256": "4f3e67767835b39a10dec7b060ee89e39bd608dd6db89e29aa218f1426216bcd",
+   "start": 4623324,
+   "url": "https://www.dmo.gov.ng/4123-nigeria-s-total-public-debt-stock-as-at-september-30-2022/file"
+  },
+  {
+   "bytes": 157443,
+   "end": 5040352,
+   "name": "Nigeria's Total Public Debt as at June 30, 2022.pdf",
+   "sha256": "88662162d255a4a0ce780865bf4009017528fe2668600f37f907f888b4a4110b",
+   "start": 4830428,
+   "url": "https://www.dmo.gov.ng/4041-nigeria-s-total-public-debt-as-at-june-30-2022/file"
+  },
+  {
+   "bytes": 175588,
+   "end": 5274472,
+   "name": "Nigeria's Total Public Debt as at March 31, 2022.pdf",
+   "sha256": "55faa5e89acca3f19995806bfe52c7fa8cd80c65c60529a1d98af66e118427c3",
+   "start": 5040352,
+   "url": "https://www.dmo.gov.ng/3938-nigeria-s-total-public-debt-as-at-march-31-2022/file"
+  },
+  {
+   "bytes": 26808,
+   "end": 5310216,
+   "name": "Nigeria's Total Public Debt Stock as at December 31, 2021.pdf",
+   "sha256": "ae8dfcfbb14d14f19b1a5dc52c6a64696bab5a87c54c95b9752b2468bbbefdb8",
+   "start": 5274472,
+   "url": "https://www.dmo.gov.ng/3856-nigeria-s-total-public-debt-stock-as-at-december-31-2021/file"
+  },
+  {
+   "bytes": 28077,
+   "end": 5347652,
+   "name": "Nigeria's Total Public Debt as at September 30, 2021.pdf",
+   "sha256": "2a90e7babc36b7e0af094599fe249ab54560fb929984c6febac67a15c4ae3114",
+   "start": 5310216,
+   "url": "https://www.dmo.gov.ng/3758-nigeria-s-total-public-debt-as-at-september-30-2021/file"
+  }
+ ],
+ "origin": "https://www.dmo.gov.ng",
+ "retrieved_utc": "2026-11-15T08:38:25.917Z",
+ "source_page": "https://www.dmo.gov.ng/debt-profile/total-public-debt",
+ "total_chunks": 22
+}

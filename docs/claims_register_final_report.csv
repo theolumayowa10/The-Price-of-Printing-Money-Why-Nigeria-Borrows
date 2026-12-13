@@ -1,0 +1,76 @@
+claim_id,claim,published,recomputed,decimals,check,sources,tier,tolerance,passes
+K01,"FGN interest / revenue 2024, Accountant-General revenue (%)",86.6,86.5924,1,independent,"S16, S15",D,,True
+K02,"FGN interest / revenue 2024, Budget Office revenue (%)",41.1,41.1274,1,independent,"S16, S21",D,,True
+K03,"FGN interest / revenue 2023, Accountant-General revenue (%)",85.0,85.0496,1,independent,"S16, S15",D,,True
+K04,"FGN interest / revenue 2023, Budget Office revenue (%)",49.6,49.5717,1,independent,"S16, S21",D,,True
+K05,"FGN interest / revenue H1 2025, Budget Office (%)",58.9,58.942,1,independent,"S16, S21",D,,True
+K06,"FGN interest / revenue H1 2026, Budget Office (%)",69.0,68.9504,1,independent,"S16, S21",D,,True
+K07,Interest growth H1 2025 to H1 2026 (%),16.0,15.8316,0,independent,S16,D,,True
+K08,Budget Office revenue change H1 2025 to H1 2026 (%),-1.0,-0.9819,0,independent,S21,D,,True
+K09,"Budget Office / Accountant-General revenue, 2024 (ratio)",2.1,2.1055,1,independent,"S15, S21",D,,True
+K10,"Budget Office / Accountant-General revenue, lowest 2015-2021",0.66,0.6568,2,independent,"S15, S21",D,,True
+K11,"Budget Office / Accountant-General revenue, highest 2015-2021",0.97,0.9697,2,independent,"S15, S21",D,,True
+K12,"Interest / revenue 2015, Accountant-General (%)",32.0,32.0521,0,independent,"S16, S15",D,,True
+K13,"Interest / revenue 2017, Budget Office (%)",65.0,64.6487,0,independent,"S16, S21",D,,True
+K14,DMO debt service / Accountant-General revenue 2024 (%),135.0,135.1104,0,independent,"S16, S15",D,,True
+K15,Accountant-General debt service / revenue 2022 (%),107.0,106.65,0,independent,S15,D,,True
+K16,Accountant-General debt service / revenue 2023 (%),143.0,142.6569,0,independent,S15,D,,True
+K17,Accountant-General debt service / revenue 2024 (%),117.0,116.7781,0,independent,S15,D,,True
+K18,DMO debt service / Accountant-General revenue 2022 (%),68.0,67.6008,0,independent,"S16, S15",D,,True
+K19,Budget Office debt service / Budget Office revenue 2024 (%),62.0,62.1837,0,independent,S21,D,,True
+K20,DMO debt service / Budget Office revenue 2024 (%),64.0,64.1713,0,independent,"S16, S21",D,,True
+K21,DMO debt service / Budget Office aggregate revenue 2024 (%),60.8,60.8058,1,independent,"S16, S21",D,,True
+W01,Ways and Means at end-2022 (N trn),23.5,23.5292,1,independent,S14,D,,True
+W02,"Times the 5% cap, end-2022, Accountant-General revenue",98.0,98.275,0,independent,"S14, S15",D,,True
+W03,"Times the 5% cap, end-2022, Budget Office revenue",101.0,101.3425,0,independent,"S14, S21",D,,True
+W04,"Times the 5% cap, end-2025, Accountant-General revenue",6.1,6.136,1,independent,"S14, S15",D,,True
+W05,"Times the 5% cap, end-2025, Budget Office revenue",2.9,2.9143,1,independent,"S14, S21",D,,True
+W06,"Times a 10% cap, end-2025, Accountant-General revenue",3.1,3.068,1,independent,"S14, S15",D,,True
+W07,"Times a 10% cap, end-2025, Budget Office revenue",1.5,1.4572,1,independent,"S14, S21",D,,True
+W08,"Year-ends above the 5% cap, 2013-2025 (count of 13, AG revenue)",13.0,13.0,0,independent,"S14, S15",D,,True
+W09,Securitised Ways and Means (N trn),22.7,22.719,1,independent,"S15 (DMO), S25",D,,True
+W10,"Rise in FGN domestic debt, March-June 2023 (N trn)",23.6,23.584,1,independent,S10,D,,True
+W11,"CBN gross claims on central government, June 2023 (N trn)",35.3,35.2646,1,traced,S04,D,,True
+W12,"CBN gross claims on central government, December 2023 (N trn)",36.8,36.7792,1,traced,S04,D,,True
+B01,"Nigeria general-government net interest, % of GDP, 2020-24 median",1.8,1.8065,1,independent,S02,D,,True
+B02,"Other seven, net interest % of GDP, lowest",2.4,2.4425,1,independent,S02,D,,True
+B03,"Other seven, net interest % of GDP, highest",8.0,8.0259,1,independent,S02,D,,True
+B04,Nigeria rank on net interest % of GDP (1 = heaviest),8.0,8.0,0,independent,S02,D,,True
+B05,"Nigeria net interest, % of revenue, 2020-24 median",35.3,35.2703,1,independent,S02,D,,True
+B06,Nigeria rank on net interest % of revenue,3.0,3.0,0,independent,S02,D,,True
+B07,"Nigeria revenue, % of GDP, 2020-24 median",6.6,6.6107,1,independent,S02,D,,True
+B08,"Nigeria gross debt, % of GDP, 2020-24 median",29.8,29.8383,1,independent,S02,D,,True
+B09,"Nigeria public external debt service, % of exports, 2020-24 median",5.0,5.0149,1,independent,S01,D,,True
+B10,Nigeria rank on external debt service % of exports,7.0,7.0,0,independent,S01,D,,True
+B11,"Nigeria revenue, % of GDP, 2024 (WEO)",10.8,10.7554,1,independent,S02,D,,True
+B12,"Nigeria net interest, % of revenue, 2024",23.0,22.9665,1,independent,S02,D,,True
+B13,"Other seven, net interest % of revenue 2024, median",25.6,25.5866,1,independent,S02,D,,True
+R01,Federation Account gross revenue 2023 (N trn),15.3,15.3278,1,independent,S15,D,,True
+R02,Federation Account gross revenue 2024 (N trn),34.7,34.7131,1,independent,S15,D,,True
+R03,"FGN statutory share (48.5% + 15% VAT) implied by B.1, 2024 (N trn)",11.8,11.8367,1,independent,"S15, S24",D,,True
+R04,Accountant-General retained revenue 2024 minus implied statutory share (N trn),-2.4,-2.3948,1,independent,"S15, S24",D,,True
+R05,"IMF: FGN interest / FGN revenue 2024 (%), vs K02",41.1,41.1274,1,independent,"S26, S16, S21",D,,True
+T01,"H1 financing LP, h = 6 estimate",-0.08,-0.0758,2,traced,derived,S,,True
+T02,"H1 financing, min Holm p across horizons",0.35,0.3518,2,traced,derived,S,,True
+T03,"H1 money growth LP, h = 7 estimate",0.07,0.0742,2,traced,derived,S,,True
+T04,"H3 Jul 2019 surge, t+12 (pp)",1.6,1.6034,1,traced,derived,S,,True
+T05,H4 premium on financing,0.78,0.784,2,traced,derived,S,,True
+T06,H5 pass-through before June 2023,-0.16,-0.1645,2,traced,derived,S,,True
+T07,H5 change in food pass-through after June 2023,0.28,0.2771,2,traced,derived,S,,True
+D01,H7 2011-2025 primary_deficit_pp (pp of GDP),16.6,16.561,1,traced,derived,D,,True
+D02,H7 2011-2025 interest_pp (pp of GDP),21.2,21.1996,1,traced,derived,D,,True
+D03,H7 2011-2025 fx_revaluation_pp (pp of GDP),15.1,15.1292,1,traced,derived,D,,True
+D04,H7 2011-2025 inflation_pp (pp of GDP),-25.1,-25.1077,1,traced,derived,D,,True
+D05,H7 2011-2025 real_growth_pp (pp of GDP),-5.6,-5.5936,1,traced,derived,D,,True
+D06,H7 2011-2025 total_change_pp (pp of GDP),30.0,30.0189,1,traced,derived,D,,True
+D07,H7 2023-2025 depreciation (pp of GDP),11.9,11.9024,1,traced,derived,D,,True
+D08,"Debt, % of GDP, end-2010 (DMO total; no Ways and Means to add before 2012)",6.7,6.7104,1,independent,"S15, S02",D,,True
+D09,"Debt, % of GDP, end-2025, adjusted (DMO total + Ways and Means at the CBN, provisional)",36.7,36.7293,1,independent,"S15, S14, S02",D,,True
+M01,Minimum wage: largest erosion before replacement (%),-73.0,-72.9016,0,traced,"S18, S08",D,,True
+M02,Minimum wage: smallest erosion before replacement (%),-58.0,-57.872,0,traced,"S18, S08",D,,True
+M03,Minimum wage: erosion of the 2019 floor before the 2024 rise (%),-62.0,-62.2201,0,traced,"S18, S08",D,,True
+M04,"Minimum wage: erosion of the 2024 floor so far, to 2026-08 (%)",-31.0,-31.1497,0,traced,"S18, S08",D,,True
+G01,H9 specifications with best threshold at 45%,18.0,18.0,0,traced,derived,D,,True
+G02,H9 next-3-year specs from 2010 with interval excluding zero,0.0,0.0,0,traced,derived,D,,True
+E01,H10 Nigeria external share of public debt (%),21.0,20.7886,0,traced,"S01, S02",D,,True
+P01,"Bitcoin-implied premium, median Jan 2020 - May 2023 (%)",41.0,41.0589,0,traced,S05,D,,True
