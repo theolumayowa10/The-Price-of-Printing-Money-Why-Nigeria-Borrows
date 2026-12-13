@@ -1,0 +1,189 @@
+{
+  "name": "Price of Printing Money",
+  "dataColors": [
+    "#016030",
+    "#060606",
+    "#8C8C8A",
+    "#BDBDBB",
+    "#4D8F6E",
+    "#9CC2AE",
+    "#3A3A38",
+    "#D9D9D6"
+  ],
+  "background": "#FDFDFD",
+  "secondaryBackground": "#E1ECE6",
+  "foreground": "#060606",
+  "foregroundNeutralSecondary": "#68766F",
+  "foregroundNeutralTertiary": "#8C8C8A",
+  "backgroundLight": "#E4EDE9",
+  "backgroundNeutral": "#E7E9E8",
+  "tableAccent": "#016030",
+  "hyperlink": "#016030",
+  "visitedHyperlink": "#016030",
+  "good": "#016030",
+  "neutral": "#8C8C8A",
+  "bad": "#060606",
+  "maximum": "#016030",
+  "center": "#E4EDE9",
+  "minimum": "#FDFDFD",
+  "null": "#D9D9D6",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 30,
+      "color": "#060606"
+    },
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#060606"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#060606"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#68766F"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#060606"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ],
+        "subTitle": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#68766F"
+              }
+            },
+            "fontFamily": "Segoe UI",
+            "fontSize": 10
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#68766F"
+              }
+            },
+            "gridlineShow": false
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#68766F"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#E7E9E8"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#E1ECE6"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#060606"
+              }
+            },
+            "fontSize": 28,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#68766F"
+              }
+            },
+            "fontSize": 10
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#060606"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#E4EDE9"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#E7E9E8"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

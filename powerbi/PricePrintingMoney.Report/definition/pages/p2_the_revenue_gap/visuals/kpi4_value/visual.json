@@ -1,0 +1,329 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "kpi4_value",
+  "position": {
+    "x": 1012,
+    "y": 180,
+    "z": 1060,
+    "height": 57.3,
+    "width": 213.3,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_country"
+                    }
+                  },
+                  "Property": "iso3"
+                }
+              },
+              "queryRef": "dim_country.iso3",
+              "nativeQueryRef": "iso",
+              "displayName": "iso"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Peer value"
+                }
+              },
+              "queryRef": "_Measures.Peer value",
+              "nativeQueryRef": "v",
+              "displayName": "v"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"data\": {\n    \"name\": \"dataset\"\n  },\n  \"layer\": [\n    {\n      \"transform\": [\n        {\n          \"calculate\": \"datum.iso == ''NGA'' ? datum.v : null\",\n          \"as\": \"ng\"\n        },\n        {\n          \"calculate\": \"datum.iso == ''NGA'' ? null : datum.v\",\n          \"as\": \"pv\"\n        },\n        {\n          \"joinaggregate\": [\n            {\n              \"op\": \"max\",\n              \"field\": \"ng\",\n              \"as\": \"ngv\"\n            },\n            {\n              \"op\": \"min\",\n              \"field\": \"pv\",\n              \"as\": \"pmin\"\n            },\n            {\n              \"op\": \"max\",\n              \"field\": \"pv\",\n              \"as\": \"pmax\"\n            }\n          ]\n        },\n        {\n          \"filter\": \"datum.iso == ''NGA''\"\n        },\n        {\n          \"calculate\": \"format(datum.ngv, ''.1f'') + ''%''\",\n          \"as\": \"_value\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 24,\n        \"fontSize\": 22,\n        \"color\": \"#060606\",\n        \"fontWeight\": 600,\n        \"align\": \"left\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\",\n        \"limit\": {\n          \"expr\": \"width - 102\"\n        }\n      },\n      \"encoding\": {\n        \"text\": {\n          \"field\": \"_value\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"calculate\": \"datum.iso == ''NGA'' ? datum.v : null\",\n          \"as\": \"ng\"\n        },\n        {\n          \"calculate\": \"datum.iso == ''NGA'' ? null : datum.v\",\n          \"as\": \"pv\"\n        },\n        {\n          \"joinaggregate\": [\n            {\n              \"op\": \"max\",\n              \"field\": \"ng\",\n              \"as\": \"ngv\"\n            },\n            {\n              \"op\": \"min\",\n              \"field\": \"pv\",\n              \"as\": \"pmin\"\n            },\n            {\n              \"op\": \"max\",\n              \"field\": \"pv\",\n              \"as\": \"pmax\"\n            }\n          ]\n        },\n        {\n          \"filter\": \"datum.iso == ''NGA''\"\n        },\n        {\n          \"calculate\": \"''2020–2024 median  ·  seven peers '' + format(datum.pmin, ''.0f'') + ''–'' + format(datum.pmax, ''.0f'') + ''%''\",\n          \"as\": \"_sub\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 47,\n        \"fontSize\": 8.5,\n        \"color\": \"#68766F\",\n        \"fontWeight\": 400,\n        \"align\": \"left\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\",\n        \"limit\": {\n          \"expr\": \"width\"\n        }\n      },\n      \"encoding\": {\n        \"text\": {\n          \"field\": \"_sub\"\n        }\n      }\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"font\": \"Segoe UI\",\n  \"padding\": 0,\n  \"view\": {\n    \"stroke\": null\n  },\n  \"axis\": {\n    \"labelFont\": \"Segoe UI\",\n    \"labelFontSize\": 9,\n    \"labelColor\": \"#68766F\",\n    \"labelPadding\": 6,\n    \"titleFont\": \"Segoe UI\",\n    \"titleFontSize\": 9,\n    \"titleColor\": \"#68766F\",\n    \"titleFontWeight\": \"normal\",\n    \"domain\": false,\n    \"ticks\": false,\n    \"grid\": false,\n    \"gridColor\": \"#DADEDC\",\n    \"gridDash\": [\n      2,\n      3\n    ],\n    \"gridWidth\": 0.8\n  },\n  \"axisX\": {\n    \"labelFlush\": false\n  },\n  \"text\": {\n    \"font\": \"Segoe UI\",\n    \"fontSize\": 9,\n    \"color\": \"#060606\"\n  },\n  \"line\": {\n    \"strokeCap\": \"round\",\n    \"strokeJoin\": \"round\"\n  },\n  \"legend\": {\n    \"disable\": true\n  },\n  \"point\": {\n    \"filled\": true,\n    \"opacity\": 1\n  }\n}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f_kpi4_value_0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_peer_measure"
+              }
+            },
+            "Property": "measure_id"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "dim_peer_measure",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "measure_id"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "'GGR_NGDP'"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "f_kpi4_value_1",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_country"
+              }
+            },
+            "Property": "IsCore"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "dim_country",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "IsCore"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "1L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

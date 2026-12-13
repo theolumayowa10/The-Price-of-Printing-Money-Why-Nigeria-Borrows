@@ -1,0 +1,182 @@
+/// Nigeria monthly series
+table fact_monthly
+	lineageTag: a32f3139-ec45-5bb0-bca5-a6f25fc8205d
+
+	column MonthKey
+		dataType: string
+		isHidden
+		lineageTag: c815e67a-be32-5a91-945b-341e54ac57bb
+		summarizeBy: none
+		sourceColumn: MonthKey
+
+		annotation SummarizationSetBy = User
+
+	column HeadlineInflationYoY
+		dataType: double
+		lineageTag: e46cce5a-7c0f-5479-8539-a6c645a75f63
+		summarizeBy: none
+		sourceColumn: HeadlineInflationYoY
+
+		annotation SummarizationSetBy = User
+
+	column FoodInflationYoY
+		dataType: double
+		lineageTag: edb296f4-e577-504d-be24-fdd513ab0ed1
+		summarizeBy: none
+		sourceColumn: FoodInflationYoY
+
+		annotation SummarizationSetBy = User
+
+	column CoreInflationYoY
+		dataType: double
+		lineageTag: 30cdeabe-069f-547f-abb2-4bcd459e31e1
+		summarizeBy: none
+		sourceColumn: CoreInflationYoY
+
+		annotation SummarizationSetBy = User
+
+	column CPIBase
+		dataType: string
+		lineageTag: 12b004e6-5da6-5695-be10-fb57e529af45
+		summarizeBy: none
+		sourceColumn: CPIBase
+
+		annotation SummarizationSetBy = User
+
+	column NairaPerUSD
+		dataType: double
+		lineageTag: 896d9978-2810-5329-a190-1feeedc9c5bb
+		summarizeBy: none
+		sourceColumn: NairaPerUSD
+
+		annotation SummarizationSetBy = User
+
+	column NairaChange12mPct
+		dataType: double
+		lineageTag: d8161def-d7a8-5727-b41e-8bca94b82e84
+		summarizeBy: none
+		sourceColumn: NairaChange12mPct
+
+		annotation SummarizationSetBy = User
+
+	column ParallelPremiumPct
+		dataType: double
+		lineageTag: e51374d7-21b7-56a2-bbd8-f2f78f3fa77d
+		summarizeBy: none
+		sourceColumn: ParallelPremiumPct
+
+		annotation SummarizationSetBy = User
+
+	column PremiumLowVolume
+		dataType: int64
+		formatString: 0
+		lineageTag: 6bbbf36a-d712-51e7-ba85-e4491ab61f04
+		summarizeBy: none
+		sourceColumn: PremiumLowVolume
+
+		annotation SummarizationSetBy = User
+
+	column CBNClaimsOnGovt_bn
+		dataType: double
+		lineageTag: 6e1360ac-af06-5b79-9096-b40923d8112e
+		summarizeBy: none
+		sourceColumn: CBNClaimsOnGovt_bn
+
+		annotation SummarizationSetBy = User
+
+	column CBNNetClaimsOnGovt_bn
+		dataType: double
+		lineageTag: 4e7e7004-2001-50a0-9167-d162c04d4890
+		summarizeBy: none
+		sourceColumn: CBNNetClaimsOnGovt_bn
+
+		annotation SummarizationSetBy = User
+
+	column BroadMoney_bn
+		dataType: double
+		lineageTag: 59e8b65d-afe8-5b90-8275-037117b91fc9
+		summarizeBy: none
+		sourceColumn: BroadMoney_bn
+
+		annotation SummarizationSetBy = User
+
+	column FinancingProxyPctBM
+		dataType: double
+		lineageTag: 2441b6c7-bb67-57a7-ade5-e6c22c2a63b2
+		summarizeBy: none
+		sourceColumn: FinancingProxyPctBM
+
+		annotation SummarizationSetBy = User
+
+	column MPR
+		dataType: double
+		lineageTag: 957f0013-eb33-5ef6-ae0a-5d518ee0605b
+		summarizeBy: none
+		sourceColumn: MPR
+
+		annotation SummarizationSetBy = User
+
+	column TBillYield
+		dataType: double
+		lineageTag: fb82a49a-ac48-502b-b8e5-878abfbf7a0f
+		summarizeBy: none
+		sourceColumn: TBillYield
+
+		annotation SummarizationSetBy = User
+
+	column RealMPRExPost
+		dataType: double
+		lineageTag: 639a39d7-0220-50ee-8f83-44d1e34f83d1
+		summarizeBy: none
+		sourceColumn: RealMPRExPost
+
+		annotation SummarizationSetBy = User
+
+	column BreakEvent
+		dataType: string
+		lineageTag: c1ee9fb3-d96b-58f4-ac41-00b28116f7f0
+		summarizeBy: none
+		sourceColumn: BreakEvent
+
+		annotation SummarizationSetBy = User
+
+	column PostFXUnification
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b72dcf0-8409-5774-8e31-601a4c03cf78
+		summarizeBy: none
+		sourceColumn: PostFXUnification
+
+		annotation SummarizationSetBy = User
+
+	column PostCPIRebase
+		dataType: int64
+		formatString: 0
+		lineageTag: d548b159-75f1-568a-af23-801f8e653cec
+		summarizeBy: none
+		sourceColumn: PostCPIRebase
+
+		annotation SummarizationSetBy = User
+
+	column InTestWindow
+		dataType: int64
+		formatString: 0
+		lineageTag: 307ddfc3-d387-50fc-a537-47d868775abe
+		summarizeBy: none
+		sourceColumn: InTestWindow
+
+		annotation SummarizationSetBy = User
+
+	partition fact_monthly = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_monthly.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"HeadlineInflationYoY", "FoodInflationYoY", "CoreInflationYoY", "NairaPerUSD", "NairaChange12mPct", "ParallelPremiumPct", "PremiumLowVolume", "CBNClaimsOnGovt_bn", "CBNNetClaimsOnGovt_bn", "BroadMoney_bn", "FinancingProxyPctBM", "MPR", "TBillYield", "RealMPRExPost", "PostFXUnification", "PostCPIRebase", "InTestWindow"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"MonthKey", type text}, {"HeadlineInflationYoY", type number}, {"FoodInflationYoY", type number}, {"CoreInflationYoY", type number}, {"CPIBase", type text}, {"NairaPerUSD", type number}, {"NairaChange12mPct", type number}, {"ParallelPremiumPct", type number}, {"PremiumLowVolume", Int64.Type}, {"CBNClaimsOnGovt_bn", type number}, {"CBNNetClaimsOnGovt_bn", type number}, {"BroadMoney_bn", type number}, {"FinancingProxyPctBM", type number}, {"MPR", type number}, {"TBillYield", type number}, {"RealMPRExPost", type number}, {"BreakEvent", type text}, {"PostFXUnification", Int64.Type}, {"PostCPIRebase", Int64.Type}, {"InTestWindow", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

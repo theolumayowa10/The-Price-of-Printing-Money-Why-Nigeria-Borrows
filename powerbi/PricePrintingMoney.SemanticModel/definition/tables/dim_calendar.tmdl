@@ -1,0 +1,98 @@
+/// Monthly calendar, Jan 2000 - Dec 2026
+table dim_calendar
+	lineageTag: f94482fa-1ee6-5d5b-af2e-5e68c7af2ae0
+
+	column MonthKey
+		dataType: string
+		lineageTag: 89d67faa-fca5-5f59-9692-20d680ee82e3
+		summarizeBy: none
+		sourceColumn: MonthKey
+
+		annotation SummarizationSetBy = User
+
+	column MonthStart
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 4dc5bc81-6937-5999-8b31-8483418158c4
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: d2d5a6ea-d918-53c3-a5ab-3cf8c1e4a20f
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column MonthNo
+		dataType: int64
+		formatString: 0
+		lineageTag: 34f2b215-1726-53c7-b492-f4bd8e2ca561
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+	column MonthName
+		dataType: string
+		lineageTag: fcf68bf9-921a-5409-8365-f710fe4dc9db
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: MonthNo
+
+		annotation SummarizationSetBy = User
+
+	column MonthLabel
+		dataType: string
+		lineageTag: e5df2614-ee90-5604-a9ef-4612a45b6d16
+		summarizeBy: none
+		sourceColumn: MonthLabel
+		sortByColumn: MonthIndex
+
+		annotation SummarizationSetBy = User
+
+	column Quarter
+		dataType: string
+		lineageTag: 1cf0046d-5519-5cdc-98aa-b4c6e6c40667
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = User
+
+	column MonthIndex
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a24e238d-c1a2-56cc-a135-3feff020fef0
+		summarizeBy: none
+		sourceColumn: MonthIndex
+
+		annotation SummarizationSetBy = User
+
+	column RegimePeriod
+		dataType: string
+		lineageTag: 51073c38-4146-536d-9023-892bf6c9a6f9
+		summarizeBy: none
+		sourceColumn: RegimePeriod
+
+		annotation SummarizationSetBy = User
+
+	partition dim_calendar = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_calendar.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"MonthStart", "Year", "MonthNo", "MonthIndex"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"MonthKey", type text}, {"MonthStart", type date}, {"Year", Int64.Type}, {"MonthNo", Int64.Type}, {"MonthName", type text}, {"MonthLabel", type text}, {"Quarter", type text}, {"MonthIndex", Int64.Type}, {"RegimePeriod", type text}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,229 @@
+/// H11: what FGN borrowing paid for (OAGF)
+table fact_borrowing_uses
+	lineageTag: 4e7776f7-63de-51c6-b604-99e2bf63bd0c
+
+	column Year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 547a7b17-358b-557f-a837-7710257e7975
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column months
+		dataType: int64
+		formatString: 0
+		lineageTag: 7d955d66-9352-5cee-80a5-300712f55805
+		summarizeBy: none
+		sourceColumn: months
+
+		annotation SummarizationSetBy = User
+
+	column status
+		dataType: string
+		lineageTag: ea8c4f04-e6fc-50c0-b026-136bbc8e0b89
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	column revenue
+		dataType: double
+		lineageTag: bd85a27b-d410-5f69-84ca-9153c3ec0a4d
+		summarizeBy: none
+		sourceColumn: revenue
+
+		annotation SummarizationSetBy = User
+
+	column total_expenditure
+		dataType: double
+		lineageTag: 7c35733a-27d8-58e1-a0f8-1db7a5c3976d
+		summarizeBy: none
+		sourceColumn: total_expenditure
+
+		annotation SummarizationSetBy = User
+
+	column recurrent
+		dataType: double
+		lineageTag: a0b887af-b6f4-5496-929a-c42447ec2a63
+		summarizeBy: none
+		sourceColumn: recurrent
+
+		annotation SummarizationSetBy = User
+
+	column capital
+		dataType: double
+		lineageTag: 50350e7e-1bbd-5e8e-90e5-40cefae2ae2c
+		summarizeBy: none
+		sourceColumn: capital
+
+		annotation SummarizationSetBy = User
+
+	column debt_service_oagf
+		dataType: double
+		lineageTag: 815feed8-b39c-5f6c-bcf1-7bf232347f47
+		summarizeBy: none
+		sourceColumn: debt_service_oagf
+
+		annotation SummarizationSetBy = User
+
+	column personnel_pensions
+		dataType: double
+		lineageTag: 0d6abeca-82b0-580a-98e9-3cc60e89e47d
+		summarizeBy: none
+		sourceColumn: personnel_pensions
+
+		annotation SummarizationSetBy = User
+
+	column recurrent_non_debt
+		dataType: double
+		lineageTag: ac6159cd-9a50-5911-b3bc-95c093a5a701
+		summarizeBy: none
+		sourceColumn: recurrent_non_debt
+
+		annotation SummarizationSetBy = User
+
+	column deficit
+		dataType: double
+		lineageTag: cc0f5a92-9100-5f83-a3da-25a1e70c9abd
+		summarizeBy: none
+		sourceColumn: deficit
+
+		annotation SummarizationSetBy = User
+
+	column identity_gap_deficit
+		dataType: double
+		lineageTag: 24d9ce32-2b44-561b-8977-f95a16331a4e
+		summarizeBy: none
+		sourceColumn: identity_gap_deficit
+
+		annotation SummarizationSetBy = User
+
+	column identity_gap_total
+		dataType: double
+		lineageTag: 85b65b04-f4b5-503b-bcf0-2ef19aee231f
+		summarizeBy: none
+		sourceColumn: identity_gap_total
+
+		annotation SummarizationSetBy = User
+
+	column interest_dmo
+		dataType: double
+		lineageTag: 7ee8ead1-f2a2-56a6-8a0d-bb982d77ac4f
+		summarizeBy: none
+		sourceColumn: interest_dmo
+
+		annotation SummarizationSetBy = User
+
+	column debt_service_dmo
+		dataType: double
+		lineageTag: 6c2ede96-1085-5be3-b920-2cb72331b003
+		summarizeBy: none
+		sourceColumn: debt_service_dmo
+
+		annotation SummarizationSetBy = User
+
+	column primary_balance_oagf
+		dataType: double
+		lineageTag: 2440bedd-40c0-51f9-9096-fd80df8ee238
+		summarizeBy: none
+		sourceColumn: primary_balance_oagf
+
+		annotation SummarizationSetBy = User
+
+	column primary_balance_dmo_interest
+		dataType: double
+		lineageTag: 6ad516c5-ef48-5e0e-9ee3-fd39851e3ad5
+		summarizeBy: none
+		sourceColumn: primary_balance_dmo_interest
+
+		annotation SummarizationSetBy = User
+
+	column debt_service_oagf_pct_of_deficit
+		dataType: double
+		lineageTag: 176a7db7-9f50-5abe-b3ee-89c43a74f25b
+		summarizeBy: none
+		sourceColumn: debt_service_oagf_pct_of_deficit
+
+		annotation SummarizationSetBy = User
+
+	column interest_dmo_pct_of_deficit
+		dataType: double
+		lineageTag: 753613f7-95e5-5f58-8401-f64f1d5f7418
+		summarizeBy: none
+		sourceColumn: interest_dmo_pct_of_deficit
+
+		annotation SummarizationSetBy = User
+
+	column capital_pct_of_deficit
+		dataType: double
+		lineageTag: 03a30a69-b06f-5254-8351-dbb89ac4ac98
+		summarizeBy: none
+		sourceColumn: capital_pct_of_deficit
+
+		annotation SummarizationSetBy = User
+
+	column debt_service_oagf_pct_of_revenue
+		dataType: double
+		lineageTag: e737544e-2ccb-5189-8fd2-016fd108b30d
+		summarizeBy: none
+		sourceColumn: debt_service_oagf_pct_of_revenue
+
+		annotation SummarizationSetBy = User
+
+	column personnel_pensions_pct_of_revenue
+		dataType: double
+		lineageTag: b4747173-cb89-5536-8b21-e694ccf42f59
+		summarizeBy: none
+		sourceColumn: personnel_pensions_pct_of_revenue
+
+		annotation SummarizationSetBy = User
+
+	column capital_pct_of_revenue
+		dataType: double
+		lineageTag: c8630732-8c82-5c37-9d0d-613a23480ca3
+		summarizeBy: none
+		sourceColumn: capital_pct_of_revenue
+
+		annotation SummarizationSetBy = User
+
+	column recurrent_non_debt_pct_of_revenue
+		dataType: double
+		lineageTag: 077cf10e-799a-5acc-9119-85196f0f78ba
+		summarizeBy: none
+		sourceColumn: recurrent_non_debt_pct_of_revenue
+
+		annotation SummarizationSetBy = User
+
+	column deficit_pct_of_revenue
+		dataType: double
+		lineageTag: 555bc44f-d85c-503a-ae8e-639d8b1b9b2c
+		summarizeBy: none
+		sourceColumn: deficit_pct_of_revenue
+
+		annotation SummarizationSetBy = User
+
+	column capital_covers_deficit
+		dataType: int64
+		formatString: 0
+		lineageTag: 273af34c-e2bc-5a49-be7d-d1e758b07f51
+		summarizeBy: none
+		sourceColumn: capital_covers_deficit
+
+		annotation SummarizationSetBy = User
+
+	partition fact_borrowing_uses = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_borrowing_uses.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Year", "months", "revenue", "total_expenditure", "recurrent", "capital", "debt_service_oagf", "personnel_pensions", "recurrent_non_debt", "deficit", "identity_gap_deficit", "identity_gap_total", "interest_dmo", "debt_service_dmo", "primary_balance_oagf", "primary_balance_dmo_interest", "debt_service_oagf_pct_of_deficit", "interest_dmo_pct_of_deficit", "capital_pct_of_deficit", "debt_service_oagf_pct_of_revenue", "personnel_pensions_pct_of_revenue", "capital_pct_of_revenue", "recurrent_non_debt_pct_of_revenue", "deficit_pct_of_revenue", "capital_covers_deficit"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"Year", Int64.Type}, {"months", Int64.Type}, {"status", type text}, {"revenue", type number}, {"total_expenditure", type number}, {"recurrent", type number}, {"capital", type number}, {"debt_service_oagf", type number}, {"personnel_pensions", type number}, {"recurrent_non_debt", type number}, {"deficit", type number}, {"identity_gap_deficit", type number}, {"identity_gap_total", type number}, {"interest_dmo", type number}, {"debt_service_dmo", type number}, {"primary_balance_oagf", type number}, {"primary_balance_dmo_interest", type number}, {"debt_service_oagf_pct_of_deficit", type number}, {"interest_dmo_pct_of_deficit", type number}, {"capital_pct_of_deficit", type number}, {"debt_service_oagf_pct_of_revenue", type number}, {"personnel_pensions_pct_of_revenue", type number}, {"capital_pct_of_revenue", type number}, {"recurrent_non_debt_pct_of_revenue", type number}, {"deficit_pct_of_revenue", type number}, {"capital_covers_deficit", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

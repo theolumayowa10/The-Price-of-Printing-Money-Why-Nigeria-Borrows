@@ -1,0 +1,1092 @@
+/// Display measures. Analysis is done in Python; see docs/claims_register.csv.
+table _Measures
+	lineageTag: 28f30588-433f-5526-af3e-b633024009fa
+
+	/// Revenue measure in use. Defaults to the Budget Office (wide) figure, which the checks favour for 2024 and the IMF uses.
+	measure 'Selected Revenue Measure' = SELECTEDVALUE ( dim_revenue_measure[measure_id], "wide" )
+		displayFolder: 0 Settings
+		lineageTag: c0bee621-1ee0-52ec-82b0-3ee766f0a518
+
+	measure 'Selected Revenue Measure Label' = SELECTEDVALUE ( dim_revenue_measure[Label], "Budget Office (wide)" )
+		displayFolder: 0 Settings
+		lineageTag: caa34872-31b9-55a9-beb7-ed3faaa4dd64
+
+	/// CBN Ways and Means balance at the dates in context (quarter- and year-ends). Source: CBN Statistical Bulletin, Central Bank Survey.
+	measure 'Ways and Means (₦ trn)' = DIVIDE ( SUM ( fact_wm_balance[WaysAndMeans_bn] ), 1000 )
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 9c00f44b-476c-500e-af6b-35dabfdb4e24
+
+	/// Year-end balance (the same on every revenue measure, so one is used). Claim W01 (docs/claims_register.csv).
+	measure 'Ways and Means, year-end (₦ trn)' =
+			DIVIDE (
+			    CALCULATE ( SUM ( fact_wm_cap[WaysAndMeans_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "narrow" ),
+			    1000
+			)
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 784bfcab-b133-584a-8287-a6113f69564e
+
+	/// CBN Act 2007 s.38(2): 5% of the previous year's FGN revenue, on the selected revenue measure.
+	measure 'Legal cap (₦ trn)' =
+			VAR m = [Selected Revenue Measure]
+			RETURN
+			    DIVIDE ( CALCULATE ( SUM ( fact_wm_cap[Cap5_bn] ), dim_revenue_measure[measure_id] = m ), 1000 )
+		formatString: #,0.00
+		displayFolder: 1 Nigeria did both
+		lineageTag: 7bf1281a-da59-5713-afe4-e8a8c482487e
+
+	/// CBN Act 2007 s.38(2): 5% of the previous year's FGN revenue, on Accountant-General revenue. Fixed basis (ignores the revenue slicer). Works by month too: dim_calendar filters dim_year only through TREATAS, because the relationship runs from dim_year to dim_calendar.
+	measure 'Legal cap, narrow (₦ trn)' =
+			DIVIDE (
+			    CALCULATE (
+			        SUM ( fact_wm_cap[Cap5_bn] ),
+			        REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "narrow",
+			        TREATAS ( VALUES ( dim_calendar[Year] ), dim_year[Year] )
+			    ),
+			    1000
+			)
+		formatString: #,0.00
+		displayFolder: 1 Nigeria did both
+		lineageTag: c07fd4c4-4c06-5a40-99ab-75f7e8ae45d1
+
+	/// Blank for final figures; 'revised' (2024) or 'provisional' (2025) as published in the CBN Statistical Bulletin 2025. Empty text in the CSV is returned as blank.
+	measure 'Ways and Means status' =
+			VAR s = SELECTEDVALUE ( fact_wm_balance[Status] )
+			RETURN
+			    IF ( LEN ( s ) = 0, BLANK (), s )
+		displayFolder: 1 Nigeria did both
+		lineageTag: fd6b0ed7-df6d-53c7-8238-12ef93a2a3ef
+
+	/// Keeps a row for every period in a chart even when a ratio is blank (e.g. no Budget Office figure for 2020).
+	measure 'Period order' = MIN ( dim_period[Sort] )
+		formatString: 0
+		displayFolder: 2 The revenue gap
+		lineageTag: 6f55be62-0b6b-56a2-b2b0-68660c18b943
+
+	/// Debt ratio in the latest year with data (adjusted debt). Claim D09 (docs/claims_register.csv).
+	measure 'Debt % of GDP, latest' = CALCULATE ( [Debt % of GDP], LASTNONBLANK ( dim_year[Year], [Debt % of GDP] ) )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 40f20c3e-b529-5291-8bfb-fe417a91aebb
+
+	/// Debt ratio at end-2010, the starting point of the 2011-2025 accounting (no Ways and Means to add before 2012). Claim D08 (docs/claims_register.csv).
+	measure 'Debt % of GDP, end-2010' = CALCULATE ( [Debt % of GDP], dim_year[Year] = 2010 )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: d91faac5-c788-5208-a8be-7a19ef1b445a
+
+	measure 'Year of latest debt figure' = MAXX ( FILTER ( VALUES ( dim_year[Year] ), NOT ISBLANK ( [Debt % of GDP] ) ), dim_year[Year] )
+		formatString: 0
+		displayFolder: 3 What moved the debt
+		lineageTag: 52486406-6302-5142-82e1-4d4ed687b786
+
+	measure 'First year in view' = MIN ( dim_year[Year] )
+		formatString: 0
+		displayFolder: 3 What moved the debt
+		lineageTag: 17f1d38e-f0be-53ed-a4d7-e2c824523f3d
+
+	/// Real value lost between a floor coming in and the month before the next one (the latest floor: to the latest month).
+	measure 'Erosion before the next rise (%)' = SUM ( fact_min_wage_floors[erosion_to_last_pct] )
+		formatString: 0.0
+		displayFolder: 4 The price of printing
+		lineageTag: 843d6843-e710-5e10-a677-b130fdffb91e
+
+	measure 'Real floor at start (2024 ₦)' = SUM ( fact_min_wage_floors[real_at_start_2024ngn] )
+		formatString: #,0
+		displayFolder: 4 The price of printing
+		lineageTag: 8e95b006-592a-573b-b7ef-ec7beb72bdb1
+
+	measure 'Real floor at the end (2024 ₦)' = SUM ( fact_min_wage_floors[real_at_last_2024ngn] )
+		formatString: #,0
+		displayFolder: 4 The price of printing
+		lineageTag: e24c9ad2-37c3-5804-b51e-6637a6ad8ade
+
+	measure 'Primary flag' = MAX ( fact_tests[primary] )
+		formatString: 0
+		displayFolder: 4 The price of printing
+		lineageTag: a3fb08c1-17b6-5ad1-8311-fa791f0c4a74
+
+	/// Year-end Ways and Means divided by the 5% cap, on the selected revenue measure.
+	measure 'Times the legal cap (×)' =
+			VAR m = [Selected Revenue Measure]
+			VAR wm = CALCULATE ( SUM ( fact_wm_cap[WaysAndMeans_bn] ), dim_revenue_measure[measure_id] = m )
+			VAR cap = CALCULATE ( SUM ( fact_wm_cap[Cap5_bn] ), dim_revenue_measure[measure_id] = m )
+			RETURN
+			    DIVIDE ( wm, cap )
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: be9a86df-4cf3-5631-94ae-1d02c2c32a6d
+
+	/// On the Accountant-General revenue figure. Claim W02, W04 (docs/claims_register.csv).
+	measure 'Times the legal cap, narrow (×)' =
+			DIVIDE (
+			    CALCULATE ( SUM ( fact_wm_cap[WaysAndMeans_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "narrow" ),
+			    CALCULATE ( SUM ( fact_wm_cap[Cap5_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "narrow" )
+			)
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: b7d28607-5d92-5ab1-9786-0f617ac75d7c
+
+	/// On the Budget Office revenue figure (no 2021 value: no Budget Office report for 2020). Claim W03, W05 (docs/claims_register.csv).
+	measure 'Times the legal cap, wide (×)' =
+			DIVIDE (
+			    CALCULATE ( SUM ( fact_wm_cap[WaysAndMeans_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "wide" ),
+			    CALCULATE ( SUM ( fact_wm_cap[Cap5_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "wide" )
+			)
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: b9cca6bb-4a95-5e0f-97fa-41dc28fb908d
+
+	/// Highest year-end balance (end-2022). Claim W01 (docs/claims_register.csv).
+	measure 'Peak Ways and Means (₦ trn)' = MAXX ( ALL ( dim_year[Year] ), [Ways and Means, year-end (₦ trn)] )
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 32f76b9c-f470-5f9a-87ff-fb8b1375c18a
+
+	measure 'Peak Ways and Means year' =
+			VAR peak = [Peak Ways and Means (₦ trn)]
+			RETURN
+			    MAXX (
+			        FILTER ( ALL ( dim_year[Year] ), [Ways and Means, year-end (₦ trn)] = peak ),
+			        dim_year[Year]
+			    )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: e74840bc-8330-5cb9-84fb-fbb778eec1c8
+
+	/// Largest multiple of the cap, Accountant-General revenue (end-2022). Claim W02 (docs/claims_register.csv).
+	measure 'Peak times the legal cap (×)' = MAXX ( ALL ( dim_year[Year] ), [Times the legal cap, narrow (×)] )
+		formatString: #,0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 32a3a8e6-5b5c-58d1-9051-7738c8c49106
+
+	/// Largest multiple of the cap, Budget Office revenue (end-2022). Claim W03 (docs/claims_register.csv).
+	measure 'Peak times the legal cap, wide (×)' = MAXX ( ALL ( dim_year[Year] ), [Times the legal cap, wide (×)] )
+		formatString: #,0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 2dc97fd5-6c09-5502-a032-04b10a53b089
+
+	/// Count of year-ends with Ways and Means above 5% of the previous year's revenue (Accountant-General). Claim W08 (docs/claims_register.csv).
+	measure 'Year-ends above the cap, 2013-2025' =
+			COUNTROWS (
+			    FILTER (
+			        CALCULATETABLE ( VALUES ( dim_year[Year] ), ALL ( dim_year ), dim_year[Year] >= 2013, dim_year[Year] <= 2025 ),
+			        [Times the legal cap, narrow (×)] > 1
+			    )
+			)
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 2fca2bc2-124b-5b28-b932-511774299bed
+
+	measure 'Cap status' =
+			VAR t = [Times the legal cap (×)]
+			RETURN
+			    SWITCH ( TRUE (), ISBLANK ( t ), BLANK (), t > 1, "Above the legal cap", "Within the cap" )
+		displayFolder: 1 Nigeria did both
+		lineageTag: 590788f4-8a1b-5450-b1c0-95109781cafd
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills). Claim W09 (docs/claims_register.csv).
+	measure 'Securitised Ways and Means (₦ trn)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "SEC_AMOUNT" )
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 50a2f897-96ff-5b31-b1d3-5ffe0e0afc53
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Securitisation tenor (years)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "SEC_TENOR" )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 89bd6391-8b9f-56c6-b7e8-bf3111e129b0
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Securitisation interest rate (%)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "SEC_RATE" )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 48b81f72-a4c1-5dfc-b4bb-86135af79099
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Securitisation grace on principal (years)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "SEC_GRACE" )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: eea1435b-e00b-5ac8-b9a3-f94a954ca9a3
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Securitisation interest a year (₦ trn)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "SEC_INTEREST_PA" )
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 3567a663-f14f-5075-b276-1acc57d3f98f
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Legal cap (% of prior-year revenue)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "CAP_LEGAL" )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: e06889f6-c130-5d51-98bd-b075e2fcce78
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Cap proposed by the 2023 bill (%)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "BILL_2023" )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: c82916c3-7693-5f9a-af16-bc67b62b1e87
+
+	/// From fact_key_facts (DMO note of 4 May 2023, CBN Act 2007 s.38, press reports of the bills).
+	measure 'Cap proposed by the 2024 bill (%)' = LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "BILL_2024" )
+		formatString: 0
+		displayFolder: 1 Nigeria did both
+		lineageTag: 7724c26c-84e0-55a8-913c-296d4d14afa7
+
+	/// Gross CBN claims on the federal government, last month in context (a stock, so never summed over months). Claim W11, W12 (docs/claims_register.csv).
+	measure 'CBN claims on government (₦ trn)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[CBNClaimsOnGovt_bn] ) ) )
+			RETURN
+			    DIVIDE ( CALCULATE ( SUM ( fact_monthly[CBNClaimsOnGovt_bn] ), lastMonth ), 1000 )
+		formatString: #,0.0
+		displayFolder: 1 Nigeria did both
+		lineageTag: f500e0b5-ee1b-5b62-a7a8-ca63db16461f
+
+	measure 'Card note: peak' = "End-" & [Peak Ways and Means year] & ": " & FORMAT ( [Peak times the legal cap (×)], "0" ) & "× the 5% cap"
+		displayFolder: 1 Nigeria did both
+		lineageTag: 010c3288-d3a7-55d5-a763-16ddcb919bfb
+
+	measure 'Card note: securitisation' = FORMAT ( [Securitisation tenor (years)], "0" ) & " years at " & FORMAT ( [Securitisation interest rate (%)], "0" ) & "%, held by the CBN"
+		displayFolder: 1 Nigeria did both
+		lineageTag: eb9ef23b-49cf-578e-aa7f-0e6f2d705cce
+
+	/// FGN revenue on the selected measure.
+	measure 'Revenue (₦ trn)' =
+			VAR m = [Selected Revenue Measure]
+			RETURN
+			    DIVIDE ( CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), dim_revenue_measure[measure_id] = m ), 1000 )
+		formatString: #,0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 2205be0f-1caa-5775-91a0-5894caa62eb9
+
+	/// DMO interest paid (domestic + external at the average official rate). One revenue measure is fixed so interest is not counted twice.
+	measure 'Interest (₦ trn)' =
+			VAR m = [Selected Revenue Measure]
+			RETURN
+			    DIVIDE ( CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), dim_revenue_measure[measure_id] = m ), 1000 )
+		formatString: #,0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 30045615-98f8-5ed1-afe0-1e58e7c43c9c
+
+	/// DMO interest ÷ FGN revenue, selected revenue measure.
+	measure 'Interest to revenue' =
+			VAR m = [Selected Revenue Measure]
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), dim_revenue_measure[measure_id] = m )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), dim_revenue_measure[measure_id] = m )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: e17f212b-0be7-5092-8702-4b9a37dcc680
+
+	/// Accountant-General revenue.
+	measure 'Interest to revenue, narrow' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "narrow" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "narrow" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: 8006b4c0-f19e-5bca-802d-00d50ac49c96
+
+	/// Budget Office revenue.
+	measure 'Interest to revenue, wide' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "wide" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "wide" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: b22d0108-9788-5ad4-b221-51834073132d
+
+	/// Budget Office revenue including government-owned enterprises.
+	measure 'Interest to revenue, widest' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "widest" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), dim_revenue_measure[measure_id] = "widest" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: 1bb707bd-0634-54c2-bc4d-7b7fdf403fb5
+
+	/// DMO debt service (interest + principal) ÷ FGN revenue, selected revenue measure.
+	measure 'Debt service to revenue' =
+			VAR m = [Selected Revenue Measure]
+			VAR num = CALCULATE ( SUM ( fact_fiscal[DebtServiceDMO_bn] ), dim_revenue_measure[measure_id] = m )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), dim_revenue_measure[measure_id] = m )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0%
+		displayFolder: 2 The revenue gap
+		lineageTag: e1d44283-5b9d-5173-9248-a7b402cbdb62
+
+	/// Debt service as booked by the revenue source itself (Accountant-General or Budget Office) ÷ its revenue.
+	measure 'Debt service to revenue, own figures' =
+			VAR m = [Selected Revenue Measure]
+			VAR num = CALCULATE ( SUM ( fact_fiscal[DebtServiceOwn_bn] ), dim_revenue_measure[measure_id] = m )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), dim_revenue_measure[measure_id] = m )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0%
+		displayFolder: 2 The revenue gap
+		lineageTag: aef2e7fb-a607-5516-9404-46d790f9bd80
+
+	/// Headline for 2024 (the IMF's coverage). Claim K02 (docs/claims_register.csv).
+	measure 'Interest to revenue, 2024 wide' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2024" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2024" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: 55968388-2828-5bd4-b8dc-2f133ba9170c
+
+	/// Shown beside the wide figure, with the explanation that the narrow 2024 revenue is short of the FGN's statutory share. Claim K01 (docs/claims_register.csv).
+	measure 'Interest to revenue, 2024 narrow' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "narrow", dim_period[period_id] = "2024" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "narrow", dim_period[period_id] = "2024" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: cfdc168c-c9f4-5db7-b847-99bd043bfd30
+
+	/// Claim K05 (docs/claims_register.csv).
+	measure 'Interest to revenue, H1 2025 wide' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2025H1" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2025H1" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: d0f748b0-2c07-51e7-b1b8-ba1be58bfefb
+
+	/// Claim K06 (docs/claims_register.csv).
+	measure 'Interest to revenue, H1 2026 wide' =
+			VAR num = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2026H1" )
+			VAR den = CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2026H1" )
+			RETURN
+			    DIVIDE ( num, den )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: 0a6acf3c-6d35-5b90-a9ee-27ecfa3d6ab9
+
+	/// Claim K07 (docs/claims_register.csv).
+	measure 'Interest growth, H1 2025 to H1 2026' =
+			VAR a = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2025H1" )
+			VAR b = CALCULATE ( SUM ( fact_fiscal[InterestDMO_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2026H1" )
+			RETURN
+			    DIVIDE ( b, a ) - 1
+		formatString: +0%;-0%;0%
+		displayFolder: 2 The revenue gap
+		lineageTag: b6d1c2c5-1c46-5efb-a075-4c151569020d
+
+	/// Budget Office ÷ Accountant-General revenue, 2024. Claim K09 (docs/claims_register.csv).
+	measure 'Revenue measures gap, 2024 (×)' =
+			DIVIDE (
+			    CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "wide", dim_period[period_id] = "2024" ),
+			    CALCULATE ( SUM ( fact_fiscal[Revenue_bn] ), REMOVEFILTERS ( dim_revenue_measure ), REMOVEFILTERS ( dim_period ), dim_revenue_measure[measure_id] = "narrow", dim_period[period_id] = "2024" )
+			)
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: ddc033ad-7da7-5cb6-ab20-327a98a8b955
+
+	/// Median of 2020-2024 actuals for the peer measure in context.
+	measure 'Peer value' = SUM ( fact_peers[Value] )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 5a4ba2ff-557b-5e4c-9b1e-10f1f9aab8a8
+
+	measure 'Nigeria value' = CALCULATE ( [Peer value], dim_country[iso3] = "NGA" )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 7a138c47-2bba-5d96-8f30-b98edd1f8243
+
+	/// Median across the other seven core countries for the peer measure in context.
+	measure 'Peer median, other seven' =
+			MEDIANX (
+			    FILTER ( ALL ( dim_country ), dim_country[IsCore] = 1 && dim_country[iso3] <> "NGA" ),
+			    [Peer value]
+			)
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 89333f22-c36a-553b-b5b5-a68a09c38dc3
+
+	/// 1 = heaviest burden of the eight; for revenue/GDP, 1 = least revenue. Claim B04, B06, B10 (docs/claims_register.csv).
+	measure 'Nigeria rank, heaviest first' =
+			VAR ng = [Nigeria value]
+			VAR heavierIsHigher = SELECTEDVALUE ( dim_peer_measure[HigherIsHeavier], 1 )
+			RETURN
+			    IF (
+			        ISBLANK ( ng ),
+			        BLANK (),
+			        1 + COUNTROWS (
+			            FILTER (
+			                ALL ( dim_country ),
+			                dim_country[IsCore] = 1
+			                    && NOT ISBLANK ( [Peer value] )
+			                    && IF ( heavierIsHigher = 1, [Peer value] > ng, [Peer value] < ng )
+			            )
+			        )
+			    )
+		formatString: 0
+		displayFolder: 2 The revenue gap
+		lineageTag: f38bf554-e7c5-595f-8d10-bb0c4e1fa914
+
+	/// Median of 2020-2024 actuals. Claim B01 (docs/claims_register.csv).
+	measure 'Net interest % of GDP, Nigeria' = CALCULATE ( [Nigeria value], dim_peer_measure[measure_id] = "net_interest_pct_gdp" )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: b99a51b0-2b3f-545d-89a4-add98a30db5a
+
+	/// Median of 2020-2024 actuals. Claim B05 (docs/claims_register.csv).
+	measure 'Net interest % of revenue, Nigeria' = CALCULATE ( [Nigeria value], dim_peer_measure[measure_id] = "net_interest_pct_rev" )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 8e85bf5d-a591-554a-8ad3-bd1ac1307bf9
+
+	/// Median of 2020-2024 actuals. Claim B07 (docs/claims_register.csv).
+	measure 'Revenue % of GDP, Nigeria' = CALCULATE ( [Nigeria value], dim_peer_measure[measure_id] = "GGR_NGDP" )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 70ea34bd-2a67-55e5-a3e6-e86344c1f938
+
+	/// Median of 2020-2024 actuals. Claim B08 (docs/claims_register.csv).
+	measure 'Debt % of GDP, Nigeria' = CALCULATE ( [Nigeria value], dim_peer_measure[measure_id] = "GGXWDG_NGDP" )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 79a1c963-7b7e-5e43-8879-b83477ad6a84
+
+	/// Median of 2020-2024 actuals. Claim B09 (docs/claims_register.csv).
+	measure 'External debt service % of exports, Nigeria' = CALCULATE ( [Nigeria value], dim_peer_measure[measure_id] = "DT.TDS.DPPG.XP.ZS" )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: 1bc4bcb5-d321-51cf-a4c9-ae8fc1380853
+
+	/// Use as field-value conditional formatting for bar colours: Nigeria in Pine Green, peers in grey.
+	measure 'Bar colour, Nigeria accent' = IF ( SELECTEDVALUE ( dim_country[iso3] ) = "NGA", "#016030", "#BDBDBB" )
+		displayFolder: 2 The revenue gap
+		lineageTag: d9a4fe68-676d-5790-b265-0719243faaa1
+
+	/// General-government revenue, % of GDP, year in context.
+	measure 'Revenue % of GDP (WEO)' = AVERAGE ( fact_panel_annual[RevenuePctGDP] )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: c62402ee-355b-5bdc-81a9-e7b8c2d90688
+
+	measure 'Net interest % of revenue (WEO)' = AVERAGE ( fact_panel_annual[NetInterestPctRevenue] )
+		formatString: 0.0
+		displayFolder: 2 The revenue gap
+		lineageTag: c918f0da-a6a0-5a11-a875-453925f653c0
+
+	/// H11.
+	measure 'Debt service share of deficit (OAGF)' = DIVIDE ( SUM ( fact_borrowing_uses[debt_service_oagf_pct_of_deficit] ), 100 )
+		formatString: 0%
+		displayFolder: 2 The revenue gap
+		lineageTag: fd0912c7-a9fb-5222-ba8a-484ea446a6a2
+
+	/// H11.
+	measure 'Capital share of deficit (OAGF)' = DIVIDE ( SUM ( fact_borrowing_uses[capital_pct_of_deficit] ), 100 )
+		formatString: 0%
+		displayFolder: 2 The revenue gap
+		lineageTag: e30ede8e-8dc4-50e9-b01e-9aa1154e49b7
+
+	/// IMF 2025 Article IV (S26); close to the narrow measure.
+	measure 'IMF: interest to revenue, 2023' = DIVIDE ( LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "IMF_2023" ), 100 )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: ad33593c-25c5-527f-9e87-ec73cad66463
+
+	/// IMF 2025 Article IV (S26); equals the wide measure. Claim R05 (docs/claims_register.csv).
+	measure 'IMF: interest to revenue, 2024' = DIVIDE ( LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "IMF_2024" ), 100 )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: bccf27dd-920c-595d-86d3-e5045fd1f91f
+
+	/// IMF 2026 Article IV (S28), which revises the 2025 report's figure for 2024. Both vintages are kept.
+	measure 'IMF: interest to revenue, 2024, revised' = DIVIDE ( LOOKUPVALUE ( fact_key_facts[Value], fact_key_facts[fact_id], "IMF_2024_REV" ), 100 )
+		formatString: 0.0%
+		displayFolder: 2 The revenue gap
+		lineageTag: eade49e6-83c1-5254-a4e7-9ffacd65e6c4
+
+	measure 'Card note: interest 2024' = "Wide measure · narrow measure " & FORMAT ( [Interest to revenue, 2024 narrow], "0%" )
+		displayFolder: 2 The revenue gap
+		lineageTag: 9225d790-e63a-5e68-9812-9d8f7234b740
+
+	measure 'Card note: H1 2026' = "Up from " & FORMAT ( [Interest to revenue, H1 2025 wide], "0%" ) & " in H1 2025"
+		displayFolder: 2 The revenue gap
+		lineageTag: 7c955f12-13a7-51a8-9863-0b0e5424dcec
+
+	/// Contribution to the change in debt/GDP, debt including unsecuritised Ways and Means. Use with dim_component on a waterfall.
+	measure 'Contribution (pp of GDP)' = CALCULATE ( SUM ( fact_debt_dynamics[ContributionPP] ), fact_debt_dynamics[DebtMeasure] = "adjusted" )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 76eab347-bbbf-53aa-b907-cd7eba89edb9
+
+	/// Same, on DMO-reported debt; the 2023 securitisation appears as residual.
+	measure 'Contribution, reported debt (pp of GDP)' = CALCULATE ( SUM ( fact_debt_dynamics[ContributionPP] ), fact_debt_dynamics[DebtMeasure] = "reported" )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 67e6cc69-deb2-5be7-bef0-f546fa61f5e1
+
+	measure 'Change in debt ratio (pp)' = CALCULATE ( SUM ( fact_debt_level[ChangePP] ), fact_debt_level[DebtMeasure] = "adjusted" )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 8a3d906c-7942-58d5-a76b-5edf70b1593c
+
+	/// Revised or provisional when the Ways and Means in the adjusted debt is not final at the CBN; blank = final.
+	measure 'Debt status' =
+			VAR s = CALCULATE ( SELECTEDVALUE ( fact_debt_level[Status] ), fact_debt_level[DebtMeasure] = "adjusted" )
+			RETURN
+			    IF ( LEN ( s ) = 0, BLANK (), s )
+		displayFolder: 3 What moved the debt
+		lineageTag: e53e121a-5fb2-5702-afaa-d67294e17b71
+
+	measure 'Debt status, latest' = CALCULATE ( [Debt status], LASTNONBLANK ( dim_year[Year], [Debt % of GDP] ) )
+		displayFolder: 3 What moved the debt
+		lineageTag: 5e4f8f19-beee-52ab-9f24-8c417c9b97d2
+
+	/// Year in context; DMO debt plus unsecuritised Ways and Means.
+	measure 'Debt % of GDP' = CALCULATE ( SUM ( fact_debt_level[DebtPctGDP] ), fact_debt_level[DebtMeasure] = "adjusted" )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 028de6e2-eeb7-520a-b193-2c1a50cf6486
+
+	/// Claim D03 (docs/claims_register.csv).
+	measure 'Depreciation, 2011-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "fx_revaluation",
+			    dim_year[Year] >= 2011,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 0137192c-84ee-52b5-b11e-3a48152d578a
+
+	/// Claim D01 (docs/claims_register.csv).
+	measure 'Primary deficits, 2011-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "primary_deficit",
+			    dim_year[Year] >= 2011,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 2e7c59d9-6dbd-5a5d-b5b2-99f1a41c85b8
+
+	/// Claim D02 (docs/claims_register.csv).
+	measure 'Interest, 2011-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "interest",
+			    dim_year[Year] >= 2011,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 2e93553c-30a9-5308-b097-15778d214f71
+
+	/// Claim D04 (docs/claims_register.csv).
+	measure 'Inflation, 2011-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "inflation",
+			    dim_year[Year] >= 2011,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 05f71f02-9adf-5887-a1b5-a26acee6efec
+
+	/// Claim D05 (docs/claims_register.csv).
+	measure 'Real growth, 2011-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "real_growth",
+			    dim_year[Year] >= 2011,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 534296d1-5385-59d4-9a40-5044b46c0ddb
+
+	measure 'Residual, 2011-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "residual",
+			    dim_year[Year] >= 2011,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: f779105b-fb3c-5e4e-9b5a-9ce57295fc77
+
+	/// Claim D07 (docs/claims_register.csv).
+	measure 'Depreciation, 2023-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "fx_revaluation",
+			    dim_year[Year] >= 2023,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: ded4fe8d-a700-5184-9e2a-bbacd2c890e6
+
+	measure 'Primary deficits, 2023-2025 (pp)' =
+			CALCULATE (
+			    [Contribution (pp of GDP)],
+			    dim_component[component_id] = "primary_deficit",
+			    dim_year[Year] >= 2023,
+			    dim_year[Year] <= 2025
+			)
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: dce16162-5174-5218-a1d4-a33b104a334d
+
+	/// Claim D06 (docs/claims_register.csv).
+	measure 'Change in debt ratio, 2011-2025 (pp)' = CALCULATE ( [Change in debt ratio (pp)], dim_year[Year] >= 2011, dim_year[Year] <= 2025 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: a7d1e50b-602a-5dcc-b24d-6c4969966bd7
+
+	/// H9: average real growth over the next three years, by debt bin (11 countries).
+	measure 'Growth, next 3 years (%)' = CALCULATE ( AVERAGE ( fact_h9_bins[mean] ), fact_h9_bins[sample] = "all 11", fact_h9_bins[growth_measure] = "growth_fwd3" )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 17f1a517-b8b8-50c4-bf8c-3990c53cd52f
+
+	measure 'Growth, same year (%)' = CALCULATE ( AVERAGE ( fact_h9_bins[mean] ), fact_h9_bins[sample] = "all 11", fact_h9_bins[growth_measure] = "growth" )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 3873c7e1-9f8a-5191-a836-f75846050655
+
+	measure 'Growth interval low (next 3 years)' = CALCULATE ( AVERAGE ( fact_h9_bins[ci90_low] ), fact_h9_bins[sample] = "all 11", fact_h9_bins[growth_measure] = "growth_fwd3" )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 232107b1-9e94-5d0c-a8fb-73fe8bf63e99
+
+	measure 'Growth interval high (next 3 years)' = CALCULATE ( AVERAGE ( fact_h9_bins[ci90_high] ), fact_h9_bins[sample] = "all 11", fact_h9_bins[growth_measure] = "growth_fwd3" )
+		formatString: 0.0
+		displayFolder: 3 What moved the debt
+		lineageTag: 5797baf1-ed69-5116-b0dc-5eb7afca6232
+
+	measure 'Card note: depreciation' = "Of which " & FORMAT ( [Depreciation, 2023-2025 (pp)], "+0.0" ) & " pts in 2023-2025"
+		displayFolder: 3 What moved the debt
+		lineageTag: e9a2deb8-fc94-5cb1-9188-b53fbb8d0bd7
+
+	/// Year-on-year, last month in context. The January 2025 rebasing breaks comparisons across it.
+	measure 'Headline inflation (%)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[HeadlineInflationYoY] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[HeadlineInflationYoY] ), lastMonth )
+		formatString: 0.0
+		displayFolder: 4 The price of printing
+		lineageTag: 338a707d-20f5-5f2a-be8b-4d59d517c8a4
+
+	measure 'Food inflation (%)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[FoodInflationYoY] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[FoodInflationYoY] ), lastMonth )
+		formatString: 0.0
+		displayFolder: 4 The price of printing
+		lineageTag: 7a43a7a0-1528-5de6-9cba-0a925f60361f
+
+	measure 'Core inflation (%)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[CoreInflationYoY] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[CoreInflationYoY] ), lastMonth )
+		formatString: 0.0
+		displayFolder: 4 The price of printing
+		lineageTag: f112b4fb-cd85-553a-b409-3ca0d24327a8
+
+	/// Official rate, monthly average, last month in context.
+	measure 'Naira per US$' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[NairaPerUSD] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[NairaPerUSD] ), lastMonth )
+		formatString: #,0
+		displayFolder: 4 The price of printing
+		lineageTag: cf5e842c-21a2-5260-bd4f-9f6c901c786f
+
+	/// Positive = weaker naira.
+	measure 'Naira change, 12 months (%)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[NairaChange12mPct] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[NairaChange12mPct] ), lastMonth )
+		formatString: +0;-0;0
+		displayFolder: 4 The price of printing
+		lineageTag: e707408d-04a0-57c6-a79d-1db06a3dcf3b
+
+	/// Bitcoin-implied; thin trading in some months (PremiumLowVolume = 1).
+	measure 'Parallel premium (%)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[ParallelPremiumPct] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[ParallelPremiumPct] ), lastMonth )
+		formatString: 0
+		displayFolder: 4 The price of printing
+		lineageTag: bbb5917b-9719-5509-a366-8c8c44c26fa2
+
+	measure 'CBN financing, % of broad money' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_monthly[FinancingProxyPctBM] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_monthly[FinancingProxyPctBM] ), lastMonth )
+		formatString: 0.0
+		displayFolder: 4 The price of printing
+		lineageTag: bd5a91d5-1cb0-514a-b945-61834a46d835
+
+	/// Legal floor in average-2024 naira, last month in context (H6).
+	measure 'Real minimum wage (2024 ₦)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_min_wage[RealFloor2024Naira] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_min_wage[RealFloor2024Naira] ), lastMonth )
+		formatString: #,0
+		displayFolder: 4 The price of printing
+		lineageTag: 4762a99e-0a16-56ba-aa55-bab52e07fe52
+
+	measure 'Nominal minimum wage (₦)' =
+			VAR lastMonth = LASTNONBLANK ( dim_calendar[MonthKey], CALCULATE ( COUNT ( fact_min_wage[NominalFloor] ) ) )
+			RETURN
+			    CALCULATE ( AVERAGE ( fact_min_wage[NominalFloor] ), lastMonth )
+		formatString: #,0
+		displayFolder: 4 The price of printing
+		lineageTag: 25a2d423-91c2-5f05-9c06-d3b2e93a42bb
+
+	/// Across the 2000, 2011 and 2019 floors. Claim M01 (docs/claims_register.csv).
+	measure 'Largest wage erosion before a rise (%)' = CALCULATE ( MIN ( fact_min_wage_floors[erosion_to_last_pct] ), NOT CONTAINSSTRING ( fact_min_wage_floors[instrument], "2024" ) )
+		formatString: 0
+		displayFolder: 4 The price of printing
+		lineageTag: f49f96a2-3552-5857-922d-4859f5e00795
+
+	/// Claim M02 (docs/claims_register.csv).
+	measure 'Smallest wage erosion before a rise (%)' = CALCULATE ( MAX ( fact_min_wage_floors[erosion_to_last_pct] ), NOT CONTAINSSTRING ( fact_min_wage_floors[instrument], "2024" ) )
+		formatString: 0
+		displayFolder: 4 The price of printing
+		lineageTag: 49707a4b-60a8-5cc7-b072-6abe1762a32e
+
+	/// Registered primary tests (Holm family).
+	measure 'Primary tests' = CALCULATE ( COUNTROWS ( fact_tests ), fact_tests[primary] = 1 )
+		formatString: 0
+		displayFolder: 4 The price of printing
+		lineageTag: 86151784-1fd8-5ef6-a08b-c40958270688
+
+	/// Primary tests with a Holm-adjusted p below 0.10. Blank means none.
+	measure 'Primary tests supported after Holm' = CALCULATE ( COUNTROWS ( fact_tests ), fact_tests[primary] = 1, fact_tests[holm_p_family] < 0.10 )
+		formatString: 0
+		displayFolder: 4 The price of printing
+		lineageTag: 38148806-fad3-5dfd-bd46-6f632b83a4c5
+
+	measure 'Card note: tests' = FORMAT ( COALESCE ( [Primary tests supported after Holm], 0 ), "0" ) & " of " & FORMAT ( [Primary tests], "0" ) & " primary tests supported"
+		displayFolder: 4 The price of printing
+		lineageTag: 14c02d24-8364-5a94-b238-13545d552539
+
+	/// Claim T01 (docs/claims_register.csv).
+	measure 'H1: financing estimate, 6 months' = CALCULATE ( SUM ( fact_tests[estimate] ), fact_tests[test_id] = "T01" )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 4 The price of printing
+		lineageTag: d7e78fff-6365-57a0-ab6f-b11b57878624
+
+	/// Claim T03 (docs/claims_register.csv).
+	measure 'H1: money growth estimate, 7 months' = CALCULATE ( SUM ( fact_tests[estimate] ), fact_tests[test_id] = "T05" )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 4 The price of printing
+		lineageTag: a158cefc-8413-594c-a947-c7e78bcc06af
+
+	/// Claim T06 (docs/claims_register.csv).
+	measure 'H5: pass-through before June 2023' = CALCULATE ( SUM ( fact_tests[estimate] ), fact_tests[test_id] = "T19" )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 967541d9-5fc3-5f34-9030-146b5a898931
+
+	measure 'H5: change in headline pass-through from June 2023' = CALCULATE ( SUM ( fact_tests[estimate] ), fact_tests[test_id] = "T20" )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 66f65ce5-f430-5048-bd21-2e826fd03298
+
+	/// Claim T07 (docs/claims_register.csv).
+	measure 'H5: change in food pass-through from June 2023' = CALCULATE ( SUM ( fact_tests[estimate] ), fact_tests[test_id] = "T22" )
+		formatString: +0.00;-0.00;0.00
+		displayFolder: 4 The price of printing
+		lineageTag: f62763f0-6190-514e-b6cf-23fa0aadac4c
+
+	/// For a table of tests: one specification per row.
+	measure 'Test estimate' = SUM ( fact_tests[estimate] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 17253b66-0ee1-5c3a-91b1-dae6b8aed3cd
+
+	measure 'Test interval low' = SUM ( fact_tests[ci90_low] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 75c17a31-665c-55ff-a41c-df3697e49d2b
+
+	measure 'Test interval high' = SUM ( fact_tests[ci90_high] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 6a7d506f-815a-52fd-ae46-581654b3cdb6
+
+	measure 'Test p, Holm' = SUM ( fact_tests[holm_p_family] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 7847695c-0c32-5693-b7aa-bd35fa79c73e
+
+	/// Unadjusted p of a test (blank for descriptive specifications).
+	measure 'Test p' = SUM ( fact_tests[p_value] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: deaa24d1-0de2-57ee-83b5-70d5d65f69e2
+
+	/// Use with fact_irf[horizon] on the axis and one fact_irf[name] in context.
+	measure 'Impulse response' = AVERAGE ( fact_irf[estimate] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 18f22ac3-a0d5-5eaf-905f-cc335d2e164b
+
+	measure 'Impulse response, low' = AVERAGE ( fact_irf[ci90_low] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: bd0fe4eb-9680-5da8-a60a-32232983c4aa
+
+	measure 'Impulse response, high' = AVERAGE ( fact_irf[ci90_high] )
+		formatString: 0.00
+		displayFolder: 4 The price of printing
+		lineageTag: 89838759-03a8-5bb4-b998-a5d0e1f1586e
+
+	/// Numbers in the claims register.
+	measure Claims = COUNTROWS ( fact_claims )
+		formatString: 0
+		displayFolder: 5 Evidence and methods
+		lineageTag: 60273278-f5af-5331-b1cc-05713ec72cde
+
+	measure 'Claims passing' = CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[passes] = 1 )
+		formatString: 0
+		displayFolder: 5 Evidence and methods
+		lineageTag: 091d7a50-c7f4-5d72-a148-cb9af323478c
+
+	measure 'Claims pass rate' = DIVIDE ( [Claims passing], [Claims] )
+		formatString: 0%
+		displayFolder: 5 Evidence and methods
+		lineageTag: 30c1c2a6-4bcf-53aa-bf03-1bb0fef6ecbd
+
+	measure 'Claims re-derived independently' = CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[check] = "independent" )
+		formatString: 0
+		displayFolder: 5 Evidence and methods
+		lineageTag: ccd9b8cb-eeb3-5d62-a418-38b8b2fcdc31
+
+	measure 'Claims traced to model outputs' = CALCULATE ( COUNTROWS ( fact_claims ), fact_claims[check] = "traced" )
+		formatString: 0
+		displayFolder: 5 Evidence and methods
+		lineageTag: f19ce7e3-4764-5d9d-8e6e-52835f84db9c
+
+	measure Sources = COUNTROWS ( dim_source )
+		formatString: 0
+		displayFolder: 5 Evidence and methods
+		lineageTag: 4d0647b8-d431-5566-b2c4-c6882d18fe98
+
+	measure 'Claim status' = IF ( SELECTEDVALUE ( fact_claims[passes] ) = 1, "✓ matches the data", "✗ check" )
+		displayFolder: 5 Evidence and methods
+		lineageTag: 38866a41-944e-5c0b-a47d-80673e75cc37
+
+	/// The published figure at the decimals it was published with (claims register column decimals), so 1.8 shows as 1.8 and a rank as 8.
+	measure 'Published, as printed' = VAR v = SELECTEDVALUE ( fact_claims[published] ) VAR d = SELECTEDVALUE ( fact_claims[decimals] ) VAR t = FORMAT ( ABS ( v ), IF ( d = 0, "#,0", "#,0." & REPT ( "0", d ) ) ) RETURN IF ( ISBLANK ( v ), BLANK (), IF ( v < 0, "−" & t, t ) )
+		displayFolder: 5 Evidence and methods
+		lineageTag: 063a97f4-82ee-5bab-b4be-fe3747229a7e
+
+	/// The recomputed figure to one more decimal than the published one, so the rounding is visible; whole numbers (ranks, counts) stay whole.
+	measure 'Recomputed, shown' = VAR r = SELECTEDVALUE ( fact_claims[recomputed] ) VAR d = SELECTEDVALUE ( fact_claims[decimals] ) VAR dd = IF ( r = INT ( r ), d, d + 1 ) VAR t = FORMAT ( ABS ( r ), IF ( dd = 0, "#,0", "#,0." & REPT ( "0", dd ) ) ) RETURN IF ( ISBLANK ( r ), BLANK (), IF ( r < 0, "−" & t, t ) )
+		displayFolder: 5 Evidence and methods
+		lineageTag: 22a51c77-9165-56a3-93d6-c930c9103484
+
+	measure 'Card note: claims' = FORMAT ( [Claims re-derived independently], "0" ) & " re-derived, " & FORMAT ( [Claims traced to model outputs], "0" ) & " traced"
+		displayFolder: 5 Evidence and methods
+		lineageTag: faf0713b-0306-511d-9259-d2b75035ecf3
+
+	/// Claim W09 (docs/claims_register.csv).
+	measure 'KPI 1.1' = VAR v = [Securitised Ways and Means (₦ trn)] RETURN IF ( ISBLANK ( v ), BLANK (), "₦" & FORMAT ( v, "#,0.0" ) & " trn" )
+		displayFolder: 6 Display
+		lineageTag: 3b6e12c8-077b-5eb4-bf7d-5ad7f78501f7
+
+	measure 'KPI 1.2' = VAR t = [Securitisation tenor (years)] VAR r = [Securitisation interest rate (%)] RETURN IF ( ISBLANK ( t ) || ISBLANK ( r ), BLANK (), FORMAT ( t, "0" ) & " yrs at " & FORMAT ( r, "0" ) & "%" )
+		displayFolder: 6 Display
+		lineageTag: a905e27c-3cd4-58a1-a8e1-247fc1c68bd2
+
+	/// Claim W02 (docs/claims_register.csv).
+	measure 'KPI 1.3' = VAR v = [Peak times the legal cap (×)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "0" ) & "×" )
+		displayFolder: 6 Display
+		lineageTag: a20bcfed-8479-5825-9baf-6922c3aacc4a
+
+	/// Claim W08 (docs/claims_register.csv).
+	measure 'KPI 1.4' = VAR v = [Year-ends above the cap, 2013-2025] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "0" ) & " of " & FORMAT ( COUNTROWS ( FILTER ( ALL ( dim_year[Year] ), dim_year[Year] >= 2013 && dim_year[Year] <= 2025 ) ), "0" ) )
+		displayFolder: 6 Display
+		lineageTag: 609f96e8-0b04-5073-83c7-8bde9f20a045
+
+	measure 'Note 1.1' = "Turned into a bond in 2023"
+		displayFolder: 6 Display
+		lineageTag: 9df4c3da-5dca-589c-b7a9-662213cb4e34
+
+	measure 'Note 1.2' = VAR g = [Securitisation grace on principal (years)] RETURN IF ( ISBLANK ( g ), BLANK (), FORMAT ( g, "0" ) & "-year moratorium on principal" )
+		displayFolder: 6 Display
+		lineageTag: 6875f4aa-b73b-56e8-856a-e983ca3a0e61
+
+	measure 'Note 1.3' = "Accountant-General revenue basis"
+		displayFolder: 6 Display
+		lineageTag: dc7fdfd6-f3e6-50c2-bcec-841d1b879594
+
+	measure 'Note 1.4' = IF ( [Year-ends above the cap, 2013-2025] = COUNTROWS ( FILTER ( ALL ( dim_year[Year] ), dim_year[Year] >= 2013 && dim_year[Year] <= 2025 ) ), "Every year-end, 2013-2025", "Year-ends, 2013-2025" )
+		displayFolder: 6 Display
+		lineageTag: fad5efd1-2fa0-511f-85ee-4cb9426e5469
+
+	measure 'Bar colour, peak' =
+			VAR v = [Times the legal cap (×)]
+			VAR mx = MAXX ( ALLSELECTED ( dim_year[Year] ), [Times the legal cap (×)] )
+			RETURN
+			    IF ( NOT ISBLANK ( v ) && v = mx, "#016030", "#A9C7B7" )
+		displayFolder: 6 Display
+		lineageTag: dfa6e1b2-1f79-5d93-9d99-9d6d5e28e519
+
+	measure 'Key fact, display' =
+			VAR v = SELECTEDVALUE ( fact_key_facts[Value] )
+			VAR u = SELECTEDVALUE ( fact_key_facts[Unit] )
+			VAR n = IF ( v = INT ( v ), FORMAT ( v, "0" ), FORMAT ( v, "#,0.00" ) )
+			RETURN
+			    SWITCH (
+			        TRUE (),
+			        ISBLANK ( v ), BLANK (),
+			        u = "N trn", "₦" & FORMAT ( v, "#,0.00" ) & " trn",
+			        LEFT ( u, 1 ) = "%", n & u,
+			        n & " " & u
+			    )
+		displayFolder: 6 Display
+		lineageTag: 2eee8123-1c76-5b43-8bc1-b9ec2fff3cef
+
+	/// Claim B07 (docs/claims_register.csv).
+	measure 'KPI 2.4' = VAR v = [Revenue % of GDP, Nigeria] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "0.0" ) & "%" )
+		displayFolder: 6 Display
+		lineageTag: 5ccb2798-0e66-5aae-ba36-04df535adc93
+
+	measure 'Note 2.1' = "Budget Office revenue. IMF: " & FORMAT ( [IMF: interest to revenue, 2024], "0.0%" )
+		displayFolder: 6 Display
+		lineageTag: 2a22a750-dbdb-5758-8ce1-34051382a775
+
+	measure 'Note 2.2' = "Accountant-General revenue, 2024"
+		displayFolder: 6 Display
+		lineageTag: ed28078a-1e42-5700-b91b-d3a9521d3ad9
+
+	measure 'Note 2.4' = "General government, 2020-24 median"
+		displayFolder: 6 Display
+		lineageTag: 3bb5e0b2-a6d2-5570-bf96-a224d9708883
+
+	/// FGN retained revenue as booked by the Accountant-General (OAGF), nominal.
+	measure 'Accountant-General revenue (₦ trn)' = DIVIDE ( SUM ( fact_revenue_reconciliation[oagf_retained_revenue] ), 1000 )
+		formatString: #,0.0
+		displayFolder: 6 Display
+		lineageTag: 52b4616c-a53f-52ac-9131-d44ceb0048bd
+
+	/// 48.5% of net Federation Account revenue excluding VAT plus 15% of net VAT, rebuilt from CBN QSB Table B.1, nominal.
+	measure 'Statutory share, rebuilt (₦ trn)' = DIVIDE ( SUM ( fact_revenue_reconciliation[fgn_crf_share_48_5] ), 1000 )
+		formatString: #,0.0
+		displayFolder: 6 Display
+		lineageTag: 45bbc85d-3527-55a3-93fa-2a7d1c4c7e69
+
+	measure 'KPI 3.1' = VAR v = [Change in debt ratio, 2011-2025 (pp)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "+0.0;-0.0;0.0" ) & " pts" )
+		displayFolder: 6 Display
+		lineageTag: 9fd99bce-797a-54f2-96f3-8a3438f8ab61
+
+	measure 'Note 3.1' = "Percentage points of GDP"
+		displayFolder: 6 Display
+		lineageTag: cd239786-e925-55e9-a8d0-94912f0d1eca
+
+	measure 'KPI 3.2' = VAR v = [Interest, 2011-2025 (pp)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "+0.0;-0.0;0.0" ) & " pts" )
+		displayFolder: 6 Display
+		lineageTag: 73f9cb35-e586-53b8-9eae-a2a8bc476b8c
+
+	measure 'Note 3.2' = "Interest on the debt"
+		displayFolder: 6 Display
+		lineageTag: 91c507e9-2421-590e-a916-e30e744cc9ae
+
+	measure 'KPI 3.3' = VAR v = [Depreciation, 2011-2025 (pp)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "+0.0;-0.0;0.0" ) & " pts" )
+		displayFolder: 6 Display
+		lineageTag: 5fa1b3aa-c51f-5413-8abe-574ef609ffe5
+
+	measure 'Note 3.3' = [Card note: depreciation]
+		displayFolder: 6 Display
+		lineageTag: dfaf1d6d-fc53-5b1c-aee8-ffcdccc7b43e
+
+	measure 'KPI 3.4' = VAR v = [Inflation, 2011-2025 (pp)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "+0.0;-0.0;0.0" ) & " pts" )
+		displayFolder: 6 Display
+		lineageTag: f533f8b5-473a-592f-9dc6-a7cc7070adf0
+
+	measure 'Note 3.4' = "Inflation shrinks the ratio"
+		displayFolder: 6 Display
+		lineageTag: 2e3c9b38-7ded-54fa-93a1-8b2fc6b45c74
+
+	/// Claim M01 (docs/claims_register.csv).
+	measure 'KPI 4.1' = VAR v = [Largest wage erosion before a rise (%)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "0" ) & "%" )
+		displayFolder: 6 Display
+		lineageTag: ab904b4d-14f9-5856-993a-8f0f53559f3f
+
+	/// Claim M02 (docs/claims_register.csv).
+	measure 'KPI 4.2' = VAR v = [Smallest wage erosion before a rise (%)] RETURN IF ( ISBLANK ( v ), BLANK (), FORMAT ( v, "0" ) & "%" )
+		displayFolder: 6 Display
+		lineageTag: 17076d00-948d-582a-a82f-5c3370ee417e
+
+	measure 'Note 4.1' = "Real value lost before the floor rose"
+		displayFolder: 6 Display
+		lineageTag: fefc2ee1-4e11-5b9c-8ccc-142dac037280
+
+	measure 'Note 4.2' = "The mildest loss across the floors"
+		displayFolder: 6 Display
+		lineageTag: ff674142-6d11-5eb4-8f53-b37fe8cfcbfd
+
+	measure 'Note 4.3' = "Cumulative over 12 months"
+		displayFolder: 6 Display
+		lineageTag: 066b0a44-4050-5edd-b692-6a48ccadcb83
+
+	measure 'Tests run' = COUNTROWS ( fact_tests )
+		formatString: 0
+		displayFolder: 6 Display
+		lineageTag: 7b80f488-9737-5011-9ffd-9f74210c7292
+
+	measure 'Hypotheses registered' = COUNTROWS ( dim_hypothesis )
+		formatString: 0
+		displayFolder: 6 Display
+		lineageTag: ffed35c5-dba9-5ad4-9818-cf135738b31a
+
+	measure 'KPI 5.1' = IF ( ISBLANK ( [Claims] ), BLANK (), FORMAT ( [Claims passing] + 0, "0" ) & " of " & FORMAT ( [Claims], "0" ) )
+		displayFolder: 6 Display
+		lineageTag: df56f5fd-2e8d-52ff-9ea3-939e2a68ae3d
+
+	measure 'Note 5.2' = IF ( ISBLANK ( [Tests run] ), BLANK (), FORMAT ( [Primary tests] + 0, "0" ) & " primary, " & FORMAT ( [Tests run] - [Primary tests], "0" ) & " supporting" )
+		displayFolder: 6 Display
+		lineageTag: 3f9acb1d-de2b-5773-a8bb-332593cea2da
+
+	measure 'Note 5.3' = "Listed in the source register"
+		displayFolder: 6 Display
+		lineageTag: f0c7f97d-076b-5927-a3be-df497e9a746b
+
+	measure 'Note 5.4' = "Set out in the pre-analysis note"
+		displayFolder: 6 Display
+		lineageTag: cf260833-ec34-5891-86b7-c68e12c4dbd9
+
+	column Dummy
+		dataType: string
+		isHidden
+		lineageTag: 7e6771ed-4882-5775-8911-adeb4c40369f
+		summarizeBy: none
+		sourceColumn: Dummy
+
+		annotation SummarizationSetBy = User
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table ( type table [Dummy = text], {} )
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

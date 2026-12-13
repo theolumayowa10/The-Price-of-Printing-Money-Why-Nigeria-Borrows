@@ -1,0 +1,4 @@
+measure_id,Label,Short,Source,IsDefault,Sort,Description,Picker
+narrow,Accountant-General (narrow),Narrow,OAGF FGN retained revenue via CBN QSB Table B.2,0,2,Cash retained by the FGN as booked by the Accountant-General. In 2024 it is N2.4 trn below the FGN's statutory Federation Account share.,Accountant-General
+wide,Budget Office (wide),Wide,Budget Office implementation reports: FGN retained revenue excl. GOEs,1,1,"Federal shares of oil and non-oil revenue plus independent revenue, grants, draw-downs and recoveries. The IMF's 2024 figure uses this coverage.",Budget Office
+widest,Budget Office incl. GOEs (widest),Widest,Budget Office aggregate revenue including government-owned enterprises,0,3,The wide figure plus the revenue of government-owned enterprises.,Budget Office + GOEs

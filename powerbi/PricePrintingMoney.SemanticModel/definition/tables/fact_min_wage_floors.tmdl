@@ -1,0 +1,114 @@
+/// Each legal wage floor: start, end and erosion (H6)
+table fact_min_wage_floors
+	lineageTag: bb296d55-b93d-59e9-bf2e-036522f80e0d
+
+	column instrument
+		dataType: string
+		lineageTag: 3eb15489-b58e-50d8-80da-6e338455972f
+		summarizeBy: none
+		sourceColumn: instrument
+
+		annotation SummarizationSetBy = User
+
+	column effective_month
+		dataType: string
+		lineageTag: 1d4af2f0-743b-5a29-b70c-369375ce4c12
+		summarizeBy: none
+		sourceColumn: effective_month
+
+		annotation SummarizationSetBy = User
+
+	column nominal_ngn
+		dataType: int64
+		formatString: 0
+		lineageTag: b9303cad-d1aa-54d6-b2f1-086fa1752859
+		summarizeBy: none
+		sourceColumn: nominal_ngn
+
+		annotation SummarizationSetBy = User
+
+	column nominal_rise_pct
+		dataType: double
+		lineageTag: c3a8354d-d313-5efa-8164-e33e6fefb4af
+		summarizeBy: none
+		sourceColumn: nominal_rise_pct
+
+		annotation SummarizationSetBy = User
+
+	column real_at_start_2024ngn
+		dataType: double
+		lineageTag: 85261354-b090-5c56-afd9-700561f27a30
+		summarizeBy: none
+		sourceColumn: real_at_start_2024ngn
+
+		annotation SummarizationSetBy = User
+
+	column last_month
+		dataType: string
+		lineageTag: 43c14b5d-831c-5423-adf0-8c48672e56cf
+		summarizeBy: none
+		sourceColumn: last_month
+
+		annotation SummarizationSetBy = User
+
+	column real_at_last_2024ngn
+		dataType: double
+		lineageTag: d47a5f0e-f538-5f50-9aee-2dcb7a73bef2
+		summarizeBy: none
+		sourceColumn: real_at_last_2024ngn
+
+		annotation SummarizationSetBy = User
+
+	column erosion_to_last_pct
+		dataType: double
+		lineageTag: 6181eee8-ae03-5a9f-9e3b-6e14b9a5f04e
+		summarizeBy: none
+		sourceColumn: erosion_to_last_pct
+
+		annotation SummarizationSetBy = User
+
+	column trough_month
+		dataType: string
+		lineageTag: 21994f80-0e54-592f-84be-ae57263744a4
+		summarizeBy: none
+		sourceColumn: trough_month
+
+		annotation SummarizationSetBy = User
+
+	column real_at_trough_2024ngn
+		dataType: double
+		lineageTag: 6511bc26-b37f-5e9c-883c-e98d57cfbd23
+		summarizeBy: none
+		sourceColumn: real_at_trough_2024ngn
+
+		annotation SummarizationSetBy = User
+
+	column usd_at_start
+		dataType: double
+		lineageTag: 91511297-3c6f-556f-8421-3e239ba5de50
+		summarizeBy: none
+		sourceColumn: usd_at_start
+
+		annotation SummarizationSetBy = User
+
+	column usd_at_last
+		dataType: double
+		lineageTag: 9698875b-869c-52d6-9474-9009bb30c488
+		summarizeBy: none
+		sourceColumn: usd_at_last
+
+		annotation SummarizationSetBy = User
+
+	partition fact_min_wage_floors = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_min_wage_floors.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"nominal_ngn", "nominal_rise_pct", "real_at_start_2024ngn", "real_at_last_2024ngn", "erosion_to_last_pct", "real_at_trough_2024ngn", "usd_at_start", "usd_at_last"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"instrument", type text}, {"effective_month", type text}, {"nominal_ngn", Int64.Type}, {"nominal_rise_pct", type number}, {"real_at_start_2024ngn", type number}, {"last_month", type text}, {"real_at_last_2024ngn", type number}, {"erosion_to_last_pct", type number}, {"trough_month", type text}, {"real_at_trough_2024ngn", type number}, {"usd_at_start", type number}, {"usd_at_last", type number}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

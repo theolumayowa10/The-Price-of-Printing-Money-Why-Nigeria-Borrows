@@ -1,0 +1,387 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "chart_claims",
+  "position": {
+    "x": 754.7,
+    "y": 549.3,
+    "z": 1060,
+    "height": 102.7,
+    "width": 469.3,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_calendar"
+                    }
+                  },
+                  "Property": "MonthStart"
+                }
+              },
+              "queryRef": "dim_calendar.MonthStart",
+              "nativeQueryRef": "month",
+              "displayName": "month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "CBN claims on government (₦ trn)"
+                }
+              },
+              "queryRef": "_Measures.CBN claims on government (₦ trn)",
+              "nativeQueryRef": "claims",
+              "displayName": "claims"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Ways and Means (₦ trn)"
+                }
+              },
+              "queryRef": "_Measures.Ways and Means (₦ trn)",
+              "nativeQueryRef": "wm",
+              "displayName": "wm"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"data\": {\n    \"name\": \"dataset\"\n  },\n  \"transform\": [\n    {\n      \"calculate\": \"toDate(datum.month)\",\n      \"as\": \"t\"\n    }\n  ],\n  \"encoding\": {\n    \"x\": {\n      \"field\": \"t\",\n      \"type\": \"temporal\",\n      \"title\": null,\n      \"scale\": {\n        \"range\": [\n          0,\n          {\n            \"expr\": \"width - 92\"\n          }\n        ]\n      },\n      \"axis\": {\n        \"format\": \"%Y\",\n        \"tickCount\": {\n          \"interval\": \"year\",\n          \"step\": 1\n        },\n        \"labelAlign\": \"left\",\n        \"labelPadding\": 6,\n        \"grid\": true,\n        \"gridDash\": [],\n        \"gridColor\": \"#E7E9E8\"\n      }\n    }\n  },\n  \"layer\": [\n    {\n      \"transform\": [\n        {\n          \"aggregate\": [\n            {\n              \"op\": \"count\",\n              \"as\": \"n\"\n            }\n          ]\n        },\n        {\n          \"calculate\": \"datetime(2023, 3, 1)\",\n          \"as\": \"a\"\n        },\n        {\n          \"calculate\": \"datetime(2023, 5, 30)\",\n          \"as\": \"b\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"rect\",\n        \"color\": \"#E4EDE9\",\n        \"opacity\": 0.9\n      },\n      \"encoding\": {\n        \"x\": {\n          \"field\": \"a\",\n          \"type\": \"temporal\"\n        },\n        \"x2\": {\n          \"field\": \"b\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"aggregate\": [\n            {\n              \"op\": \"count\",\n              \"as\": \"n\"\n            }\n          ]\n        },\n        {\n          \"calculate\": \"datetime(2023, 3, 1)\",\n          \"as\": \"a\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 2,\n        \"fontSize\": 8,\n        \"color\": \"#016030\",\n        \"fontWeight\": 600,\n        \"align\": \"right\",\n        \"baseline\": \"top\",\n        \"font\": \"Segoe UI\",\n        \"dx\": -4\n      },\n      \"encoding\": {\n        \"x\": {\n          \"field\": \"a\",\n          \"type\": \"temporal\"\n        },\n        \"text\": {\n          \"value\": \"Securitised, Q2 2023\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"isValid(datum.claims)\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"line\",\n        \"color\": \"#060606\",\n        \"strokeWidth\": 1.8\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"claims\",\n          \"type\": \"quantitative\",\n          \"title\": null,\n          \"scale\": {\n            \"zero\": true,\n            \"nice\": true\n          },\n          \"axis\": {\n            \"grid\": true,\n            \"tickCount\": 4,\n            \"format\": \",.0f\",\n            \"labelPadding\": 8\n          }\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"isValid(datum.wm)\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"line\",\n        \"color\": \"#016030\",\n        \"strokeWidth\": 2.4,\n        \"point\": {\n          \"filled\": true,\n          \"size\": 22,\n          \"color\": \"#016030\"\n        }\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"wm\",\n          \"type\": \"quantitative\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"isValid(datum.claims)\"\n        },\n        {\n          \"joinaggregate\": [\n            {\n              \"op\": \"max\",\n              \"field\": \"t\",\n              \"as\": \"tl\"\n            }\n          ]\n        },\n        {\n          \"filter\": \"datum.t == datum.tl\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 9,\n        \"color\": \"#060606\",\n        \"fontWeight\": 700,\n        \"align\": \"left\",\n        \"baseline\": \"middle\",\n        \"font\": \"Segoe UI\",\n        \"dx\": 8\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"claims\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"value\": \"CBN claims on\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"isValid(datum.claims)\"\n        },\n        {\n          \"joinaggregate\": [\n            {\n              \"op\": \"max\",\n              \"field\": \"t\",\n              \"as\": \"tl\"\n            }\n          ]\n        },\n        {\n          \"filter\": \"datum.t == datum.tl\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 9,\n        \"color\": \"#060606\",\n        \"fontWeight\": 700,\n        \"align\": \"left\",\n        \"baseline\": \"middle\",\n        \"font\": \"Segoe UI\",\n        \"dx\": 8,\n        \"dy\": 11\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"claims\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"value\": \"government\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"isValid(datum.wm)\"\n        },\n        {\n          \"joinaggregate\": [\n            {\n              \"op\": \"max\",\n              \"field\": \"t\",\n              \"as\": \"tl\"\n            }\n          ]\n        },\n        {\n          \"filter\": \"datum.t == datum.tl\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 9,\n        \"color\": \"#016030\",\n        \"fontWeight\": 700,\n        \"align\": \"left\",\n        \"baseline\": \"middle\",\n        \"font\": \"Segoe UI\",\n        \"dx\": 8\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"wm\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"value\": \"Ways and Means\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"isValid(datum.claims) || isValid(datum.wm)\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"rule\",\n        \"opacity\": 0,\n        \"strokeWidth\": 8\n      },\n      \"encoding\": {\n        \"tooltip\": [\n          {\n            \"field\": \"t\",\n            \"type\": \"temporal\",\n            \"title\": \"Month-end\",\n            \"format\": \"%b %Y\"\n          },\n          {\n            \"field\": \"claims\",\n            \"title\": \"CBN claims on government (₦ trn)\",\n            \"format\": \",.1f\"\n          },\n          {\n            \"field\": \"wm\",\n            \"title\": \"Ways and Means (₦ trn)\",\n            \"format\": \",.1f\"\n          }\n        ]\n      }\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"font\": \"Segoe UI\",\n  \"padding\": 0,\n  \"view\": {\n    \"stroke\": null\n  },\n  \"axis\": {\n    \"labelFont\": \"Segoe UI\",\n    \"labelFontSize\": 9,\n    \"labelColor\": \"#68766F\",\n    \"labelPadding\": 6,\n    \"titleFont\": \"Segoe UI\",\n    \"titleFontSize\": 9,\n    \"titleColor\": \"#68766F\",\n    \"titleFontWeight\": \"normal\",\n    \"domain\": false,\n    \"ticks\": false,\n    \"grid\": false,\n    \"gridColor\": \"#DADEDC\",\n    \"gridDash\": [\n      2,\n      3\n    ],\n    \"gridWidth\": 0.8\n  },\n  \"axisX\": {\n    \"labelFlush\": false\n  },\n  \"text\": {\n    \"font\": \"Segoe UI\",\n    \"fontSize\": 9,\n    \"color\": \"#060606\"\n  },\n  \"line\": {\n    \"strokeCap\": \"round\",\n    \"strokeJoin\": \"round\"\n  },\n  \"legend\": {\n    \"disable\": true\n  },\n  \"point\": {\n    \"filled\": true,\n    \"opacity\": 1\n  }\n}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'6.4.3'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "stateManagement": [
+        {
+          "properties": {
+            "viewportHeight": {
+              "expr": {
+                "Literal": {
+                  "Value": "103D"
+                }
+              }
+            },
+            "viewportWidth": {
+              "expr": {
+                "Literal": {
+                  "Value": "469D"
+                }
+              }
+            },
+            "supportFieldConfiguration": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"month\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":false,\"formatted\":false,\"names\":false},\"claims\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false},\"wm\":{\"highlight\":false,\"highlightStatus\":false,\"highlightComparator\":false,\"format\":true,\"formatted\":true,\"names\":false}}'"
+                }
+              }
+            },
+            "denebMetaVersion": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2'"
+                }
+              }
+            },
+            "consolidateFieldParameters": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "developer": [
+        {
+          "properties": {
+            "version": {
+              "expr": {
+                "Literal": {
+                  "Value": "'2.0.1.0'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f_chart_claims_0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_calendar"
+              }
+            },
+            "Property": "Year"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "dim_calendar",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "Year"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2021L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2022L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2023L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2024L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2025L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2026L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

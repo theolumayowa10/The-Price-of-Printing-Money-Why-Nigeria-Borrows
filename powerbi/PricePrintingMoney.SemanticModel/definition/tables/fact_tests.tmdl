@@ -1,0 +1,148 @@
+/// Phase 4 tests: 26 specifications, 6 primary
+table fact_tests
+	lineageTag: 295746db-f4c7-5c3c-8292-0ff1864f93f6
+
+	column test_id
+		dataType: string
+		lineageTag: e61769a9-9e6e-588e-8371-6e21e7b91e22
+		summarizeBy: none
+		sourceColumn: test_id
+
+		annotation SummarizationSetBy = User
+
+	column hypothesis
+		dataType: string
+		isHidden
+		lineageTag: 973a8d2d-8105-5c03-bf2d-7180000b1e25
+		summarizeBy: none
+		sourceColumn: hypothesis
+
+		annotation SummarizationSetBy = User
+
+	column specification
+		dataType: string
+		lineageTag: 65892f6a-5e87-5e01-ab16-8d36d15be1e6
+		summarizeBy: none
+		sourceColumn: specification
+
+		annotation SummarizationSetBy = User
+
+	column sample
+		dataType: string
+		lineageTag: 84e023be-a297-55d9-a6fb-bb4771728e08
+		summarizeBy: none
+		sourceColumn: sample
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: 66064cbd-db2b-54af-ae5f-df25cd98c6bf
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column horizon
+		dataType: double
+		lineageTag: c83185c6-05c2-52e7-819b-37dce36150df
+		summarizeBy: none
+		sourceColumn: horizon
+
+		annotation SummarizationSetBy = User
+
+	column estimate
+		dataType: double
+		lineageTag: 58ec8bca-d777-59dc-8b24-0ced2723c005
+		summarizeBy: none
+		sourceColumn: estimate
+
+		annotation SummarizationSetBy = User
+
+	column se
+		dataType: double
+		lineageTag: a8090468-15f5-5c9f-98d9-d18f35b7ff0e
+		summarizeBy: none
+		sourceColumn: se
+
+		annotation SummarizationSetBy = User
+
+	column ci90_low
+		dataType: double
+		lineageTag: b3ef72dd-3cc6-5ce8-be5e-3298af1f5cdf
+		summarizeBy: none
+		sourceColumn: ci90_low
+
+		annotation SummarizationSetBy = User
+
+	column ci90_high
+		dataType: double
+		lineageTag: d968b077-4900-552a-acc5-89d2d5d8a0ec
+		summarizeBy: none
+		sourceColumn: ci90_high
+
+		annotation SummarizationSetBy = User
+
+	column ci95_low
+		dataType: double
+		lineageTag: 7f83d5e7-3b22-5e6e-a362-184b29d4c123
+		summarizeBy: none
+		sourceColumn: ci95_low
+
+		annotation SummarizationSetBy = User
+
+	column ci95_high
+		dataType: double
+		lineageTag: 5055162c-7e87-5b6b-844a-365330b8c22f
+		summarizeBy: none
+		sourceColumn: ci95_high
+
+		annotation SummarizationSetBy = User
+
+	column p_value
+		dataType: double
+		lineageTag: f4cf2c08-543c-5d3a-b42c-312419554181
+		summarizeBy: none
+		sourceColumn: p_value
+
+		annotation SummarizationSetBy = User
+
+	column primary
+		dataType: int64
+		formatString: 0
+		lineageTag: aba27add-8e6a-5d7c-b244-14ac8edf41ed
+		summarizeBy: none
+		sourceColumn: primary
+
+		annotation SummarizationSetBy = User
+
+	column note
+		dataType: string
+		lineageTag: a7e6c81f-341f-566e-b42c-2937c41ce64d
+		summarizeBy: none
+		sourceColumn: note
+
+		annotation SummarizationSetBy = User
+
+	column holm_p_family
+		dataType: double
+		lineageTag: b00e12e6-0c2f-5254-a552-e8d60666a596
+		summarizeBy: none
+		sourceColumn: holm_p_family
+
+		annotation SummarizationSetBy = User
+
+	partition fact_tests = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_tests.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"n", "horizon", "estimate", "se", "ci90_low", "ci90_high", "ci95_low", "ci95_high", "p_value", "primary", "holm_p_family"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"test_id", type text}, {"hypothesis", type text}, {"specification", type text}, {"sample", type text}, {"n", Int64.Type}, {"horizon", type number}, {"estimate", type number}, {"se", type number}, {"ci90_low", type number}, {"ci90_high", type number}, {"ci95_low", type number}, {"ci95_high", type number}, {"p_value", type number}, {"primary", Int64.Type}, {"note", type text}, {"holm_p_family", type number}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

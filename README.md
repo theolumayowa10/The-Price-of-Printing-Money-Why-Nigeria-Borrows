@@ -21,6 +21,7 @@ Why would a country that can print money borrow instead? Nigeria did both. By th
 ## Repository
 | Path | Contents |
 |---|---|
+| `powerbi/` | Final Power BI project (PBIP): 49 Deneb visuals, semantic model and the report data tables |
 | `src/` | Python pipeline: acquisition checks, cleaning, analysis, tests and claim verification |
 | `data/` | Raw source files with a manifest, and the clean and analytical tables |
 | `config/` | Country list, indicators and minimum wage law inputs |
@@ -33,5 +34,8 @@ pip install -r requirements.txt
 ```
 Needs Python 3.11+ and `pdftotext` (poppler).
 
+## Open the report
+Open `powerbi/PricePrintingMoney.pbip` in Power BI Desktop, set the `DataFolder` parameter (Transform data > Manage parameters) to your local `powerbi/data/` folder, ending with a backslash, then refresh.
+
 ## Version note
-This is the analysis pipeline as of Phase 4, and its claims register (`docs/claims_register.csv`) covers 71 claims. The final report has 75 claims, listed in `docs/claims_register_final_report.csv`. The final Power BI project is not in this repository yet, so these scripts do not reproduce every number in the final report.
+The Power BI project in `powerbi/` is the final report, with its 75 claims listed in `docs/claims_register_final_report.csv`. The Python pipeline in `src/` is the Phase 4 version and its register (`docs/claims_register.csv`) covers 71 claims, so it does not reproduce every number in the final report.

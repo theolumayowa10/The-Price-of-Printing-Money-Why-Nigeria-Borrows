@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "p5_evidence_and_methods",
+  "displayName": "5. Evidence & methods",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'bg_p5.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "bg_p5.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#E1ECE6'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "slicer_table",
+      "target": "kpi1_value",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi1_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi2_value",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi2_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi3_value",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi3_note",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi4_value",
+      "type": "NoFilter"
+    },
+    {
+      "source": "slicer_table",
+      "target": "kpi4_note",
+      "type": "NoFilter"
+    }
+  ]
+}

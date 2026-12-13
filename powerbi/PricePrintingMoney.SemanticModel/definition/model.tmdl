@@ -1,0 +1,47 @@
+model Model
+	culture: en-GB
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-GB
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","_Measures","dim_calendar","dim_year","dim_period","dim_revenue_measure","dim_country","dim_peer_measure","dim_component","dim_tier","dim_hypothesis","dim_source","fact_monthly","fact_wm_balance","fact_wm_cap","fact_fiscal","fact_debt_dynamics","fact_debt_level","fact_peers","fact_panel_annual","fact_min_wage","fact_min_wage_floors","fact_tests","fact_irf","fact_h9_bins","fact_h10_regimes","fact_borrowing_uses","fact_revenue_reconciliation","fact_claims","fact_key_facts"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _Measures
+ref table dim_calendar
+ref table dim_year
+ref table dim_period
+ref table dim_revenue_measure
+ref table dim_country
+ref table dim_peer_measure
+ref table dim_component
+ref table dim_tier
+ref table dim_hypothesis
+ref table dim_source
+ref table fact_monthly
+ref table fact_wm_balance
+ref table fact_wm_cap
+ref table fact_fiscal
+ref table fact_debt_dynamics
+ref table fact_debt_level
+ref table fact_peers
+ref table fact_panel_annual
+ref table fact_min_wage
+ref table fact_min_wage_floors
+ref table fact_tests
+ref table fact_irf
+ref table fact_h9_bins
+ref table fact_h10_regimes
+ref table fact_borrowing_uses
+ref table fact_revenue_reconciliation
+ref table fact_claims
+ref table fact_key_facts
+
+ref cultureInfo en-GB
+

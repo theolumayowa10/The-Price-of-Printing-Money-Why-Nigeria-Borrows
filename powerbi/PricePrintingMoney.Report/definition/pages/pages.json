@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.1.0/schema.json",
+  "pageOrder": [
+    "p1_nigeria_did_both",
+    "p2_the_revenue_gap",
+    "p3_what_moved_the_debt",
+    "p4_the_price_of_printing",
+    "p5_evidence_and_methods"
+  ],
+  "activePageName": "p5_evidence_and_methods"
+}

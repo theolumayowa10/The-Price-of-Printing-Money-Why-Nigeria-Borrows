@@ -1,0 +1,66 @@
+/// CBN Ways and Means balance at quarter- and year-ends
+table fact_wm_balance
+	lineageTag: 7e7933b5-eedf-5415-bd08-234d24994012
+
+	column AsAt
+		dataType: string
+		lineageTag: 43356dca-a9b8-5912-9565-0b9a064abfbf
+		summarizeBy: none
+		sourceColumn: AsAt
+
+		annotation SummarizationSetBy = User
+
+	column MonthKey
+		dataType: string
+		isHidden
+		lineageTag: ffd516c0-c090-5f54-8c3d-871af9d50fab
+		summarizeBy: none
+		sourceColumn: MonthKey
+
+		annotation SummarizationSetBy = User
+
+	column WaysAndMeans_bn
+		dataType: double
+		lineageTag: 8fcb603d-1cdb-5f4b-8c34-d5ecd3771ffe
+		summarizeBy: none
+		sourceColumn: WaysAndMeans_bn
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: 316207d2-2323-5fe2-96ef-18aa7e6b5c16
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	column Frequency
+		dataType: string
+		lineageTag: 76bd362f-f6e6-57fe-af54-bef82a97a4e6
+		summarizeBy: none
+		sourceColumn: Frequency
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: 94a2bb8c-9649-5423-8e6d-f0a1f4386d6c
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	partition fact_wm_balance = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_wm_balance.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"WaysAndMeans_bn"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"AsAt", type text}, {"MonthKey", type text}, {"WaysAndMeans_bn", type number}, {"Status", type text}, {"Frequency", type text}, {"Source", type text}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

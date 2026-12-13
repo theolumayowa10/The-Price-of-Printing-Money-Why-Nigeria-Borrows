@@ -1,0 +1,7 @@
+component_id,Component,Sort,UsualSign
+primary_deficit,Primary deficit,1,1
+interest,Interest,2,1
+fx_revaluation,Naira depreciation,3,1
+real_growth,Real growth,4,-1
+inflation,Inflation,5,-1
+residual,Residual,6,0

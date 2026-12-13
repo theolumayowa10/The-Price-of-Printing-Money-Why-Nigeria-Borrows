@@ -1,0 +1,87 @@
+/// The three published FGN revenue figures; never spliced
+table dim_revenue_measure
+	lineageTag: 2ca09e63-7f17-528e-8c10-789285e07f87
+
+	column measure_id
+		dataType: string
+		lineageTag: f74b5cc2-3748-58d0-8a59-79b053f8144f
+		summarizeBy: none
+		sourceColumn: measure_id
+
+		annotation SummarizationSetBy = User
+
+	column Label
+		dataType: string
+		lineageTag: 0752635f-62af-5dc1-8e22-b923b4b10952
+		summarizeBy: none
+		sourceColumn: Label
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column Short
+		dataType: string
+		lineageTag: 1162feba-2c00-5e3f-ab97-9a5664f21085
+		summarizeBy: none
+		sourceColumn: Short
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column Source
+		dataType: string
+		lineageTag: 650cdf6a-469b-5999-b393-a6827a1dc100
+		summarizeBy: none
+		sourceColumn: Source
+
+		annotation SummarizationSetBy = User
+
+	column IsDefault
+		dataType: int64
+		formatString: 0
+		lineageTag: 47d99c0d-9bc8-5327-9b54-e27e2dad22ed
+		summarizeBy: none
+		sourceColumn: IsDefault
+
+		annotation SummarizationSetBy = User
+
+	column Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 31086d62-9c83-551e-ac13-ba13fcc67084
+		summarizeBy: none
+		sourceColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column Description
+		dataType: string
+		lineageTag: 77cfad83-c587-5e05-a413-08962792bb0f
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = User
+
+	column Picker
+		dataType: string
+		lineageTag: 63d3cb3e-17e9-594c-9237-3b91e0e989d9
+		summarizeBy: none
+		sourceColumn: Picker
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	partition dim_revenue_measure = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_revenue_measure.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"IsDefault", "Sort"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"measure_id", type text}, {"Label", type text}, {"Short", type text}, {"Source", type text}, {"IsDefault", Int64.Type}, {"Sort", Int64.Type}, {"Description", type text}, {"Picker", type text}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

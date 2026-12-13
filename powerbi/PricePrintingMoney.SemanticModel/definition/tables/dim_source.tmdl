@@ -1,0 +1,65 @@
+/// Source register S01-S27
+table dim_source
+	lineageTag: f629fa9c-d23e-5fd8-b13b-1c4137d70ab1
+
+	column source_id
+		dataType: string
+		lineageTag: e9a28d60-da3e-53e0-84b9-891b16194428
+		summarizeBy: none
+		sourceColumn: source_id
+
+		annotation SummarizationSetBy = User
+
+	column publisher
+		dataType: string
+		lineageTag: a3fc2e9e-96dd-5247-8755-047653ca2472
+		summarizeBy: none
+		sourceColumn: publisher
+
+		annotation SummarizationSetBy = User
+
+	column dataset
+		dataType: string
+		lineageTag: 9d03658a-39f6-5f0d-b403-b979aa139392
+		summarizeBy: none
+		sourceColumn: dataset
+
+		annotation SummarizationSetBy = User
+
+	column url
+		dataType: string
+		lineageTag: bcab2a4b-9033-5d58-a501-c94372f2ca91
+		summarizeBy: none
+		sourceColumn: url
+
+		annotation SummarizationSetBy = User
+
+	column status
+		dataType: string
+		lineageTag: 4dabc29a-d244-504b-acc4-3e93b17a357f
+		summarizeBy: none
+		sourceColumn: status
+
+		annotation SummarizationSetBy = User
+
+	column notes
+		dataType: string
+		lineageTag: f079bb5c-5a3c-52bd-a4f7-62be53e24c56
+		summarizeBy: none
+		sourceColumn: notes
+
+		annotation SummarizationSetBy = User
+
+	partition dim_source = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_source.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"source_id", type text}, {"publisher", type text}, {"dataset", type text}, {"url", type text}, {"status", type text}, {"notes", type text}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

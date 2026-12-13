@@ -1,0 +1,70 @@
+/// Panel countries and their registered regime groups
+table dim_country
+	lineageTag: 04356838-29bd-505d-84f3-c9e92248621a
+
+	column iso3
+		dataType: string
+		lineageTag: 48a3f32c-4f72-53cc-bb13-5c8106a4079a
+		summarizeBy: none
+		sourceColumn: iso3
+
+		annotation SummarizationSetBy = User
+
+	column Country
+		dataType: string
+		lineageTag: 22856015-5235-5726-a6a0-80b2dc8502b2
+		summarizeBy: none
+		sourceColumn: Country
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column RegimeGroup
+		dataType: string
+		lineageTag: bef7f3f6-e82a-57ef-b178-deca8ec61db9
+		summarizeBy: none
+		sourceColumn: RegimeGroup
+
+		annotation SummarizationSetBy = User
+
+	column IsCore
+		dataType: int64
+		formatString: 0
+		lineageTag: 470e51fa-ac58-53ac-912d-a180cd5c7d55
+		summarizeBy: none
+		sourceColumn: IsCore
+
+		annotation SummarizationSetBy = User
+
+	column IsNigeria
+		dataType: int64
+		formatString: 0
+		lineageTag: 02c11d01-3351-5a5e-9199-0c42cc91da10
+		summarizeBy: none
+		sourceColumn: IsNigeria
+
+		annotation SummarizationSetBy = User
+
+	column Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5c1059e0-2499-55ef-82f9-4e3cde774bac
+		summarizeBy: none
+		sourceColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	partition dim_country = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_country.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"IsCore", "IsNigeria", "Sort"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"iso3", type text}, {"Country", type text}, {"RegimeGroup", type text}, {"IsCore", Int64.Type}, {"IsNigeria", Int64.Type}, {"Sort", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

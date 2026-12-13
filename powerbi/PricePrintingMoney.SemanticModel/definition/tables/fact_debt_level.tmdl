@@ -1,0 +1,74 @@
+/// Debt level and annual change (H7)
+table fact_debt_level
+	lineageTag: ef0d3062-a71b-5be1-b34e-25f30289943b
+
+	column Year
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 9fbcc417-5a9b-5747-9989-9191bc06d9ba
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column DebtMeasure
+		dataType: string
+		lineageTag: 822dbf99-63de-56b7-a40c-ceaebf0f41c2
+		summarizeBy: none
+		sourceColumn: DebtMeasure
+
+		annotation SummarizationSetBy = User
+
+	column Debt_bn
+		dataType: double
+		lineageTag: e24d5651-6167-56dd-81a7-81aa578c984c
+		summarizeBy: none
+		sourceColumn: Debt_bn
+
+		annotation SummarizationSetBy = User
+
+	column DebtPctGDP
+		dataType: double
+		lineageTag: d74f2766-7f2b-5c19-96e5-4ec2a74e4923
+		summarizeBy: none
+		sourceColumn: DebtPctGDP
+
+		annotation SummarizationSetBy = User
+
+	column ChangePP
+		dataType: double
+		lineageTag: 031fde9f-6b1d-5694-9866-812ff5ad5fe9
+		summarizeBy: none
+		sourceColumn: ChangePP
+
+		annotation SummarizationSetBy = User
+
+	column ResidualFGNDeficitPP
+		dataType: double
+		lineageTag: 817d9df6-70f9-5828-9cca-99cdf13e81db
+		summarizeBy: none
+		sourceColumn: ResidualFGNDeficitPP
+
+		annotation SummarizationSetBy = User
+
+	column Status
+		dataType: string
+		lineageTag: e42b56d9-8793-5f5f-9247-9be63c41f0eb
+		summarizeBy: none
+		sourceColumn: Status
+
+		annotation SummarizationSetBy = User
+
+	partition fact_debt_level = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_debt_level.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Year", "Debt_bn", "DebtPctGDP", "ChangePP", "ResidualFGNDeficitPP"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"Year", Int64.Type}, {"DebtMeasure", type text}, {"Debt_bn", type number}, {"DebtPctGDP", type number}, {"ChangePP", type number}, {"ResidualFGNDeficitPP", type number}, {"Status", type text}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

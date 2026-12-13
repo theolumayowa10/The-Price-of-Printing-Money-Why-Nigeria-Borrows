@@ -1,0 +1,101 @@
+/// IMF WEO October 2026, general government, panel countries
+table fact_panel_annual
+	lineageTag: f673930e-4f05-54a6-b65b-228246e917f3
+
+	column iso3
+		dataType: string
+		isHidden
+		lineageTag: 01516870-af83-552d-8a85-a76283f53db7
+		summarizeBy: none
+		sourceColumn: iso3
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f38ec749-003a-5846-9f02-e0a6117beddd
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column FiscalObsType
+		dataType: string
+		lineageTag: bde409f4-d5ae-5341-b5ca-a5e3e17a31a1
+		summarizeBy: none
+		sourceColumn: FiscalObsType
+
+		annotation SummarizationSetBy = User
+
+	column RevenuePctGDP
+		dataType: double
+		lineageTag: 2e89d9c4-9ae2-53d2-b688-35f0b05d9910
+		summarizeBy: none
+		sourceColumn: RevenuePctGDP
+
+		annotation SummarizationSetBy = User
+
+	column DebtPctGDP
+		dataType: double
+		lineageTag: eaa3cefa-8ec5-51de-9812-125d58e0ada7
+		summarizeBy: none
+		sourceColumn: DebtPctGDP
+
+		annotation SummarizationSetBy = User
+
+	column NetInterestPctGDP
+		dataType: double
+		lineageTag: a2a81ef9-4c09-5e0f-b7d7-742253fbdb33
+		summarizeBy: none
+		sourceColumn: NetInterestPctGDP
+
+		annotation SummarizationSetBy = User
+
+	column NetInterestPctRevenue
+		dataType: double
+		lineageTag: b27b3320-2cdb-5415-8823-b320fea973b7
+		summarizeBy: none
+		sourceColumn: NetInterestPctRevenue
+
+		annotation SummarizationSetBy = User
+
+	column InflationPct
+		dataType: double
+		lineageTag: 0bf92bf9-db6c-5ebd-946e-ba7fd6ad6fd0
+		summarizeBy: none
+		sourceColumn: InflationPct
+
+		annotation SummarizationSetBy = User
+
+	column RealGrowthPct
+		dataType: double
+		lineageTag: ca030f2e-f5f0-550c-9da3-bbefde683bb5
+		summarizeBy: none
+		sourceColumn: RealGrowthPct
+
+		annotation SummarizationSetBy = User
+
+	column IsActual
+		dataType: int64
+		formatString: 0
+		lineageTag: ef5b396c-3b48-5a84-a117-5a432ddd45eb
+		summarizeBy: none
+		sourceColumn: IsActual
+
+		annotation SummarizationSetBy = User
+
+	partition fact_panel_annual = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_panel_annual.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Year", "RevenuePctGDP", "DebtPctGDP", "NetInterestPctGDP", "NetInterestPctRevenue", "InflationPct", "RealGrowthPct", "IsActual"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"iso3", type text}, {"Year", Int64.Type}, {"FiscalObsType", type text}, {"RevenuePctGDP", type number}, {"DebtPctGDP", type number}, {"NetInterestPctGDP", type number}, {"NetInterestPctRevenue", type number}, {"InflationPct", type number}, {"RealGrowthPct", type number}, {"IsActual", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

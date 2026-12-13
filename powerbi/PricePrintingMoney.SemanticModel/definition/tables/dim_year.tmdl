@@ -1,0 +1,54 @@
+/// Years 2000-2026; DebtPeriod groups the H7 sub-periods
+table dim_year
+	lineageTag: 5777d80e-9358-5812-a5d8-a1623fbc6374
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 0620807f-76b9-5f64-9e2a-768ef683ffcc
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column DebtPeriod
+		dataType: string
+		lineageTag: 59458fcb-7f69-5b65-9248-54752671a77a
+		summarizeBy: none
+		sourceColumn: DebtPeriod
+		sortByColumn: DebtPeriodSort
+
+		annotation SummarizationSetBy = User
+
+	column DebtPeriodSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b2f32247-8b4b-5874-a798-67bee0392a12
+		summarizeBy: none
+		sourceColumn: DebtPeriodSort
+
+		annotation SummarizationSetBy = User
+
+	column IsActualFiscal
+		dataType: int64
+		formatString: 0
+		lineageTag: 9927b28c-2d32-557e-85ac-4dac1938c2a3
+		summarizeBy: none
+		sourceColumn: IsActualFiscal
+
+		annotation SummarizationSetBy = User
+
+	partition dim_year = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_year.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Year", "DebtPeriodSort", "IsActualFiscal"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"Year", Int64.Type}, {"DebtPeriod", type text}, {"DebtPeriodSort", Int64.Type}, {"IsActualFiscal", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

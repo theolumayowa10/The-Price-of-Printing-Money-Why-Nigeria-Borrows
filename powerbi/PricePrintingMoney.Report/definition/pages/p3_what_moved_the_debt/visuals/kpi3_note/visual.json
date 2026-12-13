@@ -1,0 +1,219 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "kpi3_note",
+  "position": {
+    "x": 870.6,
+    "y": 180,
+    "z": 1055,
+    "height": 36,
+    "width": 96,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Depreciation, 2011-2025 (pp)"
+                }
+              },
+              "queryRef": "_Measures.Depreciation, 2011-2025 (pp)",
+              "nativeQueryRef": "all",
+              "displayName": "all"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Depreciation, 2023-2025 (pp)"
+                }
+              },
+              "queryRef": "_Measures.Depreciation, 2023-2025 (pp)",
+              "nativeQueryRef": "recent",
+              "displayName": "recent"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"data\": {\n    \"name\": \"dataset\"\n  },\n  \"layer\": [\n    {\n      \"transform\": [\n        {\n          \"calculate\": \"0\",\n          \"as\": \"_zero\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"rect\",\n        \"y\": 12,\n        \"y2\": 22,\n        \"color\": \"#B6D1C4\",\n        \"cornerRadius\": 2\n      },\n      \"encoding\": {\n        \"x\": {\n          \"field\": \"_zero\",\n          \"type\": \"quantitative\",\n          \"axis\": null,\n          \"scale\": {\n            \"zero\": true,\n            \"nice\": false,\n            \"range\": [\n              0,\n              {\n                \"expr\": \"width\"\n              }\n            ]\n          }\n        },\n        \"x2\": {\n          \"field\": \"all\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"calculate\": \"datum.all - datum.recent\",\n          \"as\": \"_a\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"rect\",\n        \"y\": 12,\n        \"y2\": 22,\n        \"color\": \"#016030\",\n        \"cornerRadius\": 2\n      },\n      \"encoding\": {\n        \"x\": {\n          \"field\": \"_a\",\n          \"type\": \"quantitative\"\n        },\n        \"x2\": {\n          \"field\": \"all\"\n        },\n        \"tooltip\": [\n          {\n            \"field\": \"all\",\n            \"title\": \"Naira, 2011-2025 (pts)\",\n            \"format\": \"+.1f\"\n          },\n          {\n            \"field\": \"recent\",\n            \"title\": \"of which 2023-2025 (pts)\",\n            \"format\": \"+.1f\"\n          }\n        ]\n      }\n    },\n    {\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": {\n          \"expr\": \"width\"\n        },\n        \"y\": 8,\n        \"fontSize\": 8,\n        \"color\": \"#016030\",\n        \"fontWeight\": 600,\n        \"align\": \"right\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\"\n      },\n      \"encoding\": {\n        \"text\": {\n          \"value\": \"2023–2025\"\n        }\n      }\n    },\n    {\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 32,\n        \"fontSize\": 8,\n        \"color\": \"#68766F\",\n        \"fontWeight\": 400,\n        \"align\": \"left\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\"\n      },\n      \"encoding\": {\n        \"text\": {\n          \"value\": \"earlier\"\n        }\n      }\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"font\": \"Segoe UI\",\n  \"padding\": 0,\n  \"view\": {\n    \"stroke\": null\n  },\n  \"axis\": {\n    \"labelFont\": \"Segoe UI\",\n    \"labelFontSize\": 9,\n    \"labelColor\": \"#68766F\",\n    \"labelPadding\": 6,\n    \"titleFont\": \"Segoe UI\",\n    \"titleFontSize\": 9,\n    \"titleColor\": \"#68766F\",\n    \"titleFontWeight\": \"normal\",\n    \"domain\": false,\n    \"ticks\": false,\n    \"grid\": false,\n    \"gridColor\": \"#DADEDC\",\n    \"gridDash\": [\n      2,\n      3\n    ],\n    \"gridWidth\": 0.8\n  },\n  \"axisX\": {\n    \"labelFlush\": false\n  },\n  \"text\": {\n    \"font\": \"Segoe UI\",\n    \"fontSize\": 9,\n    \"color\": \"#060606\"\n  },\n  \"line\": {\n    \"strokeCap\": \"round\",\n    \"strokeJoin\": \"round\"\n  },\n  \"legend\": {\n    \"disable\": true\n  },\n  \"point\": {\n    \"filled\": true,\n    \"opacity\": 1\n  }\n}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

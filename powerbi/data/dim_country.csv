@@ -1,0 +1,12 @@
+iso3,Country,RegimeGroup,IsCore,IsNigeria,Sort
+NGA,Nigeria,"Managed, then floated",1,1,1
+GHA,Ghana,Float with inflation targeting,1,0,2
+EGY,Egypt,"Managed, then floated",1,0,3
+KEN,Kenya,Float with inflation targeting,1,0,4
+ZAF,South Africa,Float with inflation targeting,1,0,5
+SEN,Senegal,Currency union,1,0,6
+ZMB,Zambia,Floating commodity exporter,1,0,7
+AGO,Angola,Floating commodity exporter,1,0,8
+CIV,Côte d'Ivoire,Currency union,0,0,9
+ETH,Ethiopia,"Managed, then floated",0,0,10
+ZWE,Zimbabwe,Case study (not grouped),0,0,11

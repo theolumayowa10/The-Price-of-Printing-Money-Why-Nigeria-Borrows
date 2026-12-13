@@ -1,0 +1,219 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "kpi2_note",
+  "position": {
+    "x": 612,
+    "y": 180,
+    "z": 1035,
+    "height": 36,
+    "width": 96,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Interest to revenue, 2024 narrow"
+                }
+              },
+              "queryRef": "_Measures.Interest to revenue, 2024 narrow",
+              "nativeQueryRef": "n",
+              "displayName": "n"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Interest to revenue, 2024 wide"
+                }
+              },
+              "queryRef": "_Measures.Interest to revenue, 2024 wide",
+              "nativeQueryRef": "w",
+              "displayName": "w"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"data\": {\n    \"name\": \"dataset\"\n  },\n  \"layer\": [\n    {\n      \"transform\": [\n        {\n          \"fold\": [\n            \"n\",\n            \"w\"\n          ],\n          \"as\": [\n            \"k\",\n            \"val\"\n          ]\n        },\n        {\n          \"calculate\": \"datum.k == ''n'' ? ''Accountant-General'' : ''Budget Office''\",\n          \"as\": \"lab\"\n        },\n        {\n          \"calculate\": \"datum.k == ''n'' ? 8 : 26\",\n          \"as\": \"ly\"\n        },\n        {\n          \"calculate\": \"datum.ly + 3\",\n          \"as\": \"by\"\n        },\n        {\n          \"calculate\": \"datum.ly + 8\",\n          \"as\": \"by2\"\n        },\n        {\n          \"calculate\": \"0\",\n          \"as\": \"_zero\"\n        }\n      ],\n      \"layer\": [\n        {\n          \"mark\": {\n            \"type\": \"rect\",\n            \"cornerRadius\": 1.5\n          },\n          \"encoding\": {\n            \"x\": {\n              \"field\": \"_zero\",\n              \"type\": \"quantitative\",\n              \"scale\": {\n                \"domain\": [\n                  0,\n                  1\n                ],\n                \"range\": [\n                  0,\n                  {\n                    \"expr\": \"width\"\n                  }\n                ]\n              },\n              \"axis\": null\n            },\n            \"x2\": {\n              \"field\": \"val\"\n            },\n            \"y\": {\n              \"field\": \"by\",\n              \"type\": \"quantitative\",\n              \"scale\": null\n            },\n            \"y2\": {\n              \"field\": \"by2\"\n            },\n            \"color\": {\n              \"condition\": {\n                \"test\": \"datum.k == ''n''\",\n                \"value\": \"#6BA286\"\n              },\n              \"value\": \"#FDFDFD\"\n            },\n            \"opacity\": {\n              \"condition\": {\n                \"test\": \"datum.k == ''n''\",\n                \"value\": 1\n              },\n              \"value\": 0.45\n            },\n            \"tooltip\": [\n              {\n                \"field\": \"lab\",\n                \"title\": \"Revenue measure\"\n              },\n              {\n                \"field\": \"val\",\n                \"title\": \"Interest ÷ revenue, 2024\",\n                \"format\": \".1%\"\n              }\n            ]\n          }\n        },\n        {\n          \"mark\": {\n            \"type\": \"text\",\n            \"x\": 0,\n            \"y\": 0,\n            \"fontSize\": 8,\n            \"color\": \"#A9A9A9\",\n            \"fontWeight\": 400,\n            \"align\": \"left\",\n            \"baseline\": \"alphabetic\",\n            \"font\": \"Segoe UI\"\n          },\n          \"encoding\": {\n            \"x\": {\n              \"value\": 0\n            },\n            \"y\": {\n              \"field\": \"ly\",\n              \"type\": \"quantitative\",\n              \"scale\": null\n            },\n            \"text\": {\n              \"field\": \"lab\"\n            }\n          }\n        },\n        {\n          \"transform\": [\n            {\n              \"calculate\": \"format(datum.val, ''.0%'')\",\n              \"as\": \"_l\"\n            }\n          ],\n          \"mark\": {\n            \"type\": \"text\",\n            \"x\": 0,\n            \"y\": 0,\n            \"fontSize\": 8,\n            \"color\": \"#FDFDFD\",\n            \"fontWeight\": 600,\n            \"align\": \"right\",\n            \"baseline\": \"alphabetic\",\n            \"font\": \"Segoe UI\"\n          },\n          \"encoding\": {\n            \"x\": {\n              \"value\": \"width\"\n            },\n            \"y\": {\n              \"field\": \"ly\",\n              \"type\": \"quantitative\",\n              \"scale\": null\n            },\n            \"text\": {\n              \"field\": \"_l\"\n            }\n          }\n        }\n      ]\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"font\": \"Segoe UI\",\n  \"padding\": 0,\n  \"view\": {\n    \"stroke\": null\n  },\n  \"axis\": {\n    \"labelFont\": \"Segoe UI\",\n    \"labelFontSize\": 9,\n    \"labelColor\": \"#68766F\",\n    \"labelPadding\": 6,\n    \"titleFont\": \"Segoe UI\",\n    \"titleFontSize\": 9,\n    \"titleColor\": \"#68766F\",\n    \"titleFontWeight\": \"normal\",\n    \"domain\": false,\n    \"ticks\": false,\n    \"grid\": false,\n    \"gridColor\": \"#DADEDC\",\n    \"gridDash\": [\n      2,\n      3\n    ],\n    \"gridWidth\": 0.8\n  },\n  \"axisX\": {\n    \"labelFlush\": false\n  },\n  \"text\": {\n    \"font\": \"Segoe UI\",\n    \"fontSize\": 9,\n    \"color\": \"#060606\"\n  },\n  \"line\": {\n    \"strokeCap\": \"round\",\n    \"strokeJoin\": \"round\"\n  },\n  \"legend\": {\n    \"disable\": true\n  },\n  \"point\": {\n    \"filled\": true,\n    \"opacity\": 1\n  }\n}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

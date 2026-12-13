@@ -1,0 +1,102 @@
+/// H9 growth by debt bin
+table fact_h9_bins
+	lineageTag: a8a7d6d5-5268-57f7-a146-95d57dfb3f50
+
+	column sample
+		dataType: string
+		lineageTag: 347c7161-3f53-5c2a-8e12-4c81d42bd734
+		summarizeBy: none
+		sourceColumn: sample
+
+		annotation SummarizationSetBy = User
+
+	column growth_measure
+		dataType: string
+		lineageTag: 628cbe34-d2f8-51ae-806c-b826f1056e15
+		summarizeBy: none
+		sourceColumn: growth_measure
+
+		annotation SummarizationSetBy = User
+
+	column debt_bin
+		dataType: string
+		lineageTag: 11d912b2-ca88-5a27-8b9e-426791390463
+		summarizeBy: none
+		sourceColumn: debt_bin
+		sortByColumn: BinSort
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: f57e0bf7-f00b-5a9f-8322-fd3406bd1550
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column countries
+		dataType: int64
+		formatString: 0
+		lineageTag: cd3a7bda-6a33-5174-a0d6-6e887de83da9
+		summarizeBy: none
+		sourceColumn: countries
+
+		annotation SummarizationSetBy = User
+
+	column mean
+		dataType: double
+		lineageTag: b93ed1f3-bb43-5f3d-8691-ba90d739d8e6
+		summarizeBy: none
+		sourceColumn: mean
+
+		annotation SummarizationSetBy = User
+
+	column median
+		dataType: double
+		lineageTag: 79d09645-c75a-5758-a0a6-13629495a45a
+		summarizeBy: none
+		sourceColumn: median
+
+		annotation SummarizationSetBy = User
+
+	column ci90_low
+		dataType: double
+		lineageTag: a7ca7ef3-15d1-5afb-9789-c56743e15fd3
+		summarizeBy: none
+		sourceColumn: ci90_low
+
+		annotation SummarizationSetBy = User
+
+	column ci90_high
+		dataType: double
+		lineageTag: 89d932a2-b996-549c-9db7-d23145f9c104
+		summarizeBy: none
+		sourceColumn: ci90_high
+
+		annotation SummarizationSetBy = User
+
+	column BinSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 286721c0-365d-5a71-90a5-cfc9e8438767
+		summarizeBy: none
+		sourceColumn: BinSort
+
+		annotation SummarizationSetBy = User
+
+	partition fact_h9_bins = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_h9_bins.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"n", "countries", "mean", "median", "ci90_low", "ci90_high", "BinSort"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"sample", type text}, {"growth_measure", type text}, {"debt_bin", type text}, {"n", Int64.Type}, {"countries", Int64.Type}, {"mean", type number}, {"median", type number}, {"ci90_low", type number}, {"ci90_high", type number}, {"BinSort", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

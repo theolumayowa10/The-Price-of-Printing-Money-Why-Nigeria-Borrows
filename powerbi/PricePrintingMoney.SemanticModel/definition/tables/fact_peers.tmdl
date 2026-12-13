@@ -1,0 +1,52 @@
+/// H8: core 8, median of 2020-2024 actuals
+table fact_peers
+	lineageTag: f89797ef-186e-5699-8631-d11e2e95cf27
+
+	column measure_id
+		dataType: string
+		isHidden
+		lineageTag: 07303f40-1dcb-588c-b929-c83c9d892313
+		summarizeBy: none
+		sourceColumn: measure_id
+
+		annotation SummarizationSetBy = User
+
+	column iso3
+		dataType: string
+		isHidden
+		lineageTag: c7957181-4f43-5d6a-8a94-57dfa8d3a792
+		summarizeBy: none
+		sourceColumn: iso3
+
+		annotation SummarizationSetBy = User
+
+	column Value
+		dataType: double
+		lineageTag: fae9fa3e-378c-5f64-bf51-e85262e527b1
+		summarizeBy: none
+		sourceColumn: Value
+
+		annotation SummarizationSetBy = User
+
+	column YearsOfData
+		dataType: int64
+		formatString: 0
+		lineageTag: 52bfd117-cda6-563c-bcaf-51fd05273a64
+		summarizeBy: none
+		sourceColumn: YearsOfData
+
+		annotation SummarizationSetBy = User
+
+	partition fact_peers = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_peers.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Value", "YearsOfData"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"measure_id", type text}, {"iso3", type text}, {"Value", type number}, {"YearsOfData", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

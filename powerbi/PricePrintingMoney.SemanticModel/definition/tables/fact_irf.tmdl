@@ -1,0 +1,124 @@
+/// Impulse responses for H1 and H5
+table fact_irf
+	lineageTag: 2de1d1c4-9f28-5df6-9b38-d1885313563f
+
+	column name
+		dataType: string
+		lineageTag: 6af04b4a-89cb-51e2-bf99-c5db356bcf79
+		summarizeBy: none
+		sourceColumn: name
+
+		annotation SummarizationSetBy = User
+
+	column hypothesis
+		dataType: string
+		isHidden
+		lineageTag: 590f7f85-60aa-54d0-9004-7af5ec05853b
+		summarizeBy: none
+		sourceColumn: hypothesis
+
+		annotation SummarizationSetBy = User
+
+	column horizon
+		dataType: int64
+		formatString: 0
+		lineageTag: 0d879d17-711f-509c-a19a-1b7101906ef0
+		summarizeBy: none
+		sourceColumn: horizon
+
+		annotation SummarizationSetBy = User
+
+	column estimate
+		dataType: double
+		lineageTag: f9ee74dd-98fd-5852-979e-a1d7c3bc21c3
+		summarizeBy: none
+		sourceColumn: estimate
+
+		annotation SummarizationSetBy = User
+
+	column se
+		dataType: double
+		lineageTag: 1b80a47e-2289-53e7-8d45-37b2cbfa2831
+		summarizeBy: none
+		sourceColumn: se
+
+		annotation SummarizationSetBy = User
+
+	column p_value
+		dataType: double
+		lineageTag: 90a4f453-d96f-5295-8616-83fa92a27ec5
+		summarizeBy: none
+		sourceColumn: p_value
+
+		annotation SummarizationSetBy = User
+
+	column n
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e817ad9-29dc-54cc-80ae-c12eea9c096f
+		summarizeBy: none
+		sourceColumn: n
+
+		annotation SummarizationSetBy = User
+
+	column sample
+		dataType: string
+		lineageTag: b2ab05d1-9125-5d14-b4e5-f654b1871229
+		summarizeBy: none
+		sourceColumn: sample
+
+		annotation SummarizationSetBy = User
+
+	column ci90_low
+		dataType: double
+		lineageTag: e35f4c5e-fcc4-505c-9db7-c4356c3fdd85
+		summarizeBy: none
+		sourceColumn: ci90_low
+
+		annotation SummarizationSetBy = User
+
+	column ci90_high
+		dataType: double
+		lineageTag: 1ca6f3c7-a1f1-59fd-9eee-1703d838785f
+		summarizeBy: none
+		sourceColumn: ci90_high
+
+		annotation SummarizationSetBy = User
+
+	column ci95_low
+		dataType: double
+		lineageTag: c16249a8-2d53-53d7-8ac2-4f8e5d3ebdac
+		summarizeBy: none
+		sourceColumn: ci95_low
+
+		annotation SummarizationSetBy = User
+
+	column ci95_high
+		dataType: double
+		lineageTag: bcb84a93-4b30-5761-aa7d-a44da0bd80df
+		summarizeBy: none
+		sourceColumn: ci95_high
+
+		annotation SummarizationSetBy = User
+
+	column lags
+		dataType: double
+		lineageTag: 4385cdb6-f538-5c55-8edc-46ae93e9f045
+		summarizeBy: none
+		sourceColumn: lags
+
+		annotation SummarizationSetBy = User
+
+	partition fact_irf = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_irf.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"horizon", "estimate", "se", "p_value", "n", "ci90_low", "ci90_high", "ci95_low", "ci95_high", "lags"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"name", type text}, {"hypothesis", type text}, {"horizon", Int64.Type}, {"estimate", type number}, {"se", type number}, {"p_value", type number}, {"n", Int64.Type}, {"sample", type text}, {"ci90_low", type number}, {"ci90_high", type number}, {"ci95_low", type number}, {"ci95_high", type number}, {"lags", type number}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

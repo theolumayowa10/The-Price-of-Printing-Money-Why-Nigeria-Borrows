@@ -1,0 +1,53 @@
+/// H7 debt-dynamics components
+table dim_component
+	lineageTag: 1c069ef0-7dba-5fd1-971c-9898fc89cc37
+
+	column component_id
+		dataType: string
+		lineageTag: 0528f086-7f98-5d94-88ce-f8d791d556f9
+		summarizeBy: none
+		sourceColumn: component_id
+
+		annotation SummarizationSetBy = User
+
+	column Component
+		dataType: string
+		lineageTag: b88a6622-65a4-5e38-8e82-7bc67d337892
+		summarizeBy: none
+		sourceColumn: Component
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2d77682d-3b96-5666-907d-30ba0348252b
+		summarizeBy: none
+		sourceColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column UsualSign
+		dataType: int64
+		formatString: 0
+		lineageTag: 147f3e0a-bd79-57df-b981-5d7b3fd028cf
+		summarizeBy: none
+		sourceColumn: UsualSign
+
+		annotation SummarizationSetBy = User
+
+	partition dim_component = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_component.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Sort", "UsualSign"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"component_id", type text}, {"Component", type text}, {"Sort", Int64.Type}, {"UsualSign", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

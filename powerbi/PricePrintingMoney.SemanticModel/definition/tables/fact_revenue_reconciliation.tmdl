@@ -1,0 +1,148 @@
+/// Why the two FGN revenue figures differ
+table fact_revenue_reconciliation
+	lineageTag: 3eab4989-afcd-558d-ae38-b9ba5cc9cc90
+
+	column Year
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 03e6677a-e168-5051-9572-2ad0c9c4b0bf
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column months
+		dataType: int64
+		formatString: 0
+		lineageTag: bb7cdbe6-7792-535d-8499-ec7e980aa4f9
+		summarizeBy: none
+		sourceColumn: months
+
+		annotation SummarizationSetBy = User
+
+	column gross_revenue
+		dataType: double
+		lineageTag: a19ba340-4207-5f1d-ab41-7816a953291d
+		summarizeBy: none
+		sourceColumn: gross_revenue
+
+		annotation SummarizationSetBy = User
+
+	column exchange_gain
+		dataType: double
+		lineageTag: a87374da-41aa-54bc-b8a3-e96a31bd869a
+		summarizeBy: none
+		sourceColumn: exchange_gain
+
+		annotation SummarizationSetBy = User
+
+	column net_oil_after_derivation
+		dataType: double
+		lineageTag: 58a87149-f0d0-599f-a31b-c10a047adf84
+		summarizeBy: none
+		sourceColumn: net_oil_after_derivation
+
+		annotation SummarizationSetBy = User
+
+	column net_non_oil
+		dataType: double
+		lineageTag: 548a6f6e-b4a8-5524-bb44-e0e4edc5a491
+		summarizeBy: none
+		sourceColumn: net_non_oil
+
+		annotation SummarizationSetBy = User
+
+	column vat_net
+		dataType: double
+		lineageTag: cc1cd320-0619-5955-843b-038ae036e0a4
+		summarizeBy: none
+		sourceColumn: vat_net
+
+		annotation SummarizationSetBy = User
+
+	column fa_net_non_vat
+		dataType: double
+		lineageTag: 02103d7f-426b-55f6-93fd-9e74654d9827
+		summarizeBy: none
+		sourceColumn: fa_net_non_vat
+
+		annotation SummarizationSetBy = User
+
+	column fgn_crf_share_48_5
+		dataType: double
+		lineageTag: 4e0d25ba-e752-5827-82da-f8629fe1f503
+		summarizeBy: none
+		sourceColumn: fgn_crf_share_48_5
+
+		annotation SummarizationSetBy = User
+
+	column fgn_share_52_68
+		dataType: double
+		lineageTag: b77439e4-7f6e-5850-97c8-04b1027e0be9
+		summarizeBy: none
+		sourceColumn: fgn_share_52_68
+
+		annotation SummarizationSetBy = User
+
+	column bof_oil_plus_non_oil_shares
+		dataType: double
+		lineageTag: d1b75f28-f79c-5d7e-9fe8-05ed29b91b27
+		summarizeBy: none
+		sourceColumn: bof_oil_plus_non_oil_shares
+
+		annotation SummarizationSetBy = User
+
+	column oagf_retained_revenue
+		dataType: double
+		lineageTag: 70f4eb38-cd10-5333-8165-73dabcfc39e3
+		summarizeBy: none
+		sourceColumn: oagf_retained_revenue
+
+		annotation SummarizationSetBy = User
+
+	column bof_retained_revenue
+		dataType: double
+		lineageTag: c7ae2bc7-e034-52bc-baef-a61c527ff287
+		summarizeBy: none
+		sourceColumn: bof_retained_revenue
+
+		annotation SummarizationSetBy = User
+
+	column bof_shares_vs_b1_crf_pct
+		dataType: double
+		lineageTag: a1f80ecd-7690-548a-90a0-f79b993f29b6
+		summarizeBy: none
+		sourceColumn: bof_shares_vs_b1_crf_pct
+
+		annotation SummarizationSetBy = User
+
+	column oagf_minus_b1_crf_share
+		dataType: double
+		lineageTag: 87506f2f-bb09-50ce-8e8d-f090fe1a23ed
+		summarizeBy: none
+		sourceColumn: oagf_minus_b1_crf_share
+
+		annotation SummarizationSetBy = User
+
+	column oagf_minus_bof_shares
+		dataType: double
+		lineageTag: 3e925232-f3d4-50d6-9818-0384bbbba343
+		summarizeBy: none
+		sourceColumn: oagf_minus_bof_shares
+
+		annotation SummarizationSetBy = User
+
+	partition fact_revenue_reconciliation = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_revenue_reconciliation.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Year", "months", "gross_revenue", "exchange_gain", "net_oil_after_derivation", "net_non_oil", "vat_net", "fa_net_non_vat", "fgn_crf_share_48_5", "fgn_share_52_68", "bof_oil_plus_non_oil_shares", "oagf_retained_revenue", "bof_retained_revenue", "bof_shares_vs_b1_crf_pct", "oagf_minus_b1_crf_share", "oagf_minus_bof_shares"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"Year", Int64.Type}, {"months", Int64.Type}, {"gross_revenue", type number}, {"exchange_gain", type number}, {"net_oil_after_derivation", type number}, {"net_non_oil", type number}, {"vat_net", type number}, {"fa_net_non_vat", type number}, {"fgn_crf_share_48_5", type number}, {"fgn_share_52_68", type number}, {"bof_oil_plus_non_oil_shares", type number}, {"oagf_retained_revenue", type number}, {"bof_retained_revenue", type number}, {"bof_shares_vs_b1_crf_pct", type number}, {"oagf_minus_b1_crf_share", type number}, {"oagf_minus_bof_shares", type number}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

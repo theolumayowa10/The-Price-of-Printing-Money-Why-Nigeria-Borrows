@@ -1,0 +1,12 @@
+fact_id,Label,Value,Unit,source_id,Sort
+SEC_AMOUNT,"Ways and Means securitised, 2023",22.7197,N trn,S25,1
+SEC_TENOR,Tenor of the securitised instrument,40,years,S25,2
+SEC_RATE,Interest rate,9,% a year,S25,3
+SEC_GRACE,Moratorium on principal,3,years,S25,4
+SEC_INTEREST_PA,Interest a year,2.044773,N trn,S25,5
+CAP_LEGAL,CBN Act 2007 s.38(2) cap,5,% of previous year's FGN revenue,S22,6
+BILL_2023,Cap proposed by the May 2023 bill,15,%,S23,7
+BILL_2024,Cap proposed by the July 2024 bill,10,%,S23,8
+IMF_2023,"IMF: FGN interest, % of FGN revenue, 2023",83.8,%,S26,9
+IMF_2024,"IMF: FGN interest, % of FGN revenue, 2024",41.1,%,S26,10
+IMF_2024_REV,"IMF, revised (2026 Article IV): FGN interest, % of FGN revenue, 2024",40.8,%,S28,11

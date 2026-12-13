@@ -1,0 +1,67 @@
+/// FGN revenue, DMO interest and debt service, by fiscal period and revenue measure
+table fact_fiscal
+	lineageTag: 7bb82092-4209-5bae-8898-f5b7edf953a0
+
+	column period_id
+		dataType: string
+		isHidden
+		lineageTag: 1ce737fe-bec9-5576-9813-ad81cfd9d151
+		summarizeBy: none
+		sourceColumn: period_id
+
+		annotation SummarizationSetBy = User
+
+	column measure_id
+		dataType: string
+		isHidden
+		lineageTag: 50bf27ca-6c90-5e41-aaa7-62766c04f92d
+		summarizeBy: none
+		sourceColumn: measure_id
+
+		annotation SummarizationSetBy = User
+
+	column Revenue_bn
+		dataType: double
+		lineageTag: ea43e73d-98ed-501e-9efc-07625cd19623
+		summarizeBy: none
+		sourceColumn: Revenue_bn
+
+		annotation SummarizationSetBy = User
+
+	column InterestDMO_bn
+		dataType: double
+		lineageTag: 8c920e72-4ea2-5a15-9c50-354040725e6a
+		summarizeBy: none
+		sourceColumn: InterestDMO_bn
+
+		annotation SummarizationSetBy = User
+
+	column DebtServiceDMO_bn
+		dataType: double
+		lineageTag: 627eb517-5946-5198-a9fd-220a0b867b5e
+		summarizeBy: none
+		sourceColumn: DebtServiceDMO_bn
+
+		annotation SummarizationSetBy = User
+
+	column DebtServiceOwn_bn
+		dataType: double
+		lineageTag: 399063d9-b4f4-5845-81e6-915767ae5e77
+		summarizeBy: none
+		sourceColumn: DebtServiceOwn_bn
+
+		annotation SummarizationSetBy = User
+
+	partition fact_fiscal = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_fiscal.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Revenue_bn", "InterestDMO_bn", "DebtServiceDMO_bn", "DebtServiceOwn_bn"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"period_id", type text}, {"measure_id", type text}, {"Revenue_bn", type number}, {"InterestDMO_bn", type number}, {"DebtServiceDMO_bn", type number}, {"DebtServiceOwn_bn", type number}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

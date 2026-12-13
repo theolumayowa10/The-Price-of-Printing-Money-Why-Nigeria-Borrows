@@ -1,0 +1,369 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "table_claims",
+  "position": {
+    "x": 237.3,
+    "y": 320.0,
+    "z": 1080,
+    "height": 332.0,
+    "width": 986.7,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "claim_id"
+                }
+              },
+              "queryRef": "fact_claims.claim_id",
+              "nativeQueryRef": "id",
+              "displayName": "id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "claim"
+                }
+              },
+              "queryRef": "fact_claims.claim",
+              "nativeQueryRef": "claim",
+              "displayName": "claim"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "published"
+                }
+              },
+              "queryRef": "fact_claims.published",
+              "nativeQueryRef": "pub",
+              "displayName": "pub"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "recomputed"
+                }
+              },
+              "queryRef": "fact_claims.recomputed",
+              "nativeQueryRef": "rec",
+              "displayName": "rec"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "decimals"
+                }
+              },
+              "queryRef": "fact_claims.decimals",
+              "nativeQueryRef": "dec",
+              "displayName": "dec"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "tolerance"
+                }
+              },
+              "queryRef": "fact_claims.tolerance",
+              "nativeQueryRef": "tol",
+              "displayName": "tol"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "check"
+                }
+              },
+              "queryRef": "fact_claims.check",
+              "nativeQueryRef": "chk",
+              "displayName": "chk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "sources"
+                }
+              },
+              "queryRef": "fact_claims.sources",
+              "nativeQueryRef": "src",
+              "displayName": "src"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "passes"
+                }
+              },
+              "queryRef": "fact_claims.passes",
+              "nativeQueryRef": "ok",
+              "displayName": "ok"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_claims"
+                    }
+                  },
+                  "Property": "Page"
+                }
+              },
+              "queryRef": "fact_claims.Page",
+              "nativeQueryRef": "pg",
+              "displayName": "pg"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Published, as printed"
+                }
+              },
+              "queryRef": "_Measures.Published, as printed",
+              "nativeQueryRef": "pubt",
+              "displayName": "pubt"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Recomputed, shown"
+                }
+              },
+              "queryRef": "_Measures.Recomputed, shown",
+              "nativeQueryRef": "rect",
+              "displayName": "rect"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"data\": {\n    \"name\": \"dataset\"\n  },\n  \"padding\": 0,\n  \"transform\": [\n    {\n      \"calculate\": \"datum.pg == 1 ? ''Nigeria did both'' : datum.pg == 2 ? ''The revenue gap'' : datum.pg == 3 ? ''What moved the debt'' : datum.pg == 4 ? ''Did printing cost?'' : ''Evidence & methods''\",\n      \"as\": \"chap\"\n    },\n    {\n      \"calculate\": \"datum.chk == ''independent'' ? 0 : 1\",\n      \"as\": \"_k\"\n    },\n    {\n      \"calculate\": \"datum._k == 0 ? ''recalculated from the official data'' : ''taken from our own model or tests''\",\n      \"as\": \"_how\"\n    },\n    {\n      \"calculate\": \"isValid(datum.tol) && datum.tol > 0 ? datum.tol : 0.5 * pow(10, -datum.dec)\",\n      \"as\": \"_t\"\n    },\n    {\n      \"calculate\": \"format(abs(datum.rec - datum.pub) / datum._t, ''.0%'')\",\n      \"as\": \"_used\"\n    },\n    {\n      \"window\": [\n        {\n          \"op\": \"row_number\",\n          \"as\": \"_i\"\n        }\n      ],\n      \"groupby\": [\n        \"pg\"\n      ],\n      \"sort\": [\n        {\n          \"field\": \"_k\"\n        },\n        {\n          \"field\": \"id\"\n        }\n      ]\n    },\n    {\n      \"calculate\": \"floor((datum._i - 1) / 20)\",\n      \"as\": \"_line\"\n    },\n    {\n      \"calculate\": \"(datum._i - 1) % 20\",\n      \"as\": \"_c\"\n    },\n    {\n      \"calculate\": \"datum._c + floor(datum._c / 5) * 0.6\",\n      \"as\": \"_s\"\n    },\n    {\n      \"joinaggregate\": [\n        {\n          \"op\": \"count\",\n          \"as\": \"n\"\n        },\n        {\n          \"op\": \"sum\",\n          \"field\": \"ok\",\n          \"as\": \"nok\"\n        }\n      ],\n      \"groupby\": [\n        \"pg\"\n      ]\n    },\n    {\n      \"calculate\": \"ceil(datum.n / 20)\",\n      \"as\": \"nl\"\n    },\n    {\n      \"window\": [\n        {\n          \"op\": \"dense_rank\",\n          \"as\": \"rk\"\n        }\n      ],\n      \"sort\": [\n        {\n          \"field\": \"pg\"\n        }\n      ]\n    },\n    {\n      \"calculate\": \"datum._i == 1 ? datum.nl : 0\",\n      \"as\": \"_nl1\"\n    },\n    {\n      \"window\": [\n        {\n          \"op\": \"sum\",\n          \"field\": \"_nl1\",\n          \"as\": \"_cum\"\n        }\n      ],\n      \"sort\": [\n        {\n          \"field\": \"pg\"\n        },\n        {\n          \"field\": \"_i\"\n        }\n      ]\n    },\n    {\n      \"calculate\": \"datum._cum - datum.nl\",\n      \"as\": \"prevl\"\n    },\n    {\n      \"joinaggregate\": [\n        {\n          \"op\": \"max\",\n          \"field\": \"_cum\",\n          \"as\": \"totl\"\n        },\n        {\n          \"op\": \"max\",\n          \"field\": \"rk\",\n          \"as\": \"nr\"\n        }\n      ]\n    }\n  ],\n  \"layer\": [\n    {\n      \"mark\": {\n        \"type\": \"point\",\n        \"shape\": \"square\",\n        \"filled\": true,\n        \"opacity\": 1,\n        \"strokeWidth\": 1.5,\n        \"x\": {\n          \"expr\": \"168 + (datum._s + 0.5) * min(26, (width - 168 - 96) / 21.8)\"\n        },\n        \"y\": {\n          \"expr\": \"(height - (datum.totl * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.nr - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45))) / 2 + (datum.prevl + datum._line + 0.5) * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.rk - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45)\"\n        },\n        \"size\": {\n          \"expr\": \"pow(min(26, (width - 168 - 96) / 21.8) * 0.74, 2)\"\n        }\n      },\n      \"encoding\": {\n        \"fill\": {\n          \"condition\": [\n            {\n              \"test\": \"datum.ok != 1\",\n              \"value\": \"#060606\"\n            },\n            {\n              \"test\": \"datum._k == 0\",\n              \"value\": \"#016030\"\n            }\n          ],\n          \"value\": \"#FDFDFD\"\n        },\n        \"stroke\": {\n          \"condition\": {\n            \"test\": \"datum.ok != 1\",\n            \"value\": \"#060606\"\n          },\n          \"value\": \"#016030\"\n        },\n        \"tooltip\": [\n          {\n            \"field\": \"id\",\n            \"title\": \"Claim\"\n          },\n          {\n            \"field\": \"claim\",\n            \"title\": \"Number\"\n          },\n          {\n            \"field\": \"pubt\",\n            \"title\": \"Published\"\n          },\n          {\n            \"field\": \"rect\",\n            \"title\": \"Recalculated\"\n          },\n          {\n            \"field\": \"_used\",\n            \"title\": \"Rounding allowance used\"\n          },\n          {\n            \"field\": \"_how\",\n            \"title\": \"Checked\"\n          },\n          {\n            \"field\": \"src\",\n            \"title\": \"Sources\"\n          }\n        ]\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum._k == 1 && datum.ok == 1\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"point\",\n        \"shape\": \"circle\",\n        \"filled\": true,\n        \"color\": \"#016030\",\n        \"opacity\": 1,\n        \"x\": {\n          \"expr\": \"168 + (datum._s + 0.5) * min(26, (width - 168 - 96) / 21.8)\"\n        },\n        \"y\": {\n          \"expr\": \"(height - (datum.totl * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.nr - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45))) / 2 + (datum.prevl + datum._line + 0.5) * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.rk - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45)\"\n        },\n        \"size\": {\n          \"expr\": \"pow(min(26, (width - 168 - 96) / 21.8) * 0.24, 2)\"\n        }\n      },\n      \"encoding\": {\n        \"tooltip\": [\n          {\n            \"field\": \"id\",\n            \"title\": \"Claim\"\n          },\n          {\n            \"field\": \"claim\",\n            \"title\": \"Number\"\n          },\n          {\n            \"field\": \"pubt\",\n            \"title\": \"Published\"\n          },\n          {\n            \"field\": \"rect\",\n            \"title\": \"Recalculated\"\n          },\n          {\n            \"field\": \"_used\",\n            \"title\": \"Rounding allowance used\"\n          },\n          {\n            \"field\": \"_how\",\n            \"title\": \"Checked\"\n          },\n          {\n            \"field\": \"src\",\n            \"title\": \"Sources\"\n          }\n        ]\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum._i == 1\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": {\n          \"expr\": \"(height - (datum.totl * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.nr - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45))) / 2 + (datum.prevl + datum._line + 0.5) * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.rk - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45)\"\n        },\n        \"fontSize\": 10.5,\n        \"color\": \"#060606\",\n        \"fontWeight\": 600,\n        \"align\": \"left\",\n        \"baseline\": \"middle\",\n        \"font\": \"Segoe UI\"\n      },\n      \"encoding\": {\n        \"text\": {\n          \"field\": \"chap\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum._i == datum.n\"\n        },\n        {\n          \"calculate\": \"datum.nok + '' of '' + datum.n + '' correct''\",\n          \"as\": \"_l\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": {\n          \"expr\": \"168 + (datum._s + 1) * min(26, (width - 168 - 96) / 21.8) + 10\"\n        },\n        \"y\": {\n          \"expr\": \"(height - (datum.totl * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.nr - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45))) / 2 + (datum.prevl + datum._line + 0.5) * (min(26, (width - 168 - 96) / 21.8) * 1.3) + (datum.rk - 1) * (min(26, (width - 168 - 96) / 21.8) * 1.45)\"\n        },\n        \"fontSize\": 10,\n        \"color\": \"#016030\",\n        \"fontWeight\": 700,\n        \"align\": \"left\",\n        \"baseline\": \"middle\",\n        \"font\": \"Segoe UI\"\n      },\n      \"encoding\": {\n        \"text\": {\n          \"field\": \"_l\"\n        }\n      }\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"font\": \"Segoe UI\",\n  \"padding\": 0,\n  \"view\": {\n    \"stroke\": null\n  },\n  \"axis\": {\n    \"labelFont\": \"Segoe UI\",\n    \"labelFontSize\": 9,\n    \"labelColor\": \"#68766F\",\n    \"labelPadding\": 6,\n    \"titleFont\": \"Segoe UI\",\n    \"titleFontSize\": 9,\n    \"titleColor\": \"#68766F\",\n    \"titleFontWeight\": \"normal\",\n    \"domain\": false,\n    \"ticks\": false,\n    \"grid\": false,\n    \"gridColor\": \"#DADEDC\",\n    \"gridDash\": [\n      2,\n      3\n    ],\n    \"gridWidth\": 0.8\n  },\n  \"axisX\": {\n    \"labelFlush\": false\n  },\n  \"text\": {\n    \"font\": \"Segoe UI\",\n    \"fontSize\": 9,\n    \"color\": \"#060606\"\n  },\n  \"line\": {\n    \"strokeCap\": \"round\",\n    \"strokeJoin\": \"round\"\n  },\n  \"legend\": {\n    \"disable\": true\n  },\n  \"point\": {\n    \"filled\": true,\n    \"opacity\": 1\n  }\n}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

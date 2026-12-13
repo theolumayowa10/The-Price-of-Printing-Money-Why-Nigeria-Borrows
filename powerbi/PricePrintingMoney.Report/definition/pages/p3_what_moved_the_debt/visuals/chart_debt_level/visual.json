@@ -1,0 +1,396 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "chart_debt_level",
+  "position": {
+    "x": 237.3,
+    "y": 549.3,
+    "z": 1090,
+    "height": 102.7,
+    "width": 469.3,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_year"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "dim_year.Year",
+              "nativeQueryRef": "year",
+              "displayName": "year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Debt % of GDP"
+                }
+              },
+              "queryRef": "_Measures.Debt % of GDP",
+              "nativeQueryRef": "d",
+              "displayName": "d"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Debt status"
+                }
+              },
+              "queryRef": "_Measures.Debt status",
+              "nativeQueryRef": "st",
+              "displayName": "st"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"data\": {\n    \"name\": \"dataset\"\n  },\n  \"padding\": {\n    \"top\": 10,\n    \"right\": 6\n  },\n  \"transform\": [\n    {\n      \"window\": [\n        {\n          \"op\": \"lag\",\n          \"field\": \"d\",\n          \"as\": \"prev\"\n        }\n      ],\n      \"sort\": [\n        {\n          \"field\": \"year\"\n        }\n      ]\n    },\n    {\n      \"calculate\": \"isValid(datum.prev) ? datum.d - datum.prev : null\",\n      \"as\": \"chg\"\n    },\n    {\n      \"calculate\": \"isValid(datum.st) && datum.st != '''' ? 1 : 0\",\n      \"as\": \"flagged\"\n    },\n    {\n      \"calculate\": \"datum.flagged ? null : datum.year\",\n      \"as\": \"_yf\"\n    },\n    {\n      \"joinaggregate\": [\n        {\n          \"op\": \"max\",\n          \"field\": \"chg\",\n          \"as\": \"cmax\"\n        },\n        {\n          \"op\": \"min\",\n          \"field\": \"year\",\n          \"as\": \"ymin\"\n        },\n        {\n          \"op\": \"max\",\n          \"field\": \"year\",\n          \"as\": \"ymax\"\n        },\n        {\n          \"op\": \"max\",\n          \"field\": \"_yf\",\n          \"as\": \"yFinal\"\n        }\n      ]\n    }\n  ],\n  \"encoding\": {\n    \"x\": {\n      \"field\": \"year\",\n      \"type\": \"quantitative\",\n      \"title\": null,\n      \"scale\": {\n        \"nice\": false,\n        \"zero\": false\n      },\n      \"axis\": {\n        \"format\": \"d\",\n        \"tickCount\": 8,\n        \"labelColor\": \"#68766F\"\n      }\n    }\n  },\n  \"layer\": [\n    {\n      \"mark\": {\n        \"type\": \"area\",\n        \"color\": {\n          \"x1\": 0,\n          \"y1\": 0,\n          \"x2\": 0,\n          \"y2\": 1,\n          \"gradient\": \"linear\",\n          \"stops\": [\n            {\n              \"offset\": 0,\n              \"color\": \"#98BEAB\"\n            },\n            {\n              \"offset\": 1,\n              \"color\": \"#FDFDFD\"\n            }\n          ]\n        },\n        \"opacity\": 0.6\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\",\n          \"title\": null,\n          \"scale\": {\n            \"zero\": true,\n            \"nice\": true\n          },\n          \"axis\": {\n            \"grid\": true,\n            \"tickCount\": 4,\n            \"labelExpr\": \"datum.label + ''%''\"\n          }\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum.year <= datum.yFinal\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"line\",\n        \"color\": \"#016030\",\n        \"strokeWidth\": 2.4\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum.year >= datum.yFinal\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"line\",\n        \"color\": \"#016030\",\n        \"strokeWidth\": 2.4,\n        \"strokeDash\": [\n          4,\n          3\n        ]\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"calculate\": \"datum.flagged ? datum.st : ''final''\",\n          \"as\": \"_st\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"point\",\n        \"filled\": true,\n        \"size\": 16,\n        \"color\": \"#016030\"\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        },\n        \"tooltip\": [\n          {\n            \"field\": \"year\",\n            \"title\": \"Year\"\n          },\n          {\n            \"field\": \"d\",\n            \"title\": \"Debt, % of GDP\",\n            \"format\": \".1f\"\n          },\n          {\n            \"field\": \"_st\",\n            \"title\": \"Status\"\n          }\n        ]\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum.chg == datum.cmax\"\n        },\n        {\n          \"calculate\": \"format(datum.chg, ''+.1f'') + '' pts in '' + datum.year\",\n          \"as\": \"_l\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 8.5,\n        \"color\": \"#060606\",\n        \"fontWeight\": 700,\n        \"align\": \"right\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\",\n        \"dx\": -6,\n        \"dy\": -2\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"field\": \"_l\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum.year == datum.ymin\"\n        },\n        {\n          \"calculate\": \"format(datum.d, ''.1f'') + ''%''\",\n          \"as\": \"_l\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 8.5,\n        \"color\": \"#016030\",\n        \"fontWeight\": 700,\n        \"align\": \"left\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\",\n        \"dy\": -8\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"field\": \"_l\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum.year == datum.ymax\"\n        },\n        {\n          \"calculate\": \"format(datum.d, ''.1f'') + ''%''\",\n          \"as\": \"_l\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 8.5,\n        \"color\": \"#016030\",\n        \"fontWeight\": 700,\n        \"align\": \"right\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\",\n        \"dy\": -8\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"field\": \"_l\"\n        }\n      }\n    },\n    {\n      \"transform\": [\n        {\n          \"filter\": \"datum.year == datum.ymax && datum.flagged == 1\"\n        }\n      ],\n      \"mark\": {\n        \"type\": \"text\",\n        \"x\": 0,\n        \"y\": 0,\n        \"fontSize\": 7.5,\n        \"color\": \"#68766F\",\n        \"fontWeight\": 400,\n        \"align\": \"right\",\n        \"baseline\": \"alphabetic\",\n        \"font\": \"Segoe UI\",\n        \"dy\": 12\n      },\n      \"encoding\": {\n        \"y\": {\n          \"field\": \"d\",\n          \"type\": \"quantitative\"\n        },\n        \"text\": {\n          \"field\": \"st\"\n        }\n      }\n    }\n  ]\n}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\n  \"font\": \"Segoe UI\",\n  \"padding\": 0,\n  \"view\": {\n    \"stroke\": null\n  },\n  \"axis\": {\n    \"labelFont\": \"Segoe UI\",\n    \"labelFontSize\": 9,\n    \"labelColor\": \"#68766F\",\n    \"labelPadding\": 6,\n    \"titleFont\": \"Segoe UI\",\n    \"titleFontSize\": 9,\n    \"titleColor\": \"#68766F\",\n    \"titleFontWeight\": \"normal\",\n    \"domain\": false,\n    \"ticks\": false,\n    \"grid\": false,\n    \"gridColor\": \"#DADEDC\",\n    \"gridDash\": [\n      2,\n      3\n    ],\n    \"gridWidth\": 0.8\n  },\n  \"axisX\": {\n    \"labelFlush\": false\n  },\n  \"text\": {\n    \"font\": \"Segoe UI\",\n    \"fontSize\": 9,\n    \"color\": \"#060606\"\n  },\n  \"line\": {\n    \"strokeCap\": \"round\",\n    \"strokeJoin\": \"round\"\n  },\n  \"legend\": {\n    \"disable\": true\n  },\n  \"point\": {\n    \"filled\": true,\n    \"opacity\": 1\n  }\n}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "renderMode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'svg'"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableHighlight": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "bottom": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "right": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f_chart_debt_level_0",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_year"
+              }
+            },
+            "Property": "Year"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "t",
+              "Entity": "dim_year",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "In": {
+                  "Expressions": [
+                    {
+                      "Column": {
+                        "Expression": {
+                          "SourceRef": {
+                            "Source": "t"
+                          }
+                        },
+                        "Property": "Year"
+                      }
+                    }
+                  ],
+                  "Values": [
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2010L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2011L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2012L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2013L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2014L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2015L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2016L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2017L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2018L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2019L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2020L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2021L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2022L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2023L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2024L"
+                        }
+                      }
+                    ],
+                    [
+                      {
+                        "Literal": {
+                          "Value": "2025L"
+                        }
+                      }
+                    ]
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+/// Fiscal periods: full years and first halves
+table dim_period
+	lineageTag: a99572ed-d0a2-54bd-ab2a-d65f82d21a4f
+
+	column period_id
+		dataType: string
+		lineageTag: ef8f26dc-0100-579c-8f1f-1b373e9bcd15
+		summarizeBy: none
+		sourceColumn: period_id
+
+		annotation SummarizationSetBy = User
+
+	column PeriodType
+		dataType: string
+		lineageTag: 1ffca8f5-17df-516b-bb23-8cfc0bec3a56
+		summarizeBy: none
+		sourceColumn: PeriodType
+
+		annotation SummarizationSetBy = User
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 31d07540-1a93-5a8e-857f-cf658f0d1fad
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = User
+
+	column PeriodLabel
+		dataType: string
+		lineageTag: 65bfd69b-0015-500c-be52-cf3ffbb3d943
+		summarizeBy: none
+		sourceColumn: PeriodLabel
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: dc281e59-1f21-5f21-bf0c-a4894ec2eeb6
+		summarizeBy: none
+		sourceColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	partition dim_period = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_period.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"Year", "Sort"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"period_id", type text}, {"PeriodType", type text}, {"Year", Int64.Type}, {"PeriodLabel", type text}, {"Sort", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

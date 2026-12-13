@@ -1,0 +1,92 @@
+relationship c0da8113-cc9e-5cea-9b6e-0c3c2d5a8966
+	fromColumn: fact_monthly.MonthKey
+	toColumn: dim_calendar.MonthKey
+
+relationship 3ef30fc8-d0fa-5f80-834a-af4ed2530fde
+	fromColumn: fact_wm_balance.MonthKey
+	toColumn: dim_calendar.MonthKey
+
+relationship 8965c861-306a-5c1e-859c-896f8887d28a
+	fromColumn: fact_min_wage.MonthKey
+	toColumn: dim_calendar.MonthKey
+
+relationship 8b7e9da3-2b18-57b4-b3c4-104d546fae0f
+	fromColumn: dim_calendar.Year
+	toColumn: dim_year.Year
+
+relationship 96c8eb3e-3178-5a0e-a820-6c3a5cc56960
+	fromColumn: fact_wm_cap.Year
+	toColumn: dim_year.Year
+
+relationship 8b80a963-94fe-53ce-af21-eb87f50defba
+	fromColumn: fact_wm_cap.measure_id
+	toColumn: dim_revenue_measure.measure_id
+
+relationship 6c96eba8-3b21-5745-9489-59a25b43bafb
+	fromColumn: fact_fiscal.period_id
+	toColumn: dim_period.period_id
+
+relationship 289dde8a-2242-57cc-a6e9-8e8f21854069
+	fromColumn: fact_fiscal.measure_id
+	toColumn: dim_revenue_measure.measure_id
+
+relationship beb45b4c-e5dc-506e-b7f0-c6573b29230c
+	fromColumn: dim_period.Year
+	toColumn: dim_year.Year
+
+relationship 302f54ef-b27c-50a1-a706-f4688138d124
+	fromColumn: fact_debt_dynamics.Year
+	toColumn: dim_year.Year
+
+relationship 92bcba88-106a-5c19-86e5-281e76ed593a
+	fromColumn: fact_debt_dynamics.component_id
+	toColumn: dim_component.component_id
+
+relationship a4e7deee-136e-58da-a33e-9bc2c82180a1
+	fromColumn: fact_debt_level.Year
+	toColumn: dim_year.Year
+
+relationship 8379af47-a557-58f1-85f9-6e037a4cd0f6
+	fromColumn: fact_peers.iso3
+	toColumn: dim_country.iso3
+
+relationship 920ff6cf-5108-5c85-b8d6-9d8cef7306a3
+	fromColumn: fact_peers.measure_id
+	toColumn: dim_peer_measure.measure_id
+
+relationship 76f491d6-3568-51bf-ba86-df314eadf5d0
+	fromColumn: fact_panel_annual.iso3
+	toColumn: dim_country.iso3
+
+relationship 1399845e-2599-5054-b951-417945080166
+	fromColumn: fact_panel_annual.Year
+	toColumn: dim_year.Year
+
+relationship 2fbbee4e-3c68-5bd5-a81c-b4446cf2a265
+	fromColumn: fact_h10_regimes.iso3
+	toColumn: dim_country.iso3
+
+relationship 3bfb07e9-8a59-5fa2-b528-7cde98057425
+	fromColumn: fact_tests.hypothesis
+	toColumn: dim_hypothesis.hypothesis
+
+relationship 8f80fd3a-9b0b-510d-b3ab-70265b7c7423
+	fromColumn: fact_irf.hypothesis
+	toColumn: dim_hypothesis.hypothesis
+
+relationship a7a5028f-02c8-5fb7-890a-414809f8cfb5
+	fromColumn: fact_borrowing_uses.Year
+	toColumn: dim_year.Year
+
+relationship 7bdd4a76-afa7-58ab-97ad-b1fd24763908
+	fromColumn: fact_revenue_reconciliation.Year
+	toColumn: dim_year.Year
+
+relationship 33d51dd5-794d-5b3d-89de-a8faf56939fe
+	fromColumn: fact_claims.tier
+	toColumn: dim_tier.Tier
+
+relationship 4e6782a8-bad3-5f72-a148-0bf043d51a63
+	fromColumn: fact_key_facts.source_id
+	toColumn: dim_source.source_id
+

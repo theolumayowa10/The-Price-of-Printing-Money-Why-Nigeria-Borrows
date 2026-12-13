@@ -1,0 +1,101 @@
+/// H10 country statistics by regime group
+table fact_h10_regimes
+	lineageTag: c7f54bb3-8d6f-555b-8fd2-0ad18f934656
+
+	column iso3
+		dataType: string
+		isHidden
+		lineageTag: 2e49f4ca-f275-514b-8e66-7f3a92850c97
+		summarizeBy: none
+		sourceColumn: iso3
+
+		annotation SummarizationSetBy = User
+
+	column regime_group
+		dataType: string
+		lineageTag: f63d2e4f-ca68-5658-8424-ba4e904fbf7f
+		summarizeBy: none
+		sourceColumn: regime_group
+
+		annotation SummarizationSetBy = User
+
+	column inflation_sd_2000_2024
+		dataType: double
+		lineageTag: ffb84267-bb08-57de-895a-719295c13420
+		summarizeBy: none
+		sourceColumn: inflation_sd_2000_2024
+
+		annotation SummarizationSetBy = User
+
+	column inflation_sd_2005_2024
+		dataType: double
+		lineageTag: f0563af2-4138-5bd9-888b-ea0fda0ec2d4
+		summarizeBy: none
+		sourceColumn: inflation_sd_2005_2024
+
+		annotation SummarizationSetBy = User
+
+	column inflation_median_2000_2024
+		dataType: double
+		lineageTag: 03c6a611-9e53-590e-ad0d-2b9362b0b5ce
+		summarizeBy: none
+		sourceColumn: inflation_median_2000_2024
+
+		annotation SummarizationSetBy = User
+
+	column infl_years
+		dataType: int64
+		formatString: 0
+		lineageTag: 6d19dd3a-5c8c-5dc7-8914-a9d521c2ea42
+		summarizeBy: none
+		sourceColumn: infl_years
+
+		annotation SummarizationSetBy = User
+
+	column net_interest_pct_rev_median_2020_2024
+		dataType: double
+		lineageTag: 85e026da-59a0-5728-9bc7-6dc9a141b8b1
+		summarizeBy: none
+		sourceColumn: net_interest_pct_rev_median_2020_2024
+
+		annotation SummarizationSetBy = User
+
+	column ni_years
+		dataType: int64
+		formatString: 0
+		lineageTag: 22451a9c-aa01-56c8-b2db-53e95fcfc7a2
+		summarizeBy: none
+		sourceColumn: ni_years
+
+		annotation SummarizationSetBy = User
+
+	column external_public_debt_share_median_2015_2024
+		dataType: double
+		lineageTag: 802eed82-f3ba-5850-b636-e2e944050514
+		summarizeBy: none
+		sourceColumn: external_public_debt_share_median_2015_2024
+
+		annotation SummarizationSetBy = User
+
+	column ext_years
+		dataType: int64
+		formatString: 0
+		lineageTag: f26f4dca-82d5-5bff-ac8e-1d5d0b6b11df
+		summarizeBy: none
+		sourceColumn: ext_years
+
+		annotation SummarizationSetBy = User
+
+	partition fact_h10_regimes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_h10_regimes.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"inflation_sd_2000_2024", "inflation_sd_2005_2024", "inflation_median_2000_2024", "infl_years", "net_interest_pct_rev_median_2020_2024", "ni_years", "external_public_debt_share_median_2015_2024", "ext_years"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"iso3", type text}, {"regime_group", type text}, {"inflation_sd_2000_2024", type number}, {"inflation_sd_2005_2024", type number}, {"inflation_median_2000_2024", type number}, {"infl_years", Int64.Type}, {"net_interest_pct_rev_median_2020_2024", type number}, {"ni_years", Int64.Type}, {"external_public_debt_share_median_2015_2024", type number}, {"ext_years", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

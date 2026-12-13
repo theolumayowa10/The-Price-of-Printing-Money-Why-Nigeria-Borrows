@@ -1,0 +1,61 @@
+/// H8 comparison measures
+table dim_peer_measure
+	lineageTag: c89428b7-9eef-5af7-b96f-8aa9bfce7620
+
+	column measure_id
+		dataType: string
+		lineageTag: 0eaa3259-5aca-5aab-bb08-687bd06db8f2
+		summarizeBy: none
+		sourceColumn: measure_id
+
+		annotation SummarizationSetBy = User
+
+	column PeerMeasure
+		dataType: string
+		lineageTag: 20b24a49-b1bd-5eaa-ae11-963888e64790
+		summarizeBy: none
+		sourceColumn: PeerMeasure
+		sortByColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column HigherIsHeavier
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ae9aa3f-bae5-5f3e-9e22-ec51ebc82d2c
+		summarizeBy: none
+		sourceColumn: HigherIsHeavier
+
+		annotation SummarizationSetBy = User
+
+	column Sort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 244edb5c-69e2-5f13-b8af-52f822cab978
+		summarizeBy: none
+		sourceColumn: Sort
+
+		annotation SummarizationSetBy = User
+
+	column Unit
+		dataType: string
+		lineageTag: 59bdb87c-0c19-5661-93a0-5a13e8be0937
+		summarizeBy: none
+		sourceColumn: Unit
+
+		annotation SummarizationSetBy = User
+
+	partition dim_peer_measure = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "dim_peer_measure.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"HigherIsHeavier", "Sort"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"measure_id", type text}, {"PeerMeasure", type text}, {"HigherIsHeavier", Int64.Type}, {"Sort", Int64.Type}, {"Unit", type text}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

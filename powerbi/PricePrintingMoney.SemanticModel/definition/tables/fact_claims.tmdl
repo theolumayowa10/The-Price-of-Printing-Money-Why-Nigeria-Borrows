@@ -1,0 +1,109 @@
+/// Claims register: every headline number, its source and its check
+table fact_claims
+	lineageTag: 14efe5ae-ffca-54e7-bd3a-95a0715863c0
+
+	column claim_id
+		dataType: string
+		lineageTag: 9015499b-f05e-544e-b321-966783ed9aa6
+		summarizeBy: none
+		sourceColumn: claim_id
+
+		annotation SummarizationSetBy = User
+
+	column claim
+		dataType: string
+		lineageTag: acf0f99c-2a45-52aa-8165-d2909384ee9d
+		summarizeBy: none
+		sourceColumn: claim
+
+		annotation SummarizationSetBy = User
+
+	column published
+		dataType: double
+		lineageTag: 255f2b2b-de87-586d-a18f-dc0ffd59ea27
+		summarizeBy: none
+		sourceColumn: published
+
+		annotation SummarizationSetBy = User
+
+	column recomputed
+		dataType: double
+		lineageTag: 8086513d-1c56-5e2f-94bb-d06fb2b1ba13
+		summarizeBy: none
+		sourceColumn: recomputed
+
+		annotation SummarizationSetBy = User
+
+	column decimals
+		dataType: int64
+		formatString: 0
+		lineageTag: 68eda351-2b03-53f4-a6ab-8048d33b0ff2
+		summarizeBy: none
+		sourceColumn: decimals
+
+		annotation SummarizationSetBy = User
+
+	column check
+		dataType: string
+		lineageTag: 60e7d0d1-3ab4-57d3-9d30-24f28ef2ab3d
+		summarizeBy: none
+		sourceColumn: check
+
+		annotation SummarizationSetBy = User
+
+	column sources
+		dataType: string
+		lineageTag: a0f1ecd1-7de5-510f-823d-cd0589034997
+		summarizeBy: none
+		sourceColumn: sources
+
+		annotation SummarizationSetBy = User
+
+	column tier
+		dataType: string
+		isHidden
+		lineageTag: 539861c3-cd1b-504a-866a-517370f50d96
+		summarizeBy: none
+		sourceColumn: tier
+
+		annotation SummarizationSetBy = User
+
+	column tolerance
+		dataType: double
+		lineageTag: 572bf929-a1ac-57cf-9f1a-59cc505736e0
+		summarizeBy: none
+		sourceColumn: tolerance
+
+		annotation SummarizationSetBy = User
+
+	column passes
+		dataType: int64
+		formatString: 0
+		lineageTag: 59a78f34-37ac-57b6-bab1-b2c47ada5876
+		summarizeBy: none
+		sourceColumn: passes
+
+		annotation SummarizationSetBy = User
+
+	column Page
+		dataType: int64
+		formatString: 0
+		lineageTag: 9d614c13-9adc-5fc7-bae3-8eb166ba2e07
+		summarizeBy: none
+		sourceColumn: Page
+
+		annotation SummarizationSetBy = User
+
+	partition fact_claims = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document ( File.Contents ( DataFolder & "fact_claims.csv" ), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv] ),
+				    Promoted = Table.PromoteHeaders ( Source, [PromoteAllScalars = true] ),
+				    Blanks = Table.ReplaceValue ( Promoted, "", null, Replacer.ReplaceValue, {"published", "recomputed", "decimals", "tolerance", "passes", "Page"} ),
+				    Typed = Table.TransformColumnTypes ( Blanks, {{"claim_id", type text}, {"claim", type text}, {"published", type number}, {"recomputed", type number}, {"decimals", Int64.Type}, {"check", type text}, {"sources", type text}, {"tier", type text}, {"tolerance", type number}, {"passes", Int64.Type}, {"Page", Int64.Type}}, "en-US" )
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

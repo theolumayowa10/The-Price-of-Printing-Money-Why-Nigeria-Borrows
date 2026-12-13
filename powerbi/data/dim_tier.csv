@@ -1,0 +1,4 @@
+Tier,TierLabel,TierDescription
+T,Theory,"Stated, not tested"
+D,Descriptive,Measured directly from published data
+S,Statistical,Association with intervals; never causal
