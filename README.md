@@ -2,7 +2,7 @@
 
 Why would a country that can print money borrow instead? Nigeria did both. By the end of 2022 the central bank had lent the government N23.5 trillion through its Ways and Means overdraft, far above the legal cap. In 2023, N22.7 trillion of it was turned into a 40-year bond at 9% a year.
 
-![The overdraft and the legal cap](preview_page1.png)
+![The overdraft and the legal cap](images/preview_page1.png)
 
 ## Findings
 - Federal revenue was 6.6% of GDP (2020-24 median); seven peer countries collected 15% to 27%.
@@ -13,10 +13,10 @@ Why would a country that can print money borrow instead? Nigeria did both. By th
 **No causal claim:** none of the primary tests cleared the registered bar after the Holm correction.
 
 ## Dashboard pages
-![The revenue gap](preview_page2.png)
-![What moved the debt](preview_page3.png)
-![Did printing cost households?](preview_page4.png)
-![Evidence and methods](preview_page5.png)
+![The revenue gap](images/preview_page2.png)
+![What moved the debt](images/preview_page3.png)
+![Did printing cost households?](images/preview_page4.png)
+![Evidence and methods](images/preview_page5.png)
 
 ## Repository
 | Path | Contents |
